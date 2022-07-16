@@ -4,7 +4,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # 3D Modeling / Animation Software : 
 - https://www.tinkercad.com/3d-design - Model 3D Objects
 - https://www.tinkercad.com/codeblocks - Model 3D Objects using Blocks
-- Blender : https://www.blender.org/ - 3D Modeling Software
+- **Blender** : https://www.blender.org/ - 3D Modeling Software
 
 # Apps : 
 - https://www.bubble.onl/shop - ( **Cirketz** ) - Interesting 2d Visual Programming Software
@@ -13,15 +13,15 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://boardgamearena.com/welcome - Website to Play 1000s of Board Games online with other Players
 
 # Chess + Chess Variants : 
-- https://www.chess.com/variants - Chess Website with 4 Player Chess and other Variants ( Official Chess Website )
+- https://www.chess.com/variants - Chess Website with 4 Player Chess and other Variants ( **Official Chess Website** )
 - https://fishrandom.io/
 - https://www.pychess.org/
 - https://www.omnichess.club/
 - https://lichess.org/
 
 # Electric Circuits : 
-- https://www.tinkercad.com/circuits - Website to build Electric Circuits / Program them ( Arduino )
-- https://wokwi.com/ - Website to build Electric Circuits / Program them ( Arduino )
+- https://www.tinkercad.com/circuits - Website to build Electric Circuits / Program them ( **Arduino** )
+- https://wokwi.com/ - Website to build Electric Circuits / Program them ( **Arduino** )
 
 # Fantasy Consoles :
 ### 1) TIC-80 : 
