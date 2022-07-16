@@ -99,6 +99,11 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.ioccc.org/years.html#2020 - Website for Obfuscated C Programming Contest
 - https://en.wikipedia.org/wiki/Just_another_Perl_hacker 
 
+### 3) Quines : 
+- Program that prints it's own code
+- https://en.wikipedia.org/wiki/Quine_(computing) - Quine Wiki Page
+- https://esolangs.org/wiki/List_of_quines - List of Esoteric Programming Languages Quine Codes
+
 # Sokoban : 
 - https://www.sokobanonline.com/ - Official Website to make and Play Sokoban Games
 
