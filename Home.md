@@ -1,6 +1,11 @@
 # Welcome to the Important-Stuff wiki!
 This is Repository containing links to all Important Stuff . It is in Alphabetical Order
 
+# 3D Modeling / Animation Software : 
+- https://www.tinkercad.com/3d-design - Model 3D Objects
+- https://www.tinkercad.com/codeblocks - Model 3D Objects using Blocks
+- Blender : https://www.blender.org/ - 3D Modeling Software
+
 # Apps : 
 - https://www.bubble.onl/shop - ( **Cirketz** ) - Interesting 2d Visual Programming Software
 
@@ -13,6 +18,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.pychess.org/
 - https://www.omnichess.club/
 - https://lichess.org/
+
+# Electric Circuits : 
+- https://www.tinkercad.com/circuits - Website to build Electric Circuits / Program them ( arduino )
+- https://wokwi.com/ - Website to build Electric Circuits / Program them ( arduino )
 
 # Fantasy Consoles :
 ### 1) TIC-80 : 
