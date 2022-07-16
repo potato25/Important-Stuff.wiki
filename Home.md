@@ -1,4 +1,4 @@
-# Welcome to the Important-Stuff wiki!
+# Welcome to the Important Stuff wiki!
 This is Repository containing links to all Important Stuff . It is in Alphabetical Order
 
 # 3D Modeling / Animation Software : 
@@ -20,8 +20,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://lichess.org/
 
 # Electric Circuits : 
-- https://www.tinkercad.com/circuits - Website to build Electric Circuits / Program them ( arduino )
-- https://wokwi.com/ - Website to build Electric Circuits / Program them ( arduino )
+- https://www.tinkercad.com/circuits - Website to build Electric Circuits / Program them ( Arduino )
+- https://wokwi.com/ - Website to build Electric Circuits / Program them ( Arduino )
 
 # Fantasy Consoles :
 ### 1) TIC-80 : 
