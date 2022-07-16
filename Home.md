@@ -32,6 +32,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### 4) Curated List of Fantasy Consoles : 
 - https://github.com/paladin-t/fantasy - Link to list of Fantasy Consoles
 
+# Pixel Art to Vector Art Convertor ( Images ) : 
+- https://irokaru.github.io/pixel-scaler/ - Converts Single or Multiple / Batch Pixel Art Images into Vector Art Images
+
 # Sokoban : 
 - https://www.sokobanonline.com/ - Official Website to make and Play Sokoban Games
 
