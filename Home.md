@@ -17,5 +17,5 @@ This is Repository containing links to all Important Stuff
 ### 4) Fancade : 
 - https://play.fancade.com/ - Browser Version
 - https://play.google.com/store/apps/details?id=com.martinmagni.fancade - Android Version
-- Fntasy Console for Building Games
+- Fantasy Console for Building Games
 
