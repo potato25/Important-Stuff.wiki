@@ -19,9 +19,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.pico-8-edu.com/ - Free Web Version
 
 ### 3) Fancade : 
+- Fantasy Console for Building Games
 - https://play.fancade.com/ - Browser Version
 - https://play.google.com/store/apps/details?id=com.martinmagni.fancade - Android Version
-- Fantasy Console for Building Games
 
 ### 4) Curated List of Fantasy Consoles : 
 - https://github.com/paladin-t/fantasy - Link to list of Fantasy Consoles
