@@ -42,6 +42,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://github.com/paladin-t/fantasy - Link to list of Fantasy Consoles
 
 # Games : 
+- https://gladiabots.com/ - Gladiabots - Program Bots to fight with each other
 - Patrick's Parabox
 - https://www.youtube.com/watch?v=U-FYdLolCGI&list=PLuhgk1TKevasNPcljnZ5moE2EXcgFSTlG&index=1&ab_channel=AppUnwrapper - MechBox 2 : GamePlay
 - https://gmtk.itch.io/platformer-toolkit - Interactive Game Sandbox with Editable Physics
@@ -110,7 +111,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://esolangs.org/wiki/List_of_quines - List of Esoteric Programming Languages Quine Codes
 
 # Sandboxes : 
-- https://store.steampowered.com/app/808100/Galimulator/ - Galimulator
+- https://store.steampowered.com/app/808100/Galimulator/ - Galimulator - Space Civilization Sandbox
 ### Cell Machine ( Original + Mystic Mod ) : 
 - Cell Based Sandbox Game
 - https://youtu.be/N-BbgqOjIqk - Original Game Video
