@@ -99,7 +99,11 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.ioccc.org/years.html#2020 - Website for Obfuscated C Programming Contest
 - https://en.wikipedia.org/wiki/Just_another_Perl_hacker 
 
-### 3) Quines : 
+### 3) Polyglot : 
+- Code that runs in multiple programming Languages
+- https://en.wikipedia.org/wiki/Polyglot_(computing)
+
+### 4) Quines : 
 - Program that prints it's own code
 - https://en.wikipedia.org/wiki/Quine_(computing) - Quine Wiki Page
 - https://esolangs.org/wiki/List_of_quines - List of Esoteric Programming Languages Quine Codes
