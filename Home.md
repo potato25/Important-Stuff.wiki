@@ -19,6 +19,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.omnichess.club/
 - https://lichess.org/
 
+# Discord:
+- https://youtu.be/0fWdU8JCT6Y - Video showing game made with Discord Bot
+
 # Electric Circuits : 
 - https://www.tinkercad.com/circuits - Website to build Electric Circuits / Program them ( **Arduino** )
 - https://wokwi.com/ - Website to build Electric Circuits / Program them ( **Arduino** )
