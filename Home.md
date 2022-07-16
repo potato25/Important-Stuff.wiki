@@ -62,10 +62,13 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Programming Languages + Esoteric Programming Languages : 
 - https://en.wikipedia.org/wiki/%22Hello,_World!%22_program - Hello World Program in Every Language
 
-### Esoteric Programming Languages : 
+### 1) Esoteric Programming Languages : 
 - https://esolangs.org/wiki/Main_Page - Official Wiki for Esoteric Programming Languages
 
-### Obfuscated Code :
+#### Befunge : 
+- http://www.frox25.no-ip.org/~mtve/code/eso/bef/chess/ - Befunge Chess Program
+
+### 2) Obfuscated Code :
 - Encoding Code to make it hard to read / Bizarre codes that shouldn't work
 - https://en.wikipedia.org/wiki/Obfuscation_(software)
 - https://en.wikipedia.org/wiki/International_Obfuscated_C_Code_Contest
