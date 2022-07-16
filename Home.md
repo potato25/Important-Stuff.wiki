@@ -59,6 +59,20 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Pixel Art to Vector Art Convertor ( Images ) : 
 - https://irokaru.github.io/pixel-scaler/ - Converts Single or Multiple / Batch Pixel Art Images into Vector Art Images
 
+# Programming Languages + Esoteric Programming Languages : 
+- https://en.wikipedia.org/wiki/%22Hello,_World!%22_program - Hello World Program in Every Language
+
+### Esoteric Programming Languages : 
+- https://esolangs.org/wiki/Main_Page - Official Wiki for Esoteric Programming Languages
+
+### Obfuscated Code :
+- Encoding Code to make it hard to read / Bizarre codes that shouldn't work
+- https://en.wikipedia.org/wiki/Obfuscation_(software)
+- https://en.wikipedia.org/wiki/International_Obfuscated_C_Code_Contest
+- https://en.wikipedia.org/wiki/Obfuscated_Perl_Contest
+- https://www.ioccc.org/years.html#2020 - Website for Obfuscated C Programming Contest
+- https://en.wikipedia.org/wiki/Just_another_Perl_hacker 
+
 # Sokoban : 
 - https://www.sokobanonline.com/ - Official Website to make and Play Sokoban Games
 
