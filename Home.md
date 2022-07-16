@@ -26,6 +26,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Electric Circuits : 
 - https://www.tinkercad.com/circuits - Website to build Electric Circuits / Program them ( **Arduino** )
 - https://wokwi.com/ - Website to build Electric Circuits / Program them ( **Arduino** )
+- https://www.falstad.com/circuit/ - Electric Circuit Simulator
 
 # Fantasy Consoles :
 ### 1) TIC-80 : 
@@ -69,6 +70,14 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - Shenzhen I/O
 - SpaceChem
 - TIS-100
+
+# Gaming Engines : 
+- https://gamemaker.io/en/gamemaker - Game Maker
+- https://editor.gdevelop.io/ - GDevelop5
+- https://godotengine.org/ - Godot
+- https://love2d.org/ - Love2D
+- https://arcade.makecode.com/ - MakeCode Arcade
+- https://scratch.mit.edu/ - Scratch
 
 # Marble Race : 
 ### Algodoo : 
