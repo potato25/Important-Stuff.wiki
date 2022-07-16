@@ -59,7 +59,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Pixel Art to Vector Art Convertor ( Images ) : 
 - https://irokaru.github.io/pixel-scaler/ - Converts Single or Multiple / Batch Pixel Art Images into Vector Art Images
 
-# Programming Languages + Esoteric Programming Languages : 
+# Programming Languages + Esoteric Programming Languages: 
 - https://en.wikipedia.org/wiki/%22Hello,_World!%22_program - Hello World Program in Every Language
 
 ### 1) Esoteric Programming Languages : 
