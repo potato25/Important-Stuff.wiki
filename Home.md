@@ -21,6 +21,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Discord:
 - https://youtu.be/0fWdU8JCT6Y - Video showing game made with Discord Bot
+- https://discord.com/developers/applications - Discord API
 
 # Electric Circuits : 
 - https://www.tinkercad.com/circuits - Website to build Electric Circuits / Program them ( **Arduino** )
