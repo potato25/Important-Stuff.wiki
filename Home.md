@@ -41,6 +41,19 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### 4) Curated List of Fantasy Consoles : 
 - https://github.com/paladin-t/fantasy - Link to list of Fantasy Consoles
 
+# Games : 
+- Patrick's Parabox
+
+### Zachtronics :
+- Exapunks
+- Infinifactory
+- Last Call BBS
+- molek-syntez
+- Opus Magnum
+- Shenzhen I/O
+- SpaceChem
+- TIS-100
+
 # Marble Race : 
 ### Algodoo : 
 - Software to make Marble Races 
