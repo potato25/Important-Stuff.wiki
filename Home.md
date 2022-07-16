@@ -1,14 +1,14 @@
 # Welcome to the Important-Stuff wiki!
 This is Repository containing links to all Important Stuff . It is in Alphabetical Order
 
-## Chess + Chess Variants : 
+# Chess + Chess Variants : 
 - https://www.chess.com/variants - Chess Website with 4 Player Chess and other Variants ( Official Chess Website )
 - https://fishrandom.io/
 - https://www.pychess.org/
 - https://www.omnichess.club/
 - https://lichess.org/
 
-## Fantasy Consoles :
+# Fantasy Consoles :
 ### 1) TIC-80 : 
 - https://tic80.com/ - Fantasy Console for making Games , Animations
 - https://tic80.com/create - Web Version
@@ -26,5 +26,5 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### 4) Curated List of Fantasy Consoles : 
 - https://github.com/paladin-t/fantasy - Link to list of Fantasy Consoles
 
-## Sokoban : 
+# Sokoban : 
 - https://www.sokobanonline.com/ - Official Website to make and Play Sokoban Games
