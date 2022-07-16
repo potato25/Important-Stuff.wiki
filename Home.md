@@ -41,6 +41,17 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### 4) Curated List of Fantasy Consoles : 
 - https://github.com/paladin-t/fantasy - Link to list of Fantasy Consoles
 
+# Marble Race : 
+### Algodoo : 
+- Software to make Marble Races 
+- http://www.algodoo.com/
+
+### Videos : 
+- https://youtu.be/694RQPz8onk
+- https://youtu.be/Lja4cIyCZRA
+- https://youtu.be/DE0Jj0cyLVU
+- https://youtu.be/RtbQU36PVtA
+
 # Neural Networks :
 - https://www.youtube.com/watch?v=3myQK1WXEqE&ab_channel=ReadySetPython - Video about Evolving Racing Cars using Neural Networks
 - https://keiwan.itch.io/evolution - ( Web ) App about Evolving Creatures to Walk , Climb , Jump
