@@ -1,6 +1,9 @@
 # Welcome to the Important-Stuff wiki!
 This is Repository containing links to all Important Stuff . It is in Alphabetical Order
 
+# Apps : 
+- https://www.bubble.onl/shop - Cirketz - Interesting 2d Visual Programming Software
+
 # Board Games : 
 - https://boardgamearena.com/welcome - Website to Play 1000s of Board Games online with other Players
 
