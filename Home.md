@@ -27,6 +27,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.tinkercad.com/circuits - Website to build Electric Circuits / Program them ( **Arduino** )
 - https://wokwi.com/ - Website to build Electric Circuits / Program them ( **Arduino** )
 - https://www.falstad.com/circuit/ - Electric Circuit Simulator
+- https://everycircuit.com/app - Website to build Electric Circuits
 
 # Fantasy Consoles :
 ### 1) TIC-80 : 
