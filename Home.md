@@ -91,6 +91,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://tio.run/# - Website to run Different Esoteric Programming Languages online
 - https://www.youtube.com/c/Truttle1/featured - Channel showing different Esoteric Programming Languages
 - https://www.youtube.com/watch?v=6avJHaC3C2U&ab_channel=NDCConferences - Esoteric Programming Languages Presentation
+- https://dev.to/awwsmm/20-intriguing-unusual-and-goofy-programming-languages-238f
 
 #### Befunge : 
 - https://youtu.be/Q8nTPwwCyI4 - Befunge Tutorial
@@ -101,7 +102,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=1zMtYi2TNTA&ab_channel=Truttle1 - Logo
 - https://youtu.be/2BvBk-WHHZQ - AsciiDots
 
-### 2) Obfuscated Code :
+### 2) Emoji Programming Languages
+- https://www.reddit.com/r/shittyprogramming/comments/4p2tsl/emotive_programming_in_xcode/
+
+### 3) Obfuscated Code :
 - Encoding Code to make it hard to read / Bizarre codes that shouldn't work
 - https://en.wikipedia.org/wiki/Obfuscation_(software)
 - https://en.wikipedia.org/wiki/International_Obfuscated_C_Code_Contest
@@ -109,11 +113,11 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.ioccc.org/years.html#2020 - Website for Obfuscated C Programming Contest
 - https://en.wikipedia.org/wiki/Just_another_Perl_hacker 
 
-### 3) Polyglot : 
+### 4) Polyglot : 
 - Code that runs in multiple programming Languages
 - https://en.wikipedia.org/wiki/Polyglot_(computing)
 
-### 4) Quines : 
+### 5) Quines : 
 - Program that prints it's own code
 - https://en.wikipedia.org/wiki/Quine_(computing) - Quine Wiki Page
 - https://esolangs.org/wiki/List_of_quines - List of Esoteric Programming Languages Quine Codes
