@@ -51,6 +51,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/Lja4cIyCZRA
 - https://youtu.be/DE0Jj0cyLVU
 - https://youtu.be/RtbQU36PVtA
+- https://youtu.be/t9A69rIqhHM - Marbles Playing Chess
 
 # Neural Networks :
 - https://www.youtube.com/watch?v=3myQK1WXEqE&ab_channel=ReadySetPython - Video about Evolving Racing Cars using Neural Networks
