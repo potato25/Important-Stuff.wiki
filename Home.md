@@ -109,6 +109,12 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://en.wikipedia.org/wiki/Quine_(computing) - Quine Wiki Page
 - https://esolangs.org/wiki/List_of_quines - List of Esoteric Programming Languages Quine Codes
 
+# Sandboxes : 
+### Cell Machine ( Original + Mystic Mod ) : 
+- Cell Based Sandbox Game
+- https://youtu.be/N-BbgqOjIqk - Original Game Video
+- https://appabtw.itch.io/cell-machine-mystic-mod-appas-minor-texture-improvements - Free Online Mystic Mod Sandbox
+
 # Sokoban : 
 - https://www.sokobanonline.com/ - Official Website to make and Play Sokoban Games
 
