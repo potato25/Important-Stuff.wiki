@@ -51,6 +51,11 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://store.steampowered.com/app/1240210/There_Is_No_Game_Wrong_Dimension/ - Game Link
 - https://youtu.be/0dZSZppXN-4 - Walkthrough 
 
+### Townscaper
+- 3D Town Modeling Software
+- https://oskarstalberg.com/Townscaper/#KzZWYqBE-HkDJkL6kPtB5_B5QO5i_wWTObTufw2222OkDA2F9nketGAsw2EgBs73EgBsD5AgdRn85mHpBA7aNBYA7sNJYC7_NBYA7QO5iC5TJTuNTOSw2222uWTCmxObTCmxufw2222OkQuoQ_MBkTCkbwkj0EgBsr1kgJsw2EgBs73kDJkPBA5SA5kM52MAYHpBADYXrJADYntBA7_N5TJvNDA2Ra222221aAxOb-Uzbwkj0kr1PlM52A5IN5TJQuNQ_UCkD - Web Version
+- https://store.steampowered.com/app/1291340/Townscaper/ - PC Version
+
 ### Zachtronics :
 - Exapunks
 - Infinifactory
@@ -76,6 +81,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/RtbQU36PVtA
 - https://youtu.be/t9A69rIqhHM - Marbles Playing Chess
 
+# Maths : 
+- https://youtu.be/_hjRvZYkAgA - Video showing all Regular Polyhedra
+
 # Neural Networks :
 - https://www.youtube.com/watch?v=3myQK1WXEqE&ab_channel=ReadySetPython - Video about Evolving Racing Cars using Neural Networks
 - https://keiwan.itch.io/evolution - ( Web ) App about Evolving Creatures to Walk , Climb , Jump
@@ -85,6 +93,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Programming Languages + Esoteric Programming Languages: 
 - https://en.wikipedia.org/wiki/%22Hello,_World!%22_program - Hello World Program in Every Language
+- https://www.codingame.com/home - Website to learn coding by making Games
+- https://youtu.be/HM5d-NcXcwA - Video showcasing Software that help you learn Programming by making Games
 
 ### 1) Esoteric Programming Languages : 
 - https://esolangs.org/wiki/Main_Page - Official Wiki for Esoteric Programming Languages
@@ -104,6 +114,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 ### 2) Emoji Programming Languages
 - https://www.reddit.com/r/shittyprogramming/comments/4p2tsl/emotive_programming_in_xcode/
+- http://conorobrien-foxx.github.io/Emotinomicon/int.html - Emoji Programming Website + Console
+- http://sarahnathanson.github.io/EmojiCoder/ - Emoji Coder - Compiler
 
 ### 3) Obfuscated Code :
 - Encoding Code to make it hard to read / Bizarre codes that shouldn't work
@@ -144,6 +156,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/nCR9zMU2Q_M - Video about Interesting Programming Software / Sandbox
 - https://youtu.be/w34pAwAsPug - Video about Interesting Programming Software / Sandbox
 - https://www.youtube.com/watch?v=eED4bSkYCB8&ab_channel=Reducible - Video about how to implement Collision Detection in Code
+- https://youtu.be/r7x-RGfd0Yk - FPS System / Imperial System : All Length Conversions
 
 # Website Building : 
 - https://glitch.com/ - Website to build and run websites with html , js , css with user friendly interface .
