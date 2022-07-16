@@ -87,6 +87,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 ### 1) Esoteric Programming Languages : 
 - https://esolangs.org/wiki/Main_Page - Official Wiki for Esoteric Programming Languages
+- https://www.youtube.com/watch?v=6avJHaC3C2U&ab_channel=NDCConferences - Esoteric Programming Languages Presentation
 
 #### Befunge : 
 - http://www.frox25.no-ip.org/~mtve/code/eso/bef/chess/ - Befunge Chess Program
