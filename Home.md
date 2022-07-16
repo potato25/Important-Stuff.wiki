@@ -1,0 +1,15 @@
+# Welcome to the Important-Stuff wiki!
+This is Repository containing links to all Important Stuff
+
+## Fantasy Consoles :
+### 1) TIC-80 : 
+- https://tic80.com/ - Fantasy Console for making Games , Animations
+- TIC-80 Wiki : https://github.com/nesbox/TIC-80/wiki
+
+### 2) Pico - 8 :
+- https://www.lexaloffle.com/pico-8.php - Fantasy Console for making Games, Animations
+- https://www.pico-8-edu.com/
+
+### 3) Curated List of Fantasy Consoles : 
+- https://github.com/paladin-t/fantasy - Link to list of Fantasy Consoles
+
