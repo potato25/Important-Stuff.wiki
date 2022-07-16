@@ -28,3 +28,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Sokoban : 
 - https://www.sokobanonline.com/ - Official Website to make and Play Sokoban Games
+
+### Patrick's Parabox (Game) :
+- Sokoban Inspired Game containing nested Levels , Recursion , Infinities , etc.
+- https://store.steampowered.com/app/1260520/Patricks_Parabox/ - Game Link
+- https://www.youtube.com/watch?v=-OnawvhjkBY&list=PLIwiAebpd5CLVpuBJ-B9eGohJnyYX3xI4&ab_channel=Aliensrock - Walkthrough Playlist 
