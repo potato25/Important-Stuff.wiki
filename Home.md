@@ -1,5 +1,12 @@
 # Welcome to the Important-Stuff wiki!
-This is Repository containing links to all Important Stuff
+This is Repository containing links to all Important Stuff . It is in Alphabetical Order
+
+## Chess + Chess Variants : 
+- https://www.chess.com/variants - Chess Website with 4 Player Chess and other Variants
+- https://fishrandom.io/
+- https://www.pychess.org/
+- https://www.omnichess.club/
+- https://lichess.org/
 
 ## Fantasy Consoles :
 ### 1) TIC-80 : 
@@ -8,7 +15,7 @@ This is Repository containing links to all Important Stuff
 - TIC-80 Wiki : https://github.com/nesbox/TIC-80/wiki
 
 ### 2) Pico - 8 :
-- https://www.lexaloffle.com/pico-8.php - Fantasy Console for making Games, Animations
+- https://www.lexaloffle.com/pico-8.php - Fantasy Console for making Games , Animations
 - https://www.pico-8-edu.com/ - Free Web Version
 
 ### 3) Curated List of Fantasy Consoles : 
