@@ -13,15 +13,15 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://boardgamearena.com/welcome - Website to Play 1000s of Board Games online with other Players
 
 # Chess + Chess Variants : 
-- https://www.chess.com/variants - Chess Website with 4 Player Chess and other Variants ( **Official Chess Website** )
+- https://www.chess.com/variants - **Chess Website** with **4 Player Chess** and other Variants ( **Official Chess Website** )
 - https://fishrandom.io/
 - https://www.pychess.org/
 - https://www.omnichess.club/
 - https://lichess.org/
 
 # Discord:
-- https://youtu.be/0fWdU8JCT6Y - Video showing game made with Discord Bot
-- https://discord.com/developers/applications - Discord API
+- https://youtu.be/0fWdU8JCT6Y - Video showing game made with **Discord Bot**
+- https://discord.com/developers/applications - **Discord API**
 
 # Electric Circuits : 
 - https://www.tinkercad.com/circuits - Website to build Electric Circuits / Program them ( **Arduino** )
@@ -48,13 +48,13 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://github.com/paladin-t/fantasy - Link to list of Fantasy Consoles
 
 # Games : 
-- https://gladiabots.com/ - Gladiabots - Program Bots to fight with each other
-- Patrick's Parabox
-- https://www.youtube.com/watch?v=U-FYdLolCGI&list=PLuhgk1TKevasNPcljnZ5moE2EXcgFSTlG&index=1&ab_channel=AppUnwrapper - MechBox 2 : GamePlay
+- https://gladiabots.com/ - **Gladiabots** - Program Bots to fight with each other
+- **Patrick's Parabox**
+- https://www.youtube.com/watch?v=U-FYdLolCGI&list=PLuhgk1TKevasNPcljnZ5moE2EXcgFSTlG&index=1&ab_channel=AppUnwrapper - **MechBox 2** : GamePlay
 - https://gmtk.itch.io/platformer-toolkit - Interactive Game Sandbox with Editable Physics
 - Color Switch - Expired Game : You can find APK online
 - Color Switch Phoenix - You can find APK online / https://play.google.com/store/apps/details?id=com.colorswitch.switch2&hl=en_IN&gl=US ?
-- https://www.nitrome.com/ - Nitrome has lots of interesting games
+- https://www.nitrome.com/ - **Nitrome** has lots of interesting games
 - Interesting Nitrome Games are Leap Day , Super Leap Day , Redungeon , Rust Bucket , Gun Brick , Gun Brick Reloaded
 - https://www.nitrome.com/mobile/?app=leapday - **Leap Day** - Game with new Levels Everyday - For Android + IOS
 - https://www.nitrome.com/mobile/?app=superleapday - **Super Leap Day** - Game with new Levels Everyday - For IOS Only
@@ -80,10 +80,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Game Designing Software : 
 - Software that has prebuilt elements to design levels
-- https://www.nintendo.com/store/products/game-builder-garage-switch/ - Game Builder Garage - Nintendo Switch
-- Createrria - 2 - Game
-- Super Mario Maker : Nintendo Switch
-- Super Mario Maker - 2 : Nintendo Switch
+- https://www.nintendo.com/store/products/game-builder-garage-switch/ - **Game Builder Garage** - Nintendo Switch
+- **Createrria - 2** - Game
+- **Super Mario Maker** : Nintendo Switch
+- **Super Mario Maker - 2** : Nintendo Switch
 - https://www.youtube.com/c/CeaveGaming - Channel showcasing experiments in Super Mario Maker & Super Mario Maker 2
 
 # Gaming Engines : 
@@ -107,14 +107,14 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/Lja4cIyCZRA
 - https://youtu.be/DE0Jj0cyLVU
 - https://youtu.be/RtbQU36PVtA
-- https://youtu.be/t9A69rIqhHM - Marbles Playing Chess
+- https://youtu.be/t9A69rIqhHM - **Marbles Playing Chess**
 
 # Maths : 
 - https://youtu.be/_hjRvZYkAgA - Video showing all Regular Polyhedra
 - https://twitter.com/74WTungsteno/status/1456501951517110272 - Video showing Complex Plane Transform
 
 # Neural Networks :
-- https://www.youtube.com/watch?v=3myQK1WXEqE&ab_channel=ReadySetPython - Video about Evolving Racing Cars using Neural Networks
+- https://www.youtube.com/watch?v=3myQK1WXEqE&ab_channel=ReadySetPython - Video about Evolving Racing Cars using **Neural Networks**
 - https://keiwan.itch.io/evolution - ( Web ) App about Evolving Creatures to Walk , Climb , Jump
 
 # Physics Interactive Tools :
@@ -137,8 +137,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://dev.to/awwsmm/20-intriguing-unusual-and-goofy-programming-languages-238f
 
 #### Befunge : 
-- https://youtu.be/Q8nTPwwCyI4 - Befunge Tutorial
-- http://www.frox25.no-ip.org/~mtve/code/eso/bef/chess/ - Befunge Chess Program
+- https://youtu.be/Q8nTPwwCyI4 - **Befunge Tutorial**
+- http://www.frox25.no-ip.org/~mtve/code/eso/bef/chess/ - **Befunge Chess Program**
 
 #### EsoLang Videos:
 - https://youtu.be/WmpGsV_m15I - Argh!
@@ -168,11 +168,11 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://esolangs.org/wiki/List_of_quines - List of Esoteric Programming Languages Quine Codes
 
 # Sandboxes : 
-- https://store.steampowered.com/app/808100/Galimulator/ - Galimulator - Space Civilization Sandbox
-- https://onemanband.itch.io/the-sequence - The Sequence - Game
-- https://powdertoy.co.uk/ - The Powder Toy - Physics / Elements based Sandbox
-- http://www.pixowl.com/games/the-sandbox/ - Sandbox - **Android / IOS **
-- http://www.pixowl.com/games/thesandbox-evolution/ - Sandbox 2 - **Android / IOS **
+- https://store.steampowered.com/app/808100/Galimulator/ - **Galimulator** - Space Civilization Sandbox
+- https://onemanband.itch.io/the-sequence - **The Sequence** - Game
+- https://powdertoy.co.uk/ - **The Powder Toy** - Physics / Elements based Sandbox
+- http://www.pixowl.com/games/the-sandbox/ - **Sandbox** - **Android / IOS **
+- http://www.pixowl.com/games/thesandbox-evolution/ - **Sandbox 2** - **Android / IOS **
 
 ### Cell Machine ( Original + Mystic Mod ) : 
 - Cell Based Sandbox Game
