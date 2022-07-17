@@ -173,7 +173,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=1zMtYi2TNTA&ab_channel=Truttle1 - Logo
 - https://youtu.be/2BvBk-WHHZQ - AsciiDots
 
-### 2) Emoji Programming Languages
+### 2) Emoji Programming Languages :
 - https://www.reddit.com/r/shittyprogramming/comments/4p2tsl/emotive_programming_in_xcode/
 - http://conorobrien-foxx.github.io/Emotinomicon/int.html - Emoji Programming Website + Console
 - http://sarahnathanson.github.io/EmojiCoder/ - Emoji Coder - Compiler
