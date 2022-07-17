@@ -19,6 +19,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/needleundernail/status/1491549855302496261
 - https://twitter.com/everfreshdesign/status/1473300691498192904
 - https://twitter.com/everfreshdesign/status/1466736497491595269
+- https://twitter.com/alyshachua2/status/1485078727486996483
+- https://twitter.com/oo_kk_aa/status/1485423173067628544
 - https://twitter.com/ArsXC
 - https://twitter.com/tompop99/status/1483069275480940547
 - https://twitter.com/pickover/status/1479229331499098112
@@ -238,11 +240,13 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/KangarooPhysics/status/1487882521840959490
 - https://twitter.com/KangarooPhysics/status/1477629883396280327
 - https://twitter.com/mathisstillfun/status/1491484525284806663
+- https://twitter.com/infseriesbot/status/1486286411091550208
 - https://twitter.com/integralsbot/status/1493966370437931011
 - https://twitter.com/integralsbot/status/1492184646368763905
 - https://twitter.com/infseriesbot/status/1477317303868207105
 - https://twitter.com/potetoichiro/status/1478698041637244929
 - https://twitter.com/potetoichiro/status/1479747628678418433
+- https://twitter.com/abakcus/status/1475525265551941638
 - https://twitter.com/pwharris/status/1492278847399682056 - Math Tricks
 - https://twitter.com/mathladyhazel/status/1462090401716875270 - Solving Polynomial Equations
 - https://www.tungsteno.io/post/exp-classification_compact_surfaces/
@@ -250,6 +254,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 ### Graphs : 
 - https://twitter.com/blinry/status/1467112486952443907
+- https://twitter.com/abakcus/status/1493255276077670403 - Heart Graphs
 
 ### Desmos : 
 - https://www.desmos.com/calculator
