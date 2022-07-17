@@ -39,6 +39,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Board Games : 
 - https://boardgamearena.com/welcome - Website to Play 1000s of Board Games online with other Players
+- https://www.youtube.com/c/MangoTownPlays/videos - Channel playing different Board games , chess variants
 
 # Cellular Automation : 
 - https://twitter.com/slackermanz/status/1478131275915354119
