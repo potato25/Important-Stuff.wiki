@@ -221,6 +221,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=eED4bSkYCB8&ab_channel=Reducible - Video about how to implement Collision Detection in Code
 - https://youtu.be/r7x-RGfd0Yk - FPS System / Imperial System : All Length Conversions
 
+# Voxel : 
+- https://ephtracy.github.io/index.html?page=mv_main - **MagicaVoxel**
+
 # Website Building : 
 - https://glitch.com/ - Website to build and run websites with html , js , css with user friendly interface .
 - https://wordpress.com/ - Website to design websites using Drag & Drop .
