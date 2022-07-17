@@ -120,6 +120,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.puzzlescript.net/ - PuzzleScript
 - https://scratch.mit.edu/ - Scratch
 
+# Impossible Shapes : 
+- https://im-possible.info/english/library/grey/grey1.html - Website Containing 100s of Impossible shapes
+- https://im-possible.info/english/anim/index.html
+
 # Marble Race : 
 ### Algodoo : 
 - Software to make Marble Races 
@@ -139,6 +143,12 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://mathigon.org/polypad#logic - Polypad - Math Playground to build stuff
 - https://youtu.be/_hjRvZYkAgA - Video showing all Regular Polyhedra
 - https://twitter.com/74WTungsteno/status/1456501951517110272 - Video showing Complex Plane Transform
+- https://inderjtaneja.com/2020/12/28/21-mathematical-hightlights-for-2021/ - Year **2021**
+- https://sites.google.com/site/tpiezas/Home - Maths Formulas Collections
+- https://www.imsc.res.in/~rao/ramanujan/notebookindex.htm - **Ramanujan's Notebooks**
+- https://functions.wolfram.com/ - All Math Functions Formulas by Wolfram
+- https://encyclopediaofmath.org/wiki/Special:AllPages - Encyclopedia of Mathematics
+- https://oeis.org/ - Integer Sequences
 
 # Neural Networks / Evolving Virtual Creatures :
 - https://www.youtube.com/watch?v=3myQK1WXEqE&ab_channel=ReadySetPython - Video about Evolving Racing Cars using **Neural Networks**
@@ -148,6 +158,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/pgaEE27nsQw
 - https://youtu.be/g59nSURxYgk - Google DeepMind AI
 - https://www.youtube.com/watch?v=mA8z0GndiYI&ab_channel=ThomasRay
+
+# Pattern Generator : 
+- https://www.flaticon.com/pattern/ - Website making Random Patterns
 
 # Physics Interactive Tools :
 - https://javalab.org/en/resistance_connection_en/ - Tool Showcasing Electricity Resistance
@@ -159,6 +172,13 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Pixel Art to Vector Art Convertor ( Images ) : 
 - https://irokaru.github.io/pixel-scaler/ - Converts Single or Multiple / Batch Pixel Art Images into Vector Art Images
+
+# Pokemon : 
+### Beta Pokemon : 
+- https://pbs.twimg.com/media/ElBUNRvVgAEGYme?format=png&name=large
+- https://pbs.twimg.com/media/Dzrmx3-UYAIopMF?format=jpg&name=large
+- https://nintendoeverything.com/pokemon-leaks-continue-another-round-of-early-sprites-shared-and-more/
+- https://twitter.com/Lewchube/status/1363451830198501377
 
 # Programming Languages + Esoteric Programming Languages: 
 - https://en.wikipedia.org/wiki/%22Hello,_World!%22_program - Hello World Program in Every Language
@@ -221,7 +241,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### Patrick's Parabox (Game) :
 - Sokoban Inspired Game containing nested Levels , Recursion , Infinities , etc.
 - https://store.steampowered.com/app/1260520/Patricks_Parabox/ - Game Link
-- https://www.youtube.com/watch?v=-OnawvhjkBY&list=PLIwiAebpd5CLVpuBJ-B9eGohJnyYX3xI4&ab_channel=Aliensrock - Walkthrough Playlist 
+- https://www.youtube.com/watch?v=-OnawvhjkBY&list=PLIwiAebpd5CLVpuBJ-B9eGohJnyYX3xI4&ab_channel=Aliensrock - Walkthrough Playlist
+
+# Sprite Generator : 
+- http://img.uninhabitant.com/spritegen.html?controls=false&controls=true&autorandomize=false&pal=arne&colours=3&bg=0&size=16&spacing=4&tiles=16&zoom=1&scaler0=eagle2x&scaler1=none&advanced=false&seed=1612111860964&autoreseed=false&autoreseed=true&falloff=linear&probmin=0&probmax=1&bias=0.5&gain=0.5&mirrorh=0.75&mirrorv=0.25&mirrord1=0.25&mirrord2=0.25&despeckle=0.9&despur=0.5
 
 # Videos ( Important ones ) : 
 - https://youtu.be/nCR9zMU2Q_M - Video about Interesting Programming Software / Sandbox
