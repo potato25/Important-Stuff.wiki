@@ -110,6 +110,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Game Ideas : 
 - http://www.squidi.net/three/ - Website containing hundreds of Game Ideas
+- https://jaredbrandjes.itch.io/awesome-game-idea-generator - Game Idea Generator
+- https://ygd.bafta.org/resources/game-idea-generator - Game Idea Generator
 
 # Gaming Engines : 
 - https://gamemaker.io/en/gamemaker - Game Maker
@@ -148,8 +150,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.imsc.res.in/~rao/ramanujan/notebookindex.htm - **Ramanujan's Notebooks**
 - https://functions.wolfram.com/ - All Math Functions Formulas by Wolfram
 - https://encyclopediaofmath.org/wiki/Special:AllPages - Encyclopedia of Mathematics
-- https://oeis.org/ - Integer Sequences
+- https://oeis.org/ - Number Sequences
 - https://www.mathcha.io/ - Online Math Formulas Editor
+- https://www.archimedes-lab.org/numbers/Num201_500.html - Number Properties
 
 # Neural Networks / Evolving Virtual Creatures :
 - https://www.youtube.com/watch?v=3myQK1WXEqE&ab_channel=ReadySetPython - Video about Evolving Racing Cars using **Neural Networks**
@@ -183,6 +186,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Programming Languages + Esoteric Programming Languages: 
 - https://en.wikipedia.org/wiki/%22Hello,_World!%22_program - Hello World Program in Every Language
+- https://www.dwitter.net/d/15003 - Draw a squiggle and watch it move
 - https://www.codingame.com/home - Website to learn coding by making Games
 - https://youtu.be/HM5d-NcXcwA - Video showcasing Software that help you learn Programming by making Games
 
