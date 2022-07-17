@@ -12,6 +12,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/the_mantissa/status/1489212935465582593
 - https://twitter.com/elec_gryphon/status/1490223904681455616
 - https://twitter.com/richprjcts/status/1490786166026690575
+- https://www.youtube.com/watch?v=ZkRjihsMdp8&ab_channel=pwnisher - **IMPORTANT**
+- https://youtu.be/FgKu2X4Lk4w - **IMPORTANT**
+- https://youtu.be/b0-IkxXyhmY - **IMPORTANT**
 
 # Apps : 
 - https://www.bubble.onl/shop - ( **Cirketz** ) - Interesting 2d Visual Programming Software
@@ -38,12 +41,13 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Color Palette : 
 - https://lospec.com/palette-list - Website to find Color Palettes
 
-# Comics : 
-- 
-
-# Discord:
+# Discord :
 - https://youtu.be/0fWdU8JCT6Y - Video showing game made with **Discord Bot**
 - https://discord.com/developers/applications - **Discord API**
+
+# Drawing Tutorials : 
+- http://theetheringtonbrothers.blogspot.com/p/every-how-to-think-when-you-draw.html
+- https://www.instagram.com/etheringtonbrothers/
 
 # Electric Circuits : 
 - https://www.tinkercad.com/circuits - Website to build Electric Circuits / Program them ( **Arduino** )
@@ -173,6 +177,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://en.wikipedia.org/wiki/Twelvefold_way - 12 fold , 20 fold way
 - https://twitter.com/potetoichiro/status/1477955651171405825
 - https://twitter.com/jagarikin/status/1294144894043189248
+- https://twitter.com/KangarooPhysics/status/1487882521840959490
+- https://twitter.com/KangarooPhysics/status/1477629883396280327
 
 ### Number Properties : 
 - https://www.archimedes-lab.org/numbers/Num201_500.html
@@ -204,6 +210,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Pixel Art : 
 - https://saint11.org/blog/pixel-art-tutorials/ - Pixel Art Tutorials
+- https://twitter.com/NotCleverTom/status/1491130381718163457
 - https://www.spriters-resource.com/ - Website containing 1000s of Pixel art Sprite Resources from existing old NES to 3DS Games
 
 # Pixel Art to Vector Art Convertor ( Images ) : 
