@@ -114,6 +114,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://godotengine.org/ - Godot
 - https://love2d.org/ - Love2D
 - https://arcade.makecode.com/ - MakeCode Arcade
+- https://www.puzzlescript.net/ - PuzzleScript
 - https://scratch.mit.edu/ - Scratch
 
 # Marble Race : 
@@ -148,6 +149,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Physics Interactive Tools :
 - https://javalab.org/en/resistance_connection_en/ - Tool Showcasing Electricity Resistance
 - https://javalab.org/en/ - Website Showcasing Interactive Tools for Physics , Chemistry , Biology , Maths
+
+# Pixel Art : 
+- https://saint11.org/blog/pixel-art-tutorials/ - Pixel Art Tutorials
 
 # Pixel Art to Vector Art Convertor ( Images ) : 
 - https://irokaru.github.io/pixel-scaler/ - Converts Single or Multiple / Batch Pixel Art Images into Vector Art Images
