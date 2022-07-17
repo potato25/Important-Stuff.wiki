@@ -50,6 +50,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Board Games : 
 - https://boardgamearena.com/welcome - Website to Play 1000s of Board Games online with other Players
 - https://www.youtube.com/c/MangoTownPlays/videos - Channel playing different Board games , chess variants
+- https://www.youtube.com/watch?v=qM1oOH1Qjlw&ab_channel=VvL - Study of Infinite Board Games
 
 # Cellular Automation : 
 - https://twitter.com/slackermanz/status/1478131275915354119
@@ -66,6 +67,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://lichess.org/
 - https://twitter.com/pickover/status/1470104951535898625 - Infinite Chess
 - https://www.youtube.com/watch?v=Iy_oYCNhiUI&ab_channel=LexFridman - Infinite Chess
+- https://www.youtube.com/watch?v=1_bVL1FG2gI&ab_channel=TalkMathWithYourFriends - Infinite Chess
 
 # Color Palette : 
 - https://lospec.com/palette-list - Website to find Color Palettes
