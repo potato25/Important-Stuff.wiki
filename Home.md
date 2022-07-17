@@ -12,6 +12,12 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Board Games : 
 - https://boardgamearena.com/welcome - Website to Play 1000s of Board Games online with other Players
 
+# Cellular Automation : 
+### Game of Life : 
+- https://conwaylife.com/wiki/ - Wiki containing all Game of Life Patterns
+- http://golly.sourceforge.net/ - Software to run Game of Life
+- https://conwaylife.com/ref/lexicon/lex.htm - Life Lexicon - Wiki containing all Game of Life Patterns
+
 # Chess + Chess Variants : 
 - https://www.chess.com/variants - **Chess Website** with **4 Player Chess** and other Variants ( **Official Chess Website** )
 - https://fishrandom.io/
