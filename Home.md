@@ -32,6 +32,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - P5.js - https://editor.p5js.org/ - JS to make patterns
 - https://kenney.itch.io/creature-mixer - Creature Generator
 - https://kenney.itch.io/ship-mixer - Plane Generator
+- https://johanpeitz.itch.io/picopicotron
 
 # Art & Craft : 
 - https://youtu.be/R348P9TVChg
@@ -176,10 +177,12 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Illusions : 
 - https://twitter.com/Ham_Ham2001/status/1492565857792233472
 - https://mathworld.wolfram.com/topics/Illusions.html
+- https://twitter.com/ZenoRogue/status/1423945433739563010
 
 # Impossible Shapes : 
 - https://im-possible.info/english/library/grey/grey1.html - Website Containing 100s of Impossible shapes
 - https://im-possible.info/english/anim/index.html
+- https://twitter.com/jagarikin/status/1264383087938465792
 
 # Marble Race : 
 ### Algodoo : 
