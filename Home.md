@@ -256,6 +256,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### Graphs : 
 - https://twitter.com/blinry/status/1467112486952443907
 - https://twitter.com/abakcus/status/1493255276077670403 - Heart Graphs
+- https://www.reddit.com/r/mathpics/comments/vtntx9/animation_cos2xcosy%CF%95_cos2ysiny%CF%95/
 
 ### Desmos : 
 - https://www.desmos.com/calculator
