@@ -108,6 +108,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - **Super Mario Maker - 2** : Nintendo Switch
 - https://www.youtube.com/c/CeaveGaming - Channel showcasing experiments in Super Mario Maker & Super Mario Maker 2
 
+# Game Ideas : 
+- http://www.squidi.net/three/ - Website containing hundreds of Game Ideas
+
 # Gaming Engines : 
 - https://gamemaker.io/en/gamemaker - Game Maker
 - https://editor.gdevelop.io/ - GDevelop5
@@ -152,6 +155,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Pixel Art : 
 - https://saint11.org/blog/pixel-art-tutorials/ - Pixel Art Tutorials
+- https://www.spriters-resource.com/ - Website containing 1000s of Pixel art Sprite Resources from existing old NES to 3DS Games
 
 # Pixel Art to Vector Art Convertor ( Images ) : 
 - https://irokaru.github.io/pixel-scaler/ - Converts Single or Multiple / Batch Pixel Art Images into Vector Art Images
