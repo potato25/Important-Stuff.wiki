@@ -14,6 +14,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/richprjcts/status/1490786166026690575
 - https://twitter.com/needleundernail/status/1491549855302496261
 - https://twitter.com/ArsXC
+- https://twitter.com/pickover/status/1479229331499098112
+- https://www.youtube.com/watch?v=d_bPXcKuWIM&feature=youtu.be&ab_channel=Slynyrd
+- https://twitter.com/pickover/status/1481275947236134916
 - https://www.youtube.com/watch?v=ZkRjihsMdp8&ab_channel=pwnisher - **IMPORTANT**
 - https://youtu.be/FgKu2X4Lk4w - **IMPORTANT**
 - https://youtu.be/b0-IkxXyhmY - **IMPORTANT**
@@ -28,6 +31,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Art & Craft : 
 - https://youtu.be/R348P9TVChg
 - https://streetsofzine.com/ - Streets of Antarctica , Australia , Brazil , etc
+- https://youtu.be/MRfIkTwUxIw - Art Ideas
 
 # Biology : 
 - https://t.co/cpI8tWOaXe - Interesting Book containing weird creatures
@@ -49,6 +53,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.pychess.org/
 - https://www.omnichess.club/
 - https://lichess.org/
+- https://twitter.com/pickover/status/1470104951535898625 - Infinite Chess
+- https://www.youtube.com/watch?v=Iy_oYCNhiUI&ab_channel=LexFridman - Infinite Chess
 
 # Color Palette : 
 - https://lospec.com/palette-list - Website to find Color Palettes
@@ -75,6 +81,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://tic80.com/ - Fantasy Console for making Games , Animations
 - https://tic80.com/create - Web Version
 - TIC-80 Wiki : https://github.com/nesbox/TIC-80/wiki
+- https://twitter.com/blinry/status/1467112486952443907 - Interesting TIC-80 Carts
 
 ### 2) Pico - 8 :
 - https://www.lexaloffle.com/pico-8.php - Fantasy Console for making Games , Animations
@@ -159,6 +166,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Illusions : 
 - https://twitter.com/Ham_Ham2001/status/1492565857792233472
+- https://mathworld.wolfram.com/topics/Illusions.html
 
 # Impossible Shapes : 
 - https://im-possible.info/english/library/grey/grey1.html - Website Containing 100s of Impossible shapes
@@ -202,9 +210,21 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/KangarooPhysics/status/1477629883396280327
 - https://twitter.com/mathisstillfun/status/1491484525284806663
 - https://twitter.com/integralsbot/status/1492184646368763905
+- https://twitter.com/infseriesbot/status/1477317303868207105
+- https://twitter.com/potetoichiro/status/1478698041637244929
+- https://twitter.com/potetoichiro/status/1479747628678418433
 - https://twitter.com/pwharris/status/1492278847399682056 - Math Tricks
 - https://twitter.com/mathladyhazel/status/1462090401716875270 - Solving Polynomial Equations
 - https://www.tungsteno.io/post/exp-classification_compact_surfaces/
+- https://twitter.com/pickover/status/1471298238187769860 - Numbers Classification
+
+### Graphs : 
+- https://twitter.com/blinry/status/1467112486952443907
+
+### Desmos : 
+- https://www.reddit.com/r/desmos/
+- https://www.reddit.com/r/desmos/comments/qwmfhw/m%C3%B6bius_transformation/?utm_source=share&utm_medium=web2x&context=3
+- https://www.youtube.com/watch?v=Zz58S4OA3vY&ab_channel=MathEnthusiast314
 
 ### Number Properties : 
 - https://www.archimedes-lab.org/numbers/Num201_500.html
@@ -254,6 +274,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Programming Languages + Esoteric Programming Languages: 
 - https://en.wikipedia.org/wiki/%22Hello,_World!%22_program - Hello World Program in Every Language
 - https://www.dwitter.net/d/15003 - Draw a squiggle and watch it move
+- https://www.youtube.com/watch?v=nDdKIxnEyh0&ab_channel=Pjotsze - Programming Console Game
 - https://www.codingame.com/home - Website to learn coding by making Games
 - https://youtu.be/HM5d-NcXcwA - Video showcasing Software that help you learn Programming by making Games
 - https://twitter.com/andreasgysin/status/1479399473151365125
