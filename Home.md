@@ -5,6 +5,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.tinkercad.com/3d-design - Model 3D Objects
 - https://www.tinkercad.com/codeblocks - Model 3D Objects using Blocks
 - **Blender** : https://www.blender.org/ - 3D Modeling Software
+- **PicoCAD** - https://johanpeitz.itch.io/picocad
 
 # Apps : 
 - https://www.bubble.onl/shop - ( **Cirketz** ) - Interesting 2d Visual Programming Software
