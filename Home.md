@@ -328,11 +328,11 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=6avJHaC3C2U&ab_channel=NDCConferences - Esoteric Programming Languages Presentation
 - https://dev.to/awwsmm/20-intriguing-unusual-and-goofy-programming-languages-238f
 
-#### Befunge : 
+#### i) Befunge : 
 - https://youtu.be/Q8nTPwwCyI4 - **Befunge Tutorial**
 - http://www.frox25.no-ip.org/~mtve/code/eso/bef/chess/ - **Befunge Chess Program**
 
-#### EsoLang Videos:
+#### ii) EsoLang Videos:
 - https://youtu.be/WmpGsV_m15I - Argh!
 - https://www.youtube.com/watch?v=1zMtYi2TNTA&ab_channel=Truttle1 - Logo
 - https://youtu.be/2BvBk-WHHZQ - AsciiDots
