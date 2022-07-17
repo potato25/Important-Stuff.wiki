@@ -239,6 +239,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/jagarikin/status/1294144894043189248
 - https://twitter.com/KangarooPhysics/status/1487882521840959490
 - https://twitter.com/KangarooPhysics/status/1477629883396280327
+- https://twitter.com/pickover/status/1546981661153304576
 - https://twitter.com/mathisstillfun/status/1491484525284806663
 - https://twitter.com/infseriesbot/status/1486286411091550208
 - https://twitter.com/integralsbot/status/1493966370437931011
