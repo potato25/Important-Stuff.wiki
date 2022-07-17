@@ -9,6 +9,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # AI : 
 - https://www.youtube.com/watch?v=LGNiWRhuIoA&ab_channel=ForrestKnight - AI plays Tetris
+- https://www.youtube.com/watch?v=qwrp3lB-jkQ&ab_channel=Pezzza%27sWork - Predator , Prey Sim
 
 # Animation / Game Dev Videos : 
 - https://twitter.com/RowanFuture/status/1486785830605705217
