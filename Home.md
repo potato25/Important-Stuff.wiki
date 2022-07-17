@@ -7,6 +7,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - **Blender** : https://www.blender.org/ - 3D Modeling Software
 - **PicoCAD** - https://johanpeitz.itch.io/picocad
 
+# AI : 
+- https://www.youtube.com/watch?v=LGNiWRhuIoA&ab_channel=ForrestKnight - AI plays Tetris
+
 # Animation / Game Dev Videos : 
 - https://twitter.com/RowanFuture/status/1486785830605705217
 - https://twitter.com/the_mantissa/status/1489212935465582593
@@ -14,6 +17,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/richprjcts/status/1490786166026690575
 - https://twitter.com/needleundernail/status/1491549855302496261
 - https://twitter.com/ArsXC
+- https://twitter.com/tompop99/status/1483069275480940547
 - https://twitter.com/pickover/status/1479229331499098112
 - https://www.youtube.com/watch?v=d_bPXcKuWIM&feature=youtu.be&ab_channel=Slynyrd
 - https://twitter.com/pickover/status/1481275947236134916
@@ -33,9 +37,11 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://streetsofzine.com/ - Streets of Antarctica , Australia , Brazil , etc
 - https://youtu.be/MRfIkTwUxIw - Art Ideas
 
-# Biology : 
+# Biology / Life Sims : 
 - https://t.co/cpI8tWOaXe - Interesting Book containing weird creatures
 - https://twitter.com/spacefillerart/status/1466081712706883586 - Simulation
+- https://www.swimbots.com/genepool/ - Life Sim
+- https://thelifeengine.net/ - Life Sim
 
 # Board Games : 
 - https://boardgamearena.com/welcome - Website to Play 1000s of Board Games online with other Players
@@ -101,6 +107,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Games : 
 - https://gladiabots.com/ - **Gladiabots** - Program Bots to fight with each other
+- Crossout
 - **Patrick's Parabox**
 - https://www.youtube.com/watch?v=U-FYdLolCGI&list=PLuhgk1TKevasNPcljnZ5moE2EXcgFSTlG&index=1&ab_channel=AppUnwrapper - **MechBox 2** : GamePlay
 - https://gmtk.itch.io/platformer-toolkit - Interactive Game Sandbox with Editable Physics
@@ -210,6 +217,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/KangarooPhysics/status/1487882521840959490
 - https://twitter.com/KangarooPhysics/status/1477629883396280327
 - https://twitter.com/mathisstillfun/status/1491484525284806663
+- https://twitter.com/integralsbot/status/1493966370437931011
 - https://twitter.com/integralsbot/status/1492184646368763905
 - https://twitter.com/infseriesbot/status/1477317303868207105
 - https://twitter.com/potetoichiro/status/1478698041637244929
@@ -233,6 +241,11 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://en.wikipedia.org/wiki/42_(number)
 - https://metanumbers.com/2
 - https://primes.utm.edu/curios/home.php
+
+# Mazes : 
+- https://www.youtube.com/watch?v=36Z6sBaQMv8&ab_channel=Mohammad - App
+- https://www.youtube.com/watch?v=hUwjmWXNCNM&ab_channel=Mohammad
+- https://www.youtube.com/watch?v=yuf8cd1eypA&ab_channel=Ferenc - Maze solving Algorithm
 
 # Neural Networks / Evolving Virtual Creatures :
 - https://www.youtube.com/watch?v=3myQK1WXEqE&ab_channel=ReadySetPython - Video about Evolving Racing Cars using **Neural Networks**
