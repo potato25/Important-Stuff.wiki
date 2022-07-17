@@ -131,6 +131,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/t9A69rIqhHM - **Marbles Playing Chess**
 
 # Maths : 
+- https://mathigon.org/polypad#logic - Polypad - Math Playground to build stuff
 - https://youtu.be/_hjRvZYkAgA - Video showing all Regular Polyhedra
 - https://twitter.com/74WTungsteno/status/1456501951517110272 - Video showing Complex Plane Transform
 
