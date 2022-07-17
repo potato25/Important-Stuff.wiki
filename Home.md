@@ -7,6 +7,12 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - **Blender** : https://www.blender.org/ - 3D Modeling Software
 - **PicoCAD** - https://johanpeitz.itch.io/picocad
 
+# Animation / Game Dev Videos : 
+- https://twitter.com/RowanFuture/status/1486785830605705217
+- https://twitter.com/the_mantissa/status/1489212935465582593
+- https://twitter.com/elec_gryphon/status/1490223904681455616
+- https://twitter.com/richprjcts/status/1490786166026690575
+
 # Apps : 
 - https://www.bubble.onl/shop - ( **Cirketz** ) - Interesting 2d Visual Programming Software
 - GLSL / OpenGL - Program to make patterns
@@ -16,6 +22,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://boardgamearena.com/welcome - Website to Play 1000s of Board Games online with other Players
 
 # Cellular Automation : 
+- https://twitter.com/slackermanz/status/1478131275915354119
 ### Game of Life : 
 - https://conwaylife.com/wiki/ - Wiki containing all Game of Life Patterns
 - http://golly.sourceforge.net/ - Software to run Game of Life
@@ -30,6 +37,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Color Palette : 
 - https://lospec.com/palette-list - Website to find Color Palettes
+
+# Comics : 
+- 
 
 # Discord:
 - https://youtu.be/0fWdU8JCT6Y - Video showing game made with **Discord Bot**
@@ -157,11 +167,19 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://oeis.org/ - Number Sequences
 - http://oeis.org/webcam - Random Number Sequences
 - https://www.mathcha.io/ - Online Math Formulas Editor
-- https://www.archimedes-lab.org/numbers/Num201_500.html - Number Properties
 - https://twitter.com/infseriesbot - Infinite Series Sums generating Twitter Bot
 - https://twitter.com/seriesbot_q - Infinite Series Sums generating Twitter Bot
 - https://twitter.com/integralsbot - Twitter Bot generating Integrations
 - https://en.wikipedia.org/wiki/Twelvefold_way - 12 fold , 20 fold way
+- https://twitter.com/potetoichiro/status/1477955651171405825
+- https://twitter.com/jagarikin/status/1294144894043189248
+
+### Number Properties : 
+- https://www.archimedes-lab.org/numbers/Num201_500.html
+- https://proofwiki.org/wiki/42
+- https://en.wikipedia.org/wiki/42_(number)
+- https://metanumbers.com/2
+- https://primes.utm.edu/curios/home.php
 
 # Neural Networks / Evolving Virtual Creatures :
 - https://www.youtube.com/watch?v=3myQK1WXEqE&ab_channel=ReadySetPython - Video about Evolving Racing Cars using **Neural Networks**
@@ -172,6 +190,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/g59nSURxYgk - Google DeepMind AI
 - https://www.youtube.com/watch?v=mA8z0GndiYI&ab_channel=ThomasRay
 
+# Origami / Kirigami : 
+- https://youtu.be/DA-UOlTccmI
+
 # Pattern Generator : 
 - https://www.flaticon.com/pattern/ - Website making Random Patterns
 - http://hexagonal.surge.sh/ - Isometric Tile Pattern Generator
@@ -179,6 +200,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Physics Interactive Tools :
 - https://javalab.org/en/resistance_connection_en/ - Tool Showcasing Electricity Resistance
 - https://javalab.org/en/ - Website Showcasing Interactive Tools for Physics , Chemistry , Biology , Maths
+- https://salgod.itch.io/physics - Physics Sim
 
 # Pixel Art : 
 - https://saint11.org/blog/pixel-art-tutorials/ - Pixel Art Tutorials
@@ -193,12 +215,14 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://pbs.twimg.com/media/Dzrmx3-UYAIopMF?format=jpg&name=large
 - https://nintendoeverything.com/pokemon-leaks-continue-another-round-of-early-sprites-shared-and-more/
 - https://twitter.com/Lewchube/status/1363451830198501377
+- https://twitter.com/Lewchube/status/1485954518768656387
 
 # Programming Languages + Esoteric Programming Languages: 
 - https://en.wikipedia.org/wiki/%22Hello,_World!%22_program - Hello World Program in Every Language
 - https://www.dwitter.net/d/15003 - Draw a squiggle and watch it move
 - https://www.codingame.com/home - Website to learn coding by making Games
 - https://youtu.be/HM5d-NcXcwA - Video showcasing Software that help you learn Programming by making Games
+- https://twitter.com/andreasgysin/status/1479399473151365125
 
 ### 1) Esoteric Programming Languages : 
 - https://esolangs.org/wiki/Main_Page - Official Wiki for Esoteric Programming Languages
