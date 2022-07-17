@@ -9,6 +9,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Apps : 
 - https://www.bubble.onl/shop - ( **Cirketz** ) - Interesting 2d Visual Programming Software
+- GLSL / OpenGL - Program to make patterns
+- P5.js - https://editor.p5js.org/ - JS to make patterns
 
 # Board Games : 
 - https://boardgamearena.com/welcome - Website to Play 1000s of Board Games online with other Players
