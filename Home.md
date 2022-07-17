@@ -25,6 +25,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.omnichess.club/
 - https://lichess.org/
 
+# Color Palette : 
+- https://lospec.com/palette-list - Website to find Color Palettes
+
 # Discord:
 - https://youtu.be/0fWdU8JCT6Y - Video showing game made with **Discord Bot**
 - https://discord.com/developers/applications - **Discord API**
