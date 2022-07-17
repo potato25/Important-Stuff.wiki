@@ -332,6 +332,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/WmpGsV_m15I - Argh!
 - https://www.youtube.com/watch?v=1zMtYi2TNTA&ab_channel=Truttle1 - Logo
 - https://youtu.be/2BvBk-WHHZQ - AsciiDots
+- https://youtu.be/5wnlYIQKPXM - JSF**ck
 
 ### 2) Emoji Programming Languages :
 - https://www.reddit.com/r/shittyprogramming/comments/4p2tsl/emotive_programming_in_xcode/
