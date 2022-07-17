@@ -72,6 +72,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Comics : 
 - http://neorice.com/archive
 
+# Contraptions : 
+- Rube Goldberg Machine
+- https://www.youtube.com/c/JosephsMachines/videos - Channel showcasing various contraptions
+
 # Discord :
 - https://youtu.be/0fWdU8JCT6Y - Video showing game made with **Discord Bot**
 - https://discord.com/developers/applications - **Discord API**
@@ -251,6 +255,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=36Z6sBaQMv8&ab_channel=Mohammad - App
 - https://www.youtube.com/watch?v=hUwjmWXNCNM&ab_channel=Mohammad
 - https://www.youtube.com/watch?v=yuf8cd1eypA&ab_channel=Ferenc - Maze solving Algorithm
+
+# Mechanics : 
+- https://www.youtube.com/watch?v=E010Zj9dYKg&list=PLtlxmZWJsU4JbkDSYnzE2ghF_guHNnf0T&ab_channel=MathteachChannel - Desmos Linkages
+- https://www.youtube.com/user/thang010146/videos - Showcasing various Mechanisms
 
 # Neural Networks / Evolving Virtual Creatures :
 - https://www.youtube.com/watch?v=3myQK1WXEqE&ab_channel=ReadySetPython - Video about Evolving Racing Cars using **Neural Networks**
