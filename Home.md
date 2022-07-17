@@ -130,13 +130,14 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/_hjRvZYkAgA - Video showing all Regular Polyhedra
 - https://twitter.com/74WTungsteno/status/1456501951517110272 - Video showing Complex Plane Transform
 
-# Neural Networks :
+# Neural Networks / Evolving Virtual Creatures :
 - https://www.youtube.com/watch?v=3myQK1WXEqE&ab_channel=ReadySetPython - Video about Evolving Racing Cars using **Neural Networks**
 - https://keiwan.itch.io/evolution - ( Web ) App about Evolving Creatures to Walk , Climb , Jump
 - https://www.youtube.com/watch?v=GOFws_hhZs8&list=PLrUdxfaFpuuK0rj55Rhc187Tn9vvxck7t&ab_channel=carykh - Evolving Car Playlist
 - https://www.youtube.com/watch?v=csZ9JZcuBfE&ab_channel=DanLessin
 - https://youtu.be/pgaEE27nsQw
 - https://youtu.be/g59nSURxYgk - Google DeepMind AI
+- https://www.youtube.com/watch?v=mA8z0GndiYI&ab_channel=ThomasRay
 
 # Physics Interactive Tools :
 - https://javalab.org/en/resistance_connection_en/ - Tool Showcasing Electricity Resistance
