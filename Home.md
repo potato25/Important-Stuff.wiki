@@ -12,6 +12,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/the_mantissa/status/1489212935465582593
 - https://twitter.com/elec_gryphon/status/1490223904681455616
 - https://twitter.com/richprjcts/status/1490786166026690575
+- https://twitter.com/needleundernail/status/1491549855302496261
 - https://www.youtube.com/watch?v=ZkRjihsMdp8&ab_channel=pwnisher - **IMPORTANT**
 - https://youtu.be/FgKu2X4Lk4w - **IMPORTANT**
 - https://youtu.be/b0-IkxXyhmY - **IMPORTANT**
@@ -20,6 +21,14 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.bubble.onl/shop - ( **Cirketz** ) - Interesting 2d Visual Programming Software
 - GLSL / OpenGL - Program to make patterns
 - P5.js - https://editor.p5js.org/ - JS to make patterns
+- https://kenney.itch.io/creature-mixer - Creature Generator
+
+# Art & Craft : 
+- https://youtu.be/R348P9TVChg
+- https://streetsofzine.com/ - Streets of Antarctica , Australia , Brazil , etc
+
+# Biology : 
+- https://t.co/cpI8tWOaXe - Interesting Book containing weird creatures
 
 # Board Games : 
 - https://boardgamearena.com/welcome - Website to Play 1000s of Board Games online with other Players
@@ -40,6 +49,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Color Palette : 
 - https://lospec.com/palette-list - Website to find Color Palettes
+
+# Comics : 
+- http://neorice.com/archive
 
 # Discord :
 - https://youtu.be/0fWdU8JCT6Y - Video showing game made with **Discord Bot**
@@ -64,6 +76,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### 2) Pico - 8 :
 - https://www.lexaloffle.com/pico-8.php - Fantasy Console for making Games , Animations
 - https://www.pico-8-edu.com/ - Free Web Version
+- https://munro.itch.io/tweetcarts - Cool Pico-8 Cart
+- https://www.lexaloffle.com/bbs/?pid=99910#p - Cool Pico-8 Cart
 
 ### 3) Fancade : 
 - Fantasy Console for Building Games
@@ -175,10 +189,13 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/seriesbot_q - Infinite Series Sums generating Twitter Bot
 - https://twitter.com/integralsbot - Twitter Bot generating Integrations
 - https://en.wikipedia.org/wiki/Twelvefold_way - 12 fold , 20 fold way
+- https://habr.com/ru/company/ruvds/blog/565382/ - Important Maths Curves , Graphs
 - https://twitter.com/potetoichiro/status/1477955651171405825
 - https://twitter.com/jagarikin/status/1294144894043189248
 - https://twitter.com/KangarooPhysics/status/1487882521840959490
 - https://twitter.com/KangarooPhysics/status/1477629883396280327
+- https://twitter.com/mathisstillfun/status/1491484525284806663
+- https://www.tungsteno.io/post/exp-classification_compact_surfaces/
 
 ### Number Properties : 
 - https://www.archimedes-lab.org/numbers/Num201_500.html
@@ -230,6 +247,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.codingame.com/home - Website to learn coding by making Games
 - https://youtu.be/HM5d-NcXcwA - Video showcasing Software that help you learn Programming by making Games
 - https://twitter.com/andreasgysin/status/1479399473151365125
+- http://www.sizecoding.org/wiki/Main_Page - Sizecoding wiki
+- http://www.sizecoding.org/wiki/Fantasy_consoles - Sizecoding wiki
+- https://codegolf.stackexchange.com/ - Code Golfing Stack Exchange Website
+- https://www.deconbatch.com/2021/10/node-garden.02.html
 
 ### 1) Esoteric Programming Languages : 
 - https://esolangs.org/wiki/Main_Page - Official Wiki for Esoteric Programming Languages
