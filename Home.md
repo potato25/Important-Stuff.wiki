@@ -58,6 +58,18 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - Interesting Nitrome Games are Leap Day , Super Leap Day , Redungeon , Rust Bucket , Gun Brick , Gun Brick Reloaded
 - https://www.nitrome.com/mobile/?app=leapday - **Leap Day** - Game with new Levels Everyday - For Android + IOS
 - https://www.nitrome.com/mobile/?app=superleapday - **Super Leap Day** - Game with new Levels Everyday - For IOS Only
+- http://www.nitrome.com/games/megamash/#.YtNa9nZBzIU - **Mega Mash** - Game Combining different genres of game into one
+- https://www.youtube.com/watch?v=JDLDxq9cu-Q&list=PLM9P9F34B1FxapZKHeUkNqGDl9Ms0bMG5&ab_channel=OldSimba - Mega Mash Gameplay
+
+- If you like Simulation / Management Games , then All **Kairosoft** Games are Good : https://play.google.com/store/apps/dev?id=7710637777904825280
+
+### Bart Bonte ### : 
+- https://play.google.com/store/apps/details?id=air.com.bartbonte.blue - Blue
+- https://play.google.com/store/apps/details?id=air.com.bartbonte.black - Black
+- https://play.google.com/store/apps/details?id=air.com.bartbonte.green - Green
+- https://play.google.com/store/apps/details?id=air.com.bartbonte.yellow - Yellow
+- https://play.google.com/store/apps/details?id=air.com.bartbonte.red - Red
+- https://play.google.com/store/apps/details?id=air.com.bartbonte.pink - Pink
 
 ### There is No Game ( Game ) : 
 - https://store.steampowered.com/app/1240210/There_Is_No_Game_Wrong_Dimension/ - Game Link
