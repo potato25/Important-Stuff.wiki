@@ -55,6 +55,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - Fantasy Console for Building Games
 - https://play.fancade.com/ - Browser Version
 - https://play.google.com/store/apps/details?id=com.martinmagni.fancade - Android Version
+- https://www.youtube.com/channel/UC7SyxdXQYENCrdOgaRsHIrA/videos - Channel showcasing Fancade Games every week
 
 ### 4) Curated List of Fantasy Consoles : 
 - https://github.com/paladin-t/fantasy - Link to list of Fantasy Consoles
@@ -74,6 +75,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=JDLDxq9cu-Q&list=PLM9P9F34B1FxapZKHeUkNqGDl9Ms0bMG5&ab_channel=OldSimba - Mega Mash Gameplay
 - If you like Simulation / Management Games , then All **Kairosoft** Games are Good : https://play.google.com/store/apps/dev?id=7710637777904825280
 - https://youtu.be/o1JX4_k4HaM - **36 in 1 Pong Game**
+- https://www.nintendo.com/store/products/supermash-switch/ - SuperMash - Nintendo Switch
 
 ### Bart Bonte : 
 - https://play.google.com/store/apps/details?id=air.com.bartbonte.blue - Blue
