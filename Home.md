@@ -281,6 +281,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://keiwan.itch.io/evolution - ( Web ) App about Evolving Creatures to Walk , Climb , Jump
 - https://www.youtube.com/watch?v=GOFws_hhZs8&list=PLrUdxfaFpuuK0rj55Rhc187Tn9vvxck7t&ab_channel=carykh - Evolving Car Playlist
 - https://www.youtube.com/watch?v=csZ9JZcuBfE&ab_channel=DanLessin
+- https://www.youtube.com/watch?v=om7UAUQFVmg&ab_channel=CIGroup
 - https://youtu.be/pgaEE27nsQw
 - https://youtu.be/g59nSURxYgk - Google DeepMind AI
 - https://www.youtube.com/watch?v=mA8z0GndiYI&ab_channel=ThomasRay
