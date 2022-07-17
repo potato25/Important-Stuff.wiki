@@ -153,8 +153,13 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://functions.wolfram.com/ - All Math Functions Formulas by Wolfram
 - https://encyclopediaofmath.org/wiki/Special:AllPages - Encyclopedia of Mathematics
 - https://oeis.org/ - Number Sequences
+- http://oeis.org/webcam - Random Number Sequences
 - https://www.mathcha.io/ - Online Math Formulas Editor
 - https://www.archimedes-lab.org/numbers/Num201_500.html - Number Properties
+- https://twitter.com/infseriesbot - Infinite Series Sums generating Twitter Bot
+- https://twitter.com/seriesbot_q - Infinite Series Sums generating Twitter Bot
+- https://twitter.com/integralsbot - Twitter Bot generating Integrations
+- https://en.wikipedia.org/wiki/Twelvefold_way - 12 fold , 20 fold way
 
 # Neural Networks / Evolving Virtual Creatures :
 - https://www.youtube.com/watch?v=3myQK1WXEqE&ab_channel=ReadySetPython - Video about Evolving Racing Cars using **Neural Networks**
