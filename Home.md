@@ -65,6 +65,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.pychess.org/
 - https://www.omnichess.club/
 - https://lichess.org/
+
+### Videos :
 - https://twitter.com/pickover/status/1470104951535898625 - Infinite Chess
 - https://www.youtube.com/watch?v=Iy_oYCNhiUI&ab_channel=LexFridman - Infinite Chess
 - https://www.youtube.com/watch?v=1_bVL1FG2gI&ab_channel=TalkMathWithYourFriends - Infinite Chess
