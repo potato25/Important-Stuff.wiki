@@ -13,6 +13,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/elec_gryphon/status/1490223904681455616
 - https://twitter.com/richprjcts/status/1490786166026690575
 - https://twitter.com/needleundernail/status/1491549855302496261
+- https://twitter.com/ArsXC
 - https://www.youtube.com/watch?v=ZkRjihsMdp8&ab_channel=pwnisher - **IMPORTANT**
 - https://youtu.be/FgKu2X4Lk4w - **IMPORTANT**
 - https://youtu.be/b0-IkxXyhmY - **IMPORTANT**
@@ -22,6 +23,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - GLSL / OpenGL - Program to make patterns
 - P5.js - https://editor.p5js.org/ - JS to make patterns
 - https://kenney.itch.io/creature-mixer - Creature Generator
+- https://kenney.itch.io/ship-mixer - Plane Generator
 
 # Art & Craft : 
 - https://youtu.be/R348P9TVChg
@@ -154,6 +156,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.puzzlescript.net/ - PuzzleScript
 - https://scratch.mit.edu/ - Scratch
 
+# Illusions : 
+- https://twitter.com/Ham_Ham2001/status/1492565857792233472
+
 # Impossible Shapes : 
 - https://im-possible.info/english/library/grey/grey1.html - Website Containing 100s of Impossible shapes
 - https://im-possible.info/english/anim/index.html
@@ -195,6 +200,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/KangarooPhysics/status/1487882521840959490
 - https://twitter.com/KangarooPhysics/status/1477629883396280327
 - https://twitter.com/mathisstillfun/status/1491484525284806663
+- https://twitter.com/integralsbot/status/1492184646368763905
+- https://twitter.com/pwharris/status/1492278847399682056 - Math Tricks
+- https://twitter.com/mathladyhazel/status/1462090401716875270 - Solving Polynomial Equations
 - https://www.tungsteno.io/post/exp-classification_compact_surfaces/
 
 ### Number Properties : 
@@ -227,6 +235,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Pixel Art : 
 - https://saint11.org/blog/pixel-art-tutorials/ - Pixel Art Tutorials
+- https://twitter.com/Sadface_RL/status/1458712832581713924 - Pixel Art Face Tutorial
 - https://twitter.com/NotCleverTom/status/1491130381718163457
 - https://www.spriters-resource.com/ - Website containing 1000s of Pixel art Sprite Resources from existing old NES to 3DS Games
 
