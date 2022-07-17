@@ -75,7 +75,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Contraptions : 
 - Rube Goldberg Machine
 - https://www.youtube.com/c/JosephsMachines/videos - Channel showcasing various contraptions
-### Contraptions : 
+### Lego Contraptions : 
 - https://www.youtube.com/user/BeyondTheBrickTV/videos - Channel showcasing Lego Great Ball Contraption ( Eg : https://youtu.be/saR-YYsrtb8 )
 
 # Discord :
