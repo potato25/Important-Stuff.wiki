@@ -330,7 +330,6 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/Lewchube/status/1485954518768656387
 
 # Programming Languages + Esoteric Programming Languages: 
-- https://en.wikipedia.org/wiki/%22Hello,_World!%22_program - Hello World Program in Every Language
 - https://www.dwitter.net/d/15003 - Draw a squiggle and watch it move
 - https://www.youtube.com/watch?v=nDdKIxnEyh0&ab_channel=Pjotsze - Programming Console Game
 - https://www.codingame.com/home - Website to learn coding by making Games
@@ -341,7 +340,12 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://codegolf.stackexchange.com/ - Code Golfing Stack Exchange Website
 - https://www.deconbatch.com/2021/10/node-garden.02.html
 
-### 1) Esoteric Programming Languages : 
+### 1) Hello World Program in Every Language : 
+- https://en.wikipedia.org/wiki/%22Hello,_World!%22_program
+- http://helloworldcollection.de/
+- https://github.com/leachim6/hello-world
+
+### 2) Esoteric Programming Languages : 
 - https://esolangs.org/wiki/Main_Page - Official Wiki for Esoteric Programming Languages
 - https://tio.run/# - Website to run Different Esoteric Programming Languages online
 - https://www.youtube.com/c/Truttle1/featured - Channel showing different Esoteric Programming Languages
@@ -358,12 +362,12 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/2BvBk-WHHZQ - AsciiDots
 - https://youtu.be/5wnlYIQKPXM - JSF**ck
 
-### 2) Emoji Programming Languages :
+### 3) Emoji Programming Languages :
 - https://www.reddit.com/r/shittyprogramming/comments/4p2tsl/emotive_programming_in_xcode/
 - http://conorobrien-foxx.github.io/Emotinomicon/int.html - Emoji Programming Website + Console
 - http://sarahnathanson.github.io/EmojiCoder/ - Emoji Coder - Compiler
 
-### 3) Obfuscated Code :
+### 4) Obfuscated Code :
 - Encoding Code to make it hard to read / Bizarre codes that shouldn't work
 - https://en.wikipedia.org/wiki/Obfuscation_(software)
 - https://en.wikipedia.org/wiki/International_Obfuscated_C_Code_Contest
@@ -371,11 +375,11 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.ioccc.org/years.html#2020 - Website for Obfuscated C Programming Contest
 - https://en.wikipedia.org/wiki/Just_another_Perl_hacker 
 
-### 4) Polyglot : 
+### 5) Polyglot : 
 - Code that runs in multiple programming Languages
 - https://en.wikipedia.org/wiki/Polyglot_(computing)
 
-### 5) Quines : 
+### 6) Quines : 
 - Program that prints it's own code
 - https://en.wikipedia.org/wiki/Quine_(computing) - Quine Wiki Page
 - https://esolangs.org/wiki/List_of_quines - List of Esoteric Programming Languages Quine Codes
