@@ -344,6 +344,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://en.wikipedia.org/wiki/%22Hello,_World!%22_program
 - http://helloworldcollection.de/
 - https://github.com/leachim6/hello-world
+- https://codegolf.stackexchange.com/questions/55422/hello-world?page=1&tab=scoredesc#tab-top
 
 ### 2) Wiki of Same Program in Multiple Languages :
 - Wikipedia of program , like prime numbers written in multiple languages like C , C# , C++ , Java , R , Lua , ruby , Perl , JS , etc 
@@ -387,6 +388,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - Program that prints it's own code
 - https://en.wikipedia.org/wiki/Quine_(computing) - Quine Wiki Page
 - https://esolangs.org/wiki/List_of_quines - List of Esoteric Programming Languages Quine Codes
+- https://codegolf.stackexchange.com/questions/69/golf-you-a-quine-for-great-good
 
 # Sandboxes : 
 - https://store.steampowered.com/app/808100/Galimulator/ - **Galimulator** - Space Civilization Sandbox
