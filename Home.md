@@ -345,7 +345,11 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - http://helloworldcollection.de/
 - https://github.com/leachim6/hello-world
 
-### 2) Esoteric Programming Languages : 
+### 2) Wiki of Same Program in Multiple Languages :
+- Wikipedia of program , like prime numbers written in multiple languages like C , C# , C++ , Java , R , Lua , ruby , Perl , JS , etc 
+- http://rosettacode.org/wiki/Rosetta_Code
+
+### 3) Esoteric Programming Languages : 
 - https://esolangs.org/wiki/Main_Page - Official Wiki for Esoteric Programming Languages
 - https://tio.run/# - Website to run Different Esoteric Programming Languages online
 - https://www.youtube.com/c/Truttle1/featured - Channel showing different Esoteric Programming Languages
@@ -362,12 +366,12 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/2BvBk-WHHZQ - AsciiDots
 - https://youtu.be/5wnlYIQKPXM - JSF**ck
 
-### 3) Emoji Programming Languages :
+### 4) Emoji Programming Languages :
 - https://www.reddit.com/r/shittyprogramming/comments/4p2tsl/emotive_programming_in_xcode/
 - http://conorobrien-foxx.github.io/Emotinomicon/int.html - Emoji Programming Website + Console
 - http://sarahnathanson.github.io/EmojiCoder/ - Emoji Coder - Compiler
 
-### 4) Obfuscated Code :
+### 5) Obfuscated Code :
 - Encoding Code to make it hard to read / Bizarre codes that shouldn't work
 - https://en.wikipedia.org/wiki/Obfuscation_(software)
 - https://en.wikipedia.org/wiki/International_Obfuscated_C_Code_Contest
@@ -375,11 +379,11 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.ioccc.org/years.html#2020 - Website for Obfuscated C Programming Contest
 - https://en.wikipedia.org/wiki/Just_another_Perl_hacker 
 
-### 5) Polyglot : 
+### 6) Polyglot : 
 - Code that runs in multiple programming Languages
 - https://en.wikipedia.org/wiki/Polyglot_(computing)
 
-### 6) Quines : 
+### 7) Quines : 
 - Program that prints it's own code
 - https://en.wikipedia.org/wiki/Quine_(computing) - Quine Wiki Page
 - https://esolangs.org/wiki/List_of_quines - List of Esoteric Programming Languages Quine Codes
