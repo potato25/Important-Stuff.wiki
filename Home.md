@@ -257,6 +257,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.tungsteno.io/post/exp-classification_compact_surfaces/
 - https://twitter.com/pickover/status/1471298238187769860 - Numbers Classification
 
+### Calculators : 
+- https://www.omnicalculator.com - Website containing 100s of Math and other calculators
+
 ### Graphs : 
 - https://twitter.com/blinry/status/1467112486952443907
 - https://twitter.com/abakcus/status/1493255276077670403 - Heart Graphs
