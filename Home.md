@@ -382,6 +382,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 ### 6) Polyglot : 
 - Code that runs in multiple programming Languages
+- https://codegolf.stackexchange.com/questions/102370/add-a-language-to-a-polyglot?answertab=createdasc#tab-top
 - https://en.wikipedia.org/wiki/Polyglot_(computing)
 
 ### 7) Quines : 
