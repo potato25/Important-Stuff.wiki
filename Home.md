@@ -55,6 +55,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/c/MangoTownPlays/videos - Channel playing different Board games , chess variants
 - https://www.youtube.com/watch?v=qM1oOH1Qjlw&ab_channel=VvL - Study of Infinite Board Games
 
+# Calculators : 
+- https://www.omnicalculator.com - Website containing 100s of Math and other calculators
+
 # Cellular Automation : 
 - https://twitter.com/slackermanz/status/1478131275915354119
 ### Game of Life : 
@@ -256,9 +259,6 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/mathladyhazel/status/1462090401716875270 - Solving Polynomial Equations
 - https://www.tungsteno.io/post/exp-classification_compact_surfaces/
 - https://twitter.com/pickover/status/1471298238187769860 - Numbers Classification
-
-### Calculators : 
-- https://www.omnicalculator.com - Website containing 100s of Math and other calculators
 
 ### Graphs : 
 - https://twitter.com/blinry/status/1467112486952443907
