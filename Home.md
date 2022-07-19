@@ -20,6 +20,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/everfreshdesign/status/1473300691498192904
 - https://twitter.com/everfreshdesign/status/1466736497491595269
 - https://twitter.com/alyshachua2/status/1485078727486996483
+- https://twitter.com/OOCCouchGags/status/1490096310430707713
 - https://twitter.com/oo_kk_aa/status/1485423173067628544
 - https://twitter.com/ArsXC
 - https://twitter.com/tompop99/status/1483069275480940547
