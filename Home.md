@@ -78,6 +78,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=Iy_oYCNhiUI&ab_channel=LexFridman - Infinite Chess
 - https://www.youtube.com/watch?v=1_bVL1FG2gI&ab_channel=TalkMathWithYourFriends - Infinite Chess
 
+### Study of Chess : 
+-https://math.stackexchange.com/questions/3270282/chess-board-knight-distance?noredirect=1&lq=1 - Chess Board Knight Distance
+
 # Color Palette : 
 - https://lospec.com/palette-list - Website to find Color Palettes
 
