@@ -153,6 +153,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://play.google.com/store/apps/details?id=air.com.bartbonte.red - Red
 - https://play.google.com/store/apps/details?id=air.com.bartbonte.pink - Pink
 
+### NES / SNES / GB / GBA etc Games : 
+- https://youtu.be/c-ki9KoViuc - Mario Party Advance All Mini Games
+
 ### There is No Game ( Game ) : 
 - https://store.steampowered.com/app/1240210/There_Is_No_Game_Wrong_Dimension/ - Game Link
 - https://youtu.be/0dZSZppXN-4 - Walkthrough 
