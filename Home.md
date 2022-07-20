@@ -130,7 +130,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://github.com/paladin-t/fantasy - Link to list of Fantasy Consoles
 
 ### 5) Videos : 
-- - https://youtu.be/Nh3W_6kOlG4 - Vintage console carts showreel
+- https://youtu.be/Nh3W_6kOlG4 - Vintage console carts showreel
 
 # Games : 
 - https://gladiabots.com/ - **Gladiabots** - Program Bots to fight with each other
