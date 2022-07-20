@@ -27,7 +27,6 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/pickover/status/1479229331499098112
 - https://www.youtube.com/watch?v=d_bPXcKuWIM&feature=youtu.be&ab_channel=Slynyrd
 - https://twitter.com/pickover/status/1481275947236134916
-- https://youtu.be/Nh3W_6kOlG4 - Vintage console carts showreel
 - https://www.youtube.com/watch?v=ZkRjihsMdp8&ab_channel=pwnisher - **IMPORTANT**
 - https://youtu.be/FgKu2X4Lk4w - **IMPORTANT**
 - https://youtu.be/b0-IkxXyhmY - **IMPORTANT**
@@ -129,6 +128,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 ### 4) Curated List of Fantasy Consoles : 
 - https://github.com/paladin-t/fantasy - Link to list of Fantasy Consoles
+
+### 5) Videos : 
+- - https://youtu.be/Nh3W_6kOlG4 - Vintage console carts showreel
 
 # Games : 
 - https://gladiabots.com/ - **Gladiabots** - Program Bots to fight with each other
