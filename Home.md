@@ -73,6 +73,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.pychess.org/
 - https://www.omnichess.club/
 - https://lichess.org/
+- https://free-chazz-fe.herokuapp.com/ - Procedural Chess Generator with Random Pieces , Random move patterns
 
 ### Videos :
 - https://twitter.com/pickover/status/1470104951535898625 - Infinite Chess
