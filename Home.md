@@ -198,6 +198,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Game Theory : 
 - https://youtu.be/Y7hm0Xeicus - Conway's Checkers
+- https://www.youtube.com/watch?v=Or0uWM9bT5w&ab_channel=Numberphile2 - Conway's Checkers Proof
 
 # Gaming Engines : 
 - https://gamemaker.io/en/gamemaker - Game Maker
