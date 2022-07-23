@@ -141,6 +141,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### 5) Videos : 
 - https://youtu.be/Nh3W_6kOlG4 - Vintage console carts showreel
 
+# Fractals : 
+- https://www.youtube.com/watch?v=-RdOwhmqP5s&ab_channel=3Blue1Brown
+
 # Games : 
 - https://gladiabots.com/ - **Gladiabots** - Program Bots to fight with each other
 - Bad Piggies - https://play.google.com/store/apps/details?id=com.rovio.BadPiggies&hl=en_IN&gl=US
