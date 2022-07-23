@@ -34,6 +34,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Apps / Websites : 
 - https://ptol.github.io/hexyzland/ - Online Software to make pattern animations using programming
 - https://tixy.land/ - Online Software to make pattern animations using programming
+- https://sliderland.blinry.org/ - Online Software to make pattern animations using programming
 - https://www.bubble.onl/shop - ( **Cirketz** ) - Interesting 2d Visual Programming Software
 - GLSL / OpenGL - Program to make patterns
 - P5.js - https://editor.p5js.org/ - JS to make patterns
