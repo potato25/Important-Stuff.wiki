@@ -50,6 +50,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Artificial Life : 
 - https://www.youtube.com/watch?v=7-97RhAZhXI&ab_channel=NeatAI - Video on Lenia
+- https://www.youtube.com/watch?v=Z_zmZ23grXE&ab_channel=CodeParade
 
 # Biology / Life Sims : 
 - https://t.co/cpI8tWOaXe - Interesting Book containing weird creatures
