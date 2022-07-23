@@ -413,6 +413,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://esolangs.org/wiki/List_of_quines - List of Esoteric Programming Languages Quine Codes
 - https://codegolf.stackexchange.com/questions/69/golf-you-a-quine-for-great-good
 
+### 8) Visual Programming Languages : 
+- https://github.com/ivanreese/visual-programming-codex - Github Repository containing links to all Visual Programming Languages
+
 # Sandboxes : 
 - https://store.steampowered.com/app/808100/Galimulator/ - **Galimulator** - Space Civilization Sandbox
 - https://onemanband.itch.io/the-sequence - **The Sequence** - Game
