@@ -196,6 +196,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://jaredbrandjes.itch.io/awesome-game-idea-generator - Game Idea Generator
 - https://ygd.bafta.org/resources/game-idea-generator - Game Idea Generator
 
+# Game Theory : 
+- https://youtu.be/Y7hm0Xeicus - Conway's Checkers
+
 # Gaming Engines : 
 - https://gamemaker.io/en/gamemaker - Game Maker
 - https://editor.gdevelop.io/ - GDevelop5
