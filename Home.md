@@ -415,6 +415,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - Cell Based Sandbox Game
 - https://youtu.be/N-BbgqOjIqk - Original Game Video
 - https://appabtw.itch.io/cell-machine-mystic-mod-appas-minor-texture-improvements - Free Online Mystic Mod Sandbox
+- https://www.youtube.com/watch?v=OemU9wlD2K8&ab_channel=TheTrashCell - Cell Machine mod with hundreds of cells
 
 # Screen Recorder : 
 - https://obsproject.com/ - **OBS**
