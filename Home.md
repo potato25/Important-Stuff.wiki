@@ -375,6 +375,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/c/Truttle1/featured - Channel showing different Esoteric Programming Languages
 - https://www.youtube.com/watch?v=6avJHaC3C2U&ab_channel=NDCConferences - Esoteric Programming Languages Presentation
 - https://dev.to/awwsmm/20-intriguing-unusual-and-goofy-programming-languages-238f
+- https://youtu.be/rY413t5fArw - Programming in Calculator
 
 #### i) Befunge : 
 - https://youtu.be/Q8nTPwwCyI4 - **Befunge Tutorial**
