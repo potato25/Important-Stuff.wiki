@@ -258,6 +258,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/integralsbot - Twitter Bot generating Integrations
 - https://en.wikipedia.org/wiki/Twelvefold_way - 12 fold , 20 fold way
 - https://habr.com/ru/company/ruvds/blog/565382/ - Important Maths Curves , Graphs
+- https://youtu.be/gvqbIeGI8IE - Magic Square
 - https://twitter.com/potetoichiro/status/1477955651171405825
 - https://twitter.com/jagarikin/status/1294144894043189248
 - https://twitter.com/KangarooPhysics/status/1487882521840959490
