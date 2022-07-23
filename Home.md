@@ -48,6 +48,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://streetsofzine.com/ - Streets of Antarctica , Australia , Brazil , etc
 - https://youtu.be/MRfIkTwUxIw - Art Ideas
 
+# Artificial Life : 
+- https://www.youtube.com/watch?v=7-97RhAZhXI&ab_channel=NeatAI - Video on Lenia
+
 # Biology / Life Sims : 
 - https://t.co/cpI8tWOaXe - Interesting Book containing weird creatures
 - https://twitter.com/spacefillerart/status/1466081712706883586 - Simulation
