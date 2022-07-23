@@ -317,6 +317,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=E010Zj9dYKg&list=PLtlxmZWJsU4JbkDSYnzE2ghF_guHNnf0T&ab_channel=MathteachChannel - Desmos Linkages
 - https://www.youtube.com/user/thang010146/videos - Showcasing various Mechanisms
 
+# Microsoft : 
+### Excel : 
+- https://youtu.be/IrVA1BBHFHw - Rollercoaster in Excel
+
 # Neural Networks / Evolving Virtual Creatures :
 - https://www.youtube.com/watch?v=3myQK1WXEqE&ab_channel=ReadySetPython - Video about Evolving Racing Cars using **Neural Networks**
 - https://keiwan.itch.io/evolution - ( Web ) App about Evolving Creatures to Walk , Climb , Jump
