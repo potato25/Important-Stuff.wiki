@@ -213,6 +213,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/Y7hm0Xeicus - Conway's Checkers
 - https://www.youtube.com/watch?v=Or0uWM9bT5w&ab_channel=Numberphile2 - Conway's Checkers Proof
 - https://youtu.be/VTDKqW_GLkw
+- https://www.youtube.com/watch?v=sxiKlOK3EJY&ab_channel=CodeParade
 
 # Gaming Engines : 
 - https://gamemaker.io/en/gamemaker - Game Maker
