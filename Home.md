@@ -54,6 +54,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=Z_zmZ23grXE&ab_channel=CodeParade
 - https://www.youtube.com/watch?v=UPduBpe91AY&ab_channel=ArtemYashin
 
+# ASCII : 
+- https://youtu.be/ztlNvaiT-K8 - Ascii Animation
+
 # Biology / Life Sims : 
 - https://t.co/cpI8tWOaXe - Interesting Book containing weird creatures
 - https://twitter.com/spacefillerart/status/1466081712706883586 - Simulation
