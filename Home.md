@@ -219,6 +219,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=Or0uWM9bT5w&ab_channel=Numberphile2 - Conway's Checkers Proof
 - https://youtu.be/VTDKqW_GLkw
 - https://www.youtube.com/watch?v=sxiKlOK3EJY&ab_channel=CodeParade
+- https://youtu.be/xV1aKUdlljU - Firing squad synchronization problem
 
 # Gaming Engines : 
 - https://gamemaker.io/en/gamemaker - Game Maker
