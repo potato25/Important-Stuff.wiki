@@ -270,6 +270,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/RtbQU36PVtA
 - https://youtu.be/t9A69rIqhHM - **Marbles Playing Chess**
 - https://www.youtube.com/watch?v=8BOvLL8ok8I&ab_channel=TheActionLab - Computer running with marbles
+- https://www.youtube.com/watch?v=i1e0T7lAELQ&ab_channel=CodeBullet - Marble calculator
 
 # Maths : 
 - https://mathigon.org/polypad#logic - Polypad - Math Playground to build stuff
