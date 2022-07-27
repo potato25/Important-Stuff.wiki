@@ -459,6 +459,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 ### 10) OS : 
 - https://www.youtube.com/watch?v=hbg-QgKOdac&ab_channel=ChrisTitusTech - Star Trek OS
+- https://www.youtube.com/watch?v=Drd5qA4bsaM&ab_channel=N3ttX
 
 # Sandboxes : 
 - https://store.steampowered.com/app/808100/Galimulator/ - **Galimulator** - Space Civilization Sandbox
