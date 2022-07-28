@@ -356,6 +356,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/pgaEE27nsQw
 - https://youtu.be/g59nSURxYgk - Google DeepMind AI
 - https://www.youtube.com/watch?v=mA8z0GndiYI&ab_channel=ThomasRay
+- https://www.youtube.com/watch?v=Rs_rAxEsAvI&ab_channel=freeCodeCamp.org - Self Driving car sim animation in JS with Neural Networks
 
 # Origami / Kirigami : 
 - https://youtu.be/DA-UOlTccmI
