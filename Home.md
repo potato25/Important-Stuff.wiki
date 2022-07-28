@@ -64,6 +64,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/dfe3VK7H6uI - ASCII Game
 - https://youtu.be/VPvqiTWpDII - Ascii Game
 
+# Automation : 
+- https://www.youtube.com/watch?v=PXMJ6FS7llk&ab_channel=freeCodeCamp.org - Python Automation
+
 # Biology / Life Sims : 
 - https://t.co/cpI8tWOaXe - Interesting Book containing weird creatures
 - https://twitter.com/spacefillerart/status/1466081712706883586 - Simulation
