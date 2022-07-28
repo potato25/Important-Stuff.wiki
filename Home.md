@@ -309,6 +309,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/mathladyhazel/status/1462090401716875270 - Solving Polynomial Equations
 - https://www.tungsteno.io/post/exp-classification_compact_surfaces/
 - https://twitter.com/pickover/status/1471298238187769860 - Numbers Classification
+- https://faculty.evansville.edu/ck6/encyclopedia/etc.html - Encyclopedia of Triangle Centers
 
 ### Graphs : 
 - https://twitter.com/blinry/status/1467112486952443907
