@@ -6,7 +6,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.tinkercad.com/codeblocks - Model 3D Objects using Blocks
 - **Blender** : https://www.blender.org/ - 3D Modeling Software
 - **PicoCAD** - https://johanpeitz.itch.io/picocad
-- https://app.spline.design/files - Design 3D Models + Animations in Web Browser
+- https://app.spline.design/files - Spline - Design 3D Models + Animations in Web Browser
+- https://www.youtube.com/c/splinetool/videos - Spline Tutorial
 
 # AI : 
 - https://www.youtube.com/watch?v=LGNiWRhuIoA&ab_channel=ForrestKnight - AI plays Tetris
