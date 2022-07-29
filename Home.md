@@ -232,6 +232,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=sxiKlOK3EJY&ab_channel=CodeParade
 - https://youtu.be/xV1aKUdlljU - Firing squad synchronization problem
 
+# Gaming Consoles : 
+### Retro Gaming Consoles / NES , SNES , GBA , etc : 
+- https://www.youtube.com/c/RetroGameCorps/videos - Channel showcasing Retro Gaming Consoles
+
 # Gaming Engines : 
 - https://gamemaker.io/en/gamemaker - Game Maker
 - https://editor.gdevelop.io/ - GDevelop5
