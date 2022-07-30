@@ -268,6 +268,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # List of Cool Websites : 
 - https://listoffreeware.com/ - Websites containing links to free online websites
 
+# Logic Gates : 
+- https://www.youtube.com/watch?v=qzvdj2eUO6U&list=PL2y0kqkwHsq1WPpIRrnZtvJ9343ngMWh-&ab_channel=MaxKopinsky - Building CPU using Logic Gates
+
 # Machine Learning : 
 - https://enso.org/ - Visual Machine Learning Software
 
