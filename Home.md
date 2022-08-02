@@ -335,6 +335,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/blinry/status/1467112486952443907
 - https://twitter.com/abakcus/status/1493255276077670403 - Heart Graphs
 - https://www.reddit.com/r/mathpics/comments/vtntx9/animation_cos2xcosy%CF%95_cos2ysiny%CF%95/
+- https://twitter.com/LotteMakesStuff/status/1487199770896736256 - Bidoof Curve ( Pokemon ) - Ask Wolfram alpha for any pokemon / mario curve
 
 ### Desmos : 
 - https://www.desmos.com/calculator
