@@ -315,6 +315,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=I8mcktdsW3s&ab_channel=SyberMath - largest number using 2,2,2,2
 - https://twitter.com/potetoichiro/status/1477955651171405825
 - https://twitter.com/jagarikin/status/1294144894043189248
+- https://twitter.com/pickover/status/1522028334787485698
 - https://twitter.com/KangarooPhysics/status/1487882521840959490
 - https://twitter.com/KangarooPhysics/status/1477629883396280327
 - https://twitter.com/pickover/status/1546981661153304576
