@@ -196,6 +196,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://store.steampowered.com/app/1444480/Turing_Complete/ - Turing Complete - Learn to build CPU
 - https://store.steampowered.com/app/845590/God_is_a_Cube_Programming_Robot_Cubes/?utm_source=SteamPeek - Programming Block Game
 - https://store.steampowered.com/app/1584170/Block_Machine/?utm_source=SteamPeek - Programming Square Game
+- https://www.gog.com/en/game/the_signal_state?utm_campaign=adtraction&utm_medium=affiliate&utm_source=adtraction - Logic Game
 
 ### Bart Bonte : 
 - https://play.google.com/store/apps/details?id=air.com.bartbonte.blue - Blue
