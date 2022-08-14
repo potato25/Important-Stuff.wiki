@@ -142,6 +142,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://wokwi.com/ - Website to build Electric Circuits / Program them ( **Arduino** )
 - https://www.falstad.com/circuit/ - Electric Circuit Simulator
 - https://everycircuit.com/app - Website to build Electric Circuits
+- https://store.steampowered.com/app/1885690/Virtual_Circuit_Board/?utm_source=SteamPeek - Paid Sandbox
 
 # Fantasy Consoles :
 ### 1) TIC-80 : 
@@ -518,6 +519,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Sokoban : 
 - https://www.sokobanonline.com/ - Official Website to make and Play Sokoban Games
+- https://store.steampowered.com/app/1714050/SOKOBOT/?utm_source=SteamPeek - Sokoban Automation Game
 
 ### Patrick's Parabox (Game) :
 - Sokoban Inspired Game containing nested Levels , Recursion , Infinities , etc.
