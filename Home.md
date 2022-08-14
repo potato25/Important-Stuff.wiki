@@ -193,6 +193,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - If you like Simulation / Management Games , then All **Kairosoft** Games are Good : https://play.google.com/store/apps/dev?id=7710637777904825280
 - https://youtu.be/o1JX4_k4HaM - **36 in 1 Pong Game**
 - https://www.nintendo.com/store/products/supermash-switch/ - SuperMash - Nintendo Switch
+- https://store.steampowered.com/app/1444480/Turing_Complete/ - Turing Complete - Learn to build CPU
 
 ### Bart Bonte : 
 - https://play.google.com/store/apps/details?id=air.com.bartbonte.blue - Blue
