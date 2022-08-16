@@ -322,6 +322,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://en.wikipedia.org/wiki/Twelvefold_way - 12 fold , 20 fold way
 - https://habr.com/ru/company/ruvds/blog/565382/ - Important Maths Curves , Graphs
 - https://youtu.be/gvqbIeGI8IE - Magic Square
+- https://www.youtube.com/watch?v=eHbtc50-qXo&ab_channel=MathematicalVisualProofs - Sum of First n Natural Numbers Proof
 - https://www.youtube.com/watch?v=I8mcktdsW3s&ab_channel=SyberMath - largest number using 2,2,2,2
 - https://twitter.com/potetoichiro/status/1477955651171405825
 - https://twitter.com/jagarikin/status/1294144894043189248
