@@ -133,6 +133,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Discord :
 - https://youtu.be/0fWdU8JCT6Y - Video showing game made with **Discord Bot**
 - https://discord.com/developers/applications - **Discord API**
+- https://www.youtube.com/watch?v=UqQz1qkBMkE&ab_channel=willdotavi - Tetris Game made with Discord Bot
 
 # Drawing Tutorials : 
 - http://theetheringtonbrothers.blogspot.com/p/every-how-to-think-when-you-draw.html
