@@ -66,6 +66,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/ztlNvaiT-K8 - Ascii Animation
 - https://youtu.be/dfe3VK7H6uI - ASCII Game
 - https://youtu.be/VPvqiTWpDII - Ascii Game
+- http://www.patorjk.com/software/taag/#p=display&f=3D-ASCII&t=Potato%20Imaginator - Text to Ascii Convertor
 
 # Automation : 
 - https://www.youtube.com/watch?v=PXMJ6FS7llk&ab_channel=freeCodeCamp.org - Python Automation
