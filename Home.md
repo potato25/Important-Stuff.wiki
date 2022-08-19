@@ -434,6 +434,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.deconbatch.com/2021/10/node-garden.02.html
 - https://www.reddit.com/r/dailyprogrammer/hot/ - Daily Programming Challenge Reddit with answers in comments
 - https://codegolf.stackexchange.com/questions/44680/showcase-of-languages - Different Programming Languages Tutorial
+- https://codegolf.stackexchange.com/questions/21835/most-creative-way-to-display-42
+- https://codegolf.stackexchange.com/questions/35569/tweetable-mathematical-art
 
 ### 1) Hello World Program in Every Language : 
 - https://en.wikipedia.org/wiki/%22Hello,_World!%22_program
