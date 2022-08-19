@@ -108,6 +108,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://free-chazz-fe.herokuapp.com/ - Procedural Chess Generator with Random Pieces , Random move patterns
 - https://www.reddit.com/r/chessvariants/hot/ - Chess Variants Subreddit
 - https://store.steampowered.com/app/1396290/Chess_Mega_Bundle/?utm_source=SteamPeek - Chess Variants Paid Game
+- https://youtu.be/2h8sUeQSnnY - Knight's Infinite Odyssey ( Knight's Infinite Tour )
 
 ### Videos :
 - https://twitter.com/pickover/status/1470104951535898625 - Infinite Chess
@@ -501,6 +502,11 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### 10) OS : 
 - https://www.youtube.com/watch?v=hbg-QgKOdac&ab_channel=ChrisTitusTech - Star Trek OS
 - https://www.youtube.com/watch?v=Drd5qA4bsaM&ab_channel=N3ttX
+
+# Puzzles : 
+- https://youtu.be/7WWcbBwvG40
+- https://youtu.be/EitWHthBY30
+- https://www.youtube.com/watch?v=Hc3yfuXiWe0&ab_channel=HenrySegerman
 
 # Robotics : 
 - https://youtu.be/Do3mfeR1isg
