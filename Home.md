@@ -51,6 +51,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://kenney.itch.io/ship-mixer - Plane Generator
 - https://johanpeitz.itch.io/picopicotron
 - https://www.kapwing.com/ - Website to Make Local Videos / Online Youtube Videos to reverse video with reverse sound too !
+- https://gfredericks.com/things - Website with lots of cool programs / software
 
 # Art & Craft : 
 - https://youtu.be/R348P9TVChg
