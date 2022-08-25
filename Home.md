@@ -283,6 +283,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Interesting Stuff:
 - https://twitter.com/pickover/status/1502115918612250624
 
+# Kaleidoscope : 
+- https://youtu.be/nugigWA0AR4
+
 # List of Cool Websites : 
 - https://listoffreeware.com/ - Websites containing links to free online websites
 
