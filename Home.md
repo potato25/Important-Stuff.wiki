@@ -280,6 +280,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/5c33l8D0Bg4 - Collection of 222 M.C. Escher's works
 - https://twitter.com/Yugemaku/status/1487827601720627206
 
+# Infinite Loop : 
+- https://www.youtube.com/watch?v=tyy6x0riHmU&ab_channel=KasraDesign-Animation%26ExplainerVideoCompany
+
 # Interesting Stuff:
 - https://twitter.com/pickover/status/1502115918612250624
 
