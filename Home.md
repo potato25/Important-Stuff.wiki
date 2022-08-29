@@ -135,6 +135,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### Lego Contraptions : 
 - https://www.youtube.com/user/BeyondTheBrickTV/videos - Channel showcasing Lego Great Ball Contraption ( Eg : https://youtu.be/saR-YYsrtb8 )
 
+# CPU : 
+- https://www.youtube.com/watch?v=R4o0J3HgggY&ab_channel=Mathis - How a CPU works
+
 # Discord :
 - https://youtu.be/0fWdU8JCT6Y - Video showing game made with **Discord Bot**
 - https://discord.com/developers/applications - **Discord API**
