@@ -15,6 +15,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=os4DcbpL0Nc&ab_channel=CodeBullet - Tetris AI + Bot + Neural Network
 - https://www.youtube.com/watch?v=XRVA5PMSKKE&ab_channel=CodeBullet - AI plays Connect 4
 
+# Algorithms : 
+- https://youtu.be/xXvNDrF4obQ
+
 # Animation / Game Dev Videos : 
 - https://twitter.com/RowanFuture/status/1486785830605705217
 - https://twitter.com/the_mantissa/status/1489212935465582593
