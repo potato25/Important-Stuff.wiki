@@ -536,6 +536,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=hbg-QgKOdac&ab_channel=ChrisTitusTech - Star Trek OS
 - https://www.youtube.com/watch?v=Drd5qA4bsaM&ab_channel=N3ttX
 
+### 11) Quantum Programming : 
+- https://youtu.be/F_Riqjdh2oM
+
 # Puzzles : 
 - https://youtu.be/7WWcbBwvG40
 - https://youtu.be/EitWHthBY30
