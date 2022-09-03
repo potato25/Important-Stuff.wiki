@@ -309,6 +309,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Logic Gates : 
 - https://www.youtube.com/watch?v=qzvdj2eUO6U&list=PL2y0kqkwHsq1WPpIRrnZtvJ9343ngMWh-&ab_channel=MaxKopinsky - Building CPU using Logic Gates
+- https://lodev.org/logicemu/# - Logic Gates Encyclopedia + Simulator ( *** Very Important )
 
 # Machine Learning : 
 - https://enso.org/ - Visual Machine Learning Software
