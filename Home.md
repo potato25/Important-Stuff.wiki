@@ -39,6 +39,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=ZkRjihsMdp8&ab_channel=pwnisher - **IMPORTANT**
 - https://youtu.be/FgKu2X4Lk4w - **IMPORTANT**
 - https://youtu.be/b0-IkxXyhmY - **IMPORTANT**
+- https://twitter.com/OuzzGame/status/1566191058412867587
 
 # Apps / Websites : 
 - https://l-2d.glitch.me/ - Online Website to do 2d Programming
