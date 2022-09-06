@@ -198,6 +198,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - **Patrick's Parabox**
 - https://www.youtube.com/watch?v=050wURxZtkU&ab_channel=Aliensrock - Programming Food Factory Game
 - https://www.youtube.com/watch?v=lWcnUD7NmEM&ab_channel=Aliensrock - Minesweeper variants
+- https://youtu.be/on32Ee9MCZk - Minesweeper Variant Game
 - https://www.youtube.com/watch?v=U-FYdLolCGI&list=PLuhgk1TKevasNPcljnZ5moE2EXcgFSTlG&index=1&ab_channel=AppUnwrapper - **MechBox 2** : GamePlay
 - https://youtu.be/_0FZqOjfT9c - Gameplay
 - https://gmtk.itch.io/platformer-toolkit - Interactive Game Sandbox with Editable Physics
