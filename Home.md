@@ -592,6 +592,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/w34pAwAsPug - Video about Interesting Programming Software / Sandbox
 - https://www.youtube.com/watch?v=eED4bSkYCB8&ab_channel=Reducible - Video about how to implement Collision Detection in Code
 - https://youtu.be/r7x-RGfd0Yk - FPS System / Imperial System : All Length Conversions
+- https://youtu.be/Y0aOxj5lrKY - How to design wheels for any surface
 
 # Voxel : 
 - https://ephtracy.github.io/index.html?page=mv_main - **MagicaVoxel**
