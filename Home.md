@@ -370,6 +370,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/infseriesbot/status/1477317303868207105
 - https://twitter.com/potetoichiro/status/1478698041637244929
 - https://twitter.com/potetoichiro/status/1479747628678418433
+- https://www.youtube.com/watch?v=pr7kNxo19is&ab_channel=SignoreGalilei
 - https://youtube.com/shorts/fK1VmX9mzRw?feature=share - Chaos Theory YouTube Shorts
 - https://twitter.com/abakcus/status/1475525265551941638
 - https://twitter.com/pwharris/status/1492278847399682056 - Math Tricks
