@@ -190,6 +190,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Fractals : 
 - https://www.youtube.com/watch?v=-RdOwhmqP5s&ab_channel=3Blue1Brown
+- https://www.youtube.com/watch?v=YkApFcYsP30&ab_channel=Geometry
 
 # Games : 
 - https://gladiabots.com/ - **Gladiabots** - Program Bots to fight with each other
