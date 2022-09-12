@@ -58,6 +58,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.kapwing.com/ - Website to Make Local Videos / Online Youtube Videos to reverse video with reverse sound too !
 - https://gfredericks.com/things - Website with lots of cool programs / software
 - https://js1k.com/ - Website containing programming animation competition year wise with submissions
+- https://www.shadertoy.com/browse
 
 # Art & Craft : 
 - https://youtu.be/R348P9TVChg
