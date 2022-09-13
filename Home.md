@@ -286,7 +286,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://love2d.org/ - Love2D
 - https://arcade.makecode.com/ - MakeCode Arcade
 - https://www.puzzlescript.net/ - PuzzleScript
-### Scratch:
+### Scratch :
 - https://scratch.mit.edu/
 - https://youtu.be/Rv1tvWTtd5M - Scratch Tutorial
 
