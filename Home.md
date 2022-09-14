@@ -476,9 +476,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://codegolf.stackexchange.com/questions/35569/tweetable-mathematical-art
 - https://youtu.be/ww55ublLFq8
 - https://www.youtube.com/channel/UCfDCXGQwieVhuQp9SfYNOaw/videos
-- https://twitter.com/vi3jan/status/1569612769737035776
-- +
-- https://codesandbox.io/s/3d-bezier-curve-editor-54k6be?file=/src/App.tsx
+- 1) https://twitter.com/vi3jan/status/1569612769737035776
+- 2) https://codesandbox.io/s/3d-bezier-curve-editor-54k6be?file=/src/App.tsx
 
 ### 1) Hello World Program in Every Language : 
 - https://en.wikipedia.org/wiki/%22Hello,_World!%22_program
