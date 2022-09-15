@@ -604,6 +604,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=eED4bSkYCB8&ab_channel=Reducible - Video about how to implement Collision Detection in Code
 - https://youtu.be/r7x-RGfd0Yk - FPS System / Imperial System : All Length Conversions
 - https://youtu.be/Y0aOxj5lrKY - How to design wheels for any surface
+- https://twitter.com/tech9icaIs/status/1570210109833478144?s=20&t=VMV83WPUruGO9znr4gowQw
 
 # Voxel : 
 - https://ephtracy.github.io/index.html?page=mv_main - **MagicaVoxel**
