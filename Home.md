@@ -159,6 +159,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Drawing Tutorials : 
 - http://theetheringtonbrothers.blogspot.com/p/every-how-to-think-when-you-draw.html
 - https://www.instagram.com/etheringtonbrothers/
+- https://twitter.com/KawaiiSensei_jp/status/1570358092323516418?s=20&t=p5xfbErUpO78ExQdom-CmQ
 
 # Electric Circuits : 
 - https://www.tinkercad.com/circuits - Website to build Electric Circuits / Program them ( **Arduino** )
