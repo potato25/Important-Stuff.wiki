@@ -60,6 +60,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://js1k.com/ - Website containing programming animation competition year wise with submissions
 - https://www.shadertoy.com/browse
 - https://codesandbox.io/dashboard/discover - React JS Animations submissions with code , sandbox
+- https://twitter.com/algoritmic - Twitter account about various Algorithms
 
 # Art & Craft : 
 - https://youtu.be/R348P9TVChg
