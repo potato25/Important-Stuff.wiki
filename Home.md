@@ -424,6 +424,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### Excel : 
 - https://youtu.be/IrVA1BBHFHw - Rollercoaster in Excel
 
+# Miniatures : 
+- https://twitter.com/wowinteresting8/status/1570893035939823616?s=20&t=GEG8yduZUTjya5n9lZ4Pjg
+
 # Neural Networks / Evolving Virtual Creatures :
 - https://www.youtube.com/watch?v=3myQK1WXEqE&ab_channel=ReadySetPython - Video about Evolving Racing Cars using **Neural Networks**
 - https://keiwan.itch.io/evolution - ( Web ) App about Evolving Creatures to Walk , Climb , Jump
