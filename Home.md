@@ -102,6 +102,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/c/MangoTownPlays/videos - Channel playing different Board games , chess variants
 - https://www.youtube.com/watch?v=qM1oOH1Qjlw&ab_channel=VvL - Study of Infinite Board Games
 
+# Build : 
+- https://twitter.com/TansuYegen/status/1571407742136635392?s=20&t=qDY0JoaP1SvMErKU1lMjkg
+
 # Calculators : 
 - https://www.omnicalculator.com - Website containing 100s of Math and other calculators
 
