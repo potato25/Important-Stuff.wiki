@@ -489,6 +489,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/channel/UCfDCXGQwieVhuQp9SfYNOaw/videos
 1) https://twitter.com/vi3jan/status/1569612769737035776
 2) https://codesandbox.io/s/3d-bezier-curve-editor-54k6be?file=/src/App.tsx
+- https://twitter.com/r21nomi_px/status/1566022616493633537?s=20&t=I7n4nmSEwHXQx4P_x0C1Pw
 
 ### 1) Hello World Program in Every Language : 
 - https://en.wikipedia.org/wiki/%22Hello,_World!%22_program
