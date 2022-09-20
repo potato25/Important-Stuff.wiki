@@ -81,6 +81,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/VPvqiTWpDII - Ascii Game
 - http://www.patorjk.com/software/taag/#p=display&f=3D-ASCII&t=Potato%20Imaginator - Text to Ascii Convertor
 - https://www.youtube.com/watch?v=BGs_zx2T2gA&ab_channel=AndreyFomin - Ascii Animation
+- https://play.ertdfgcvb.xyz/#/src/sdf/cube - collection of Ascii Animations programs
 
 # Automation : 
 - https://www.youtube.com/watch?v=PXMJ6FS7llk&ab_channel=freeCodeCamp.org - Python Automation
@@ -514,6 +515,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/sgmonda/status/1550535624548945921?s=20&t=12k6qOT8GJkmEq6PAloRqw - JS
 - https://www.reddit.com/r/altprog/ - Reddit for new Languages created
 - https://github.com/p-ranav/box - Visual Esoteric Programming Language
+- https://twitter.com/andreasgysin/status/1558534310268993536?s=20&t=Dc7VcK9yIoE-5PB40NqPuQ - Quine like
 
 #### i) Befunge : 
 - https://youtu.be/Q8nTPwwCyI4 - **Befunge Tutorial**
