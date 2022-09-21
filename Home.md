@@ -436,6 +436,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/xHbOMFkUvAY
 - https://youtu.be/MFmFAgohkIM
 - https://youtu.be/rMHQndvvTBI
+- https://youtu.be/XJiSMZMGiLQ
 
 # Microsoft : 
 ### Excel : 
