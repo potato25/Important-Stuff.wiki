@@ -85,6 +85,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://play.ertdfgcvb.xyz/#/src/sdf/cube - collection of Ascii Animations programs
 - https://youtu.be/1_mDr_PPXJc - Ascii Drunken Walkers
 - https://youtu.be/XyNbBi1SrOw
+- https://youtu.be/QMYfkOtYYlg
 
 # Automation : 
 - https://www.youtube.com/watch?v=PXMJ6FS7llk&ab_channel=freeCodeCamp.org - Python Automation
