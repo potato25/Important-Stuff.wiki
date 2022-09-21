@@ -434,6 +434,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/c/SolidworksFunPraveenSingh/videos - Channel showing various Mechanical stuff
 - https://youtu.be/3eVQA6AyE7A
 - https://youtu.be/xHbOMFkUvAY
+- https://youtu.be/MFmFAgohkIM
 
 # Microsoft : 
 ### Excel : 
