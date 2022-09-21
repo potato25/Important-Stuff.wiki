@@ -83,6 +83,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - http://www.patorjk.com/software/taag/#p=display&f=3D-ASCII&t=Potato%20Imaginator - Text to Ascii Convertor
 - https://www.youtube.com/watch?v=BGs_zx2T2gA&ab_channel=AndreyFomin - Ascii Animation
 - https://play.ertdfgcvb.xyz/#/src/sdf/cube - collection of Ascii Animations programs
+- https://youtu.be/1_mDr_PPXJc - Ascii Drunken Walkers
 
 # Automation : 
 - https://www.youtube.com/watch?v=PXMJ6FS7llk&ab_channel=freeCodeCamp.org - Python Automation
