@@ -585,6 +585,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### 11) Terminal : 
 - https://youtu.be/G_4Cv-AP7xU
 - https://youtu.be/FTdsTv03doo
+- https://youtu.be/XyNbBi1SrOw
 
 ### 12) Quantum Programming : 
 - https://youtu.be/F_Riqjdh2oM
