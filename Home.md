@@ -140,6 +140,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### Study of Chess : 
 -https://math.stackexchange.com/questions/3270282/chess-board-knight-distance?noredirect=1&lq=1 - Chess Board Knight Distance
 
+# Clocks : 
+- https://youtu.be/utK3WYRB_ww
+
 # Color Palette : 
 - https://lospec.com/palette-list - Website to find Color Palettes
 
@@ -427,6 +430,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Mechanics : 
 - https://www.youtube.com/watch?v=E010Zj9dYKg&list=PLtlxmZWJsU4JbkDSYnzE2ghF_guHNnf0T&ab_channel=MathteachChannel - Desmos Linkages
 - https://www.youtube.com/user/thang010146/videos - Showcasing various Mechanisms
+- https://www.youtube.com/c/SolidworksFunPraveenSingh/videos - Channel showing various Mechanical stuff
 
 # Microsoft : 
 ### Excel : 
