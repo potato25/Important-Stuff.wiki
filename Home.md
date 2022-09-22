@@ -41,6 +41,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/b0-IkxXyhmY - **IMPORTANT**
 - https://twitter.com/OuzzGame/status/1566191058412867587
 - https://twitter.com/okazz_/status/1571844743369494531?s=20&t=G4IqBLt-mQ2WMZNymTEc3A
+- https://youtu.be/BFld4EBO2RE
 
 # Apps / Websites : 
 - https://l-2d.glitch.me/ - Online Website to do 2d Programming
