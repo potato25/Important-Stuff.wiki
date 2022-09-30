@@ -128,6 +128,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - http://golly.sourceforge.net/ - Software to run Game of Life
 - https://conwaylife.com/ref/lexicon/lex.htm - Life Lexicon - Wiki containing all Game of Life Patterns
 
+# Chemistry : 
+- https://twitter.com/chemicalsreacts/status/1571807503746486277?s=20&t=L37VFvZ4q_mamVeqU5iVSg
+
 # Chess + Chess Variants : 
 - https://www.chess.com/variants - **Chess Website** with **4 Player Chess** and other Variants ( **Official Chess Website** )
 - https://fishrandom.io/
