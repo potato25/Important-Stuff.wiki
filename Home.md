@@ -424,6 +424,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.reddit.com/r/mathpics/comments/vtntx9/animation_cos2xcosy%CF%95_cos2ysiny%CF%95/
 - https://twitter.com/LotteMakesStuff/status/1487199770896736256 - Bidoof Curve ( Pokemon ) - Ask Wolfram alpha for any pokemon / mario curve
 - https://twitter.com/naderi_yeganeh/status/1563099162752974850?s=20&t=Qlk9iMud8zpk8konos8Adg
+- https://twitter.com/naderi_yeganeh/status/1575802654793601025?s=20&t=dkKXPsiU60YloX3ms3JCog
 
 ### Desmos : 
 - https://www.desmos.com/calculator
