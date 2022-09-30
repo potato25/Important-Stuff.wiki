@@ -189,6 +189,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.falstad.com/circuit/ - Electric Circuit Simulator
 - https://everycircuit.com/app - Website to build Electric Circuits
 - https://store.steampowered.com/app/1885690/Virtual_Circuit_Board/?utm_source=SteamPeek - Paid Sandbox
+- https://twitter.com/ExperimentClips/status/1574034682903408642?s=20&t=1vytDOzq1C9F70wkjzbTnA
 
 # Fantasy Consoles :
 ### 1) TIC-80 : 
