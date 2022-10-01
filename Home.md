@@ -19,6 +19,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/xXvNDrF4obQ
 
 # Animation / Game Dev Videos : 
+- https://twitter.com/TheLapisSea/status/1575839893653069825?s=20&t=I2mTaxnJ-31Dw5GoSCNeEA
 - https://twitter.com/RowanFuture/status/1486785830605705217
 - https://twitter.com/the_mantissa/status/1489212935465582593
 - https://twitter.com/elec_gryphon/status/1490223904681455616
