@@ -466,6 +466,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Microsoft : 
 ### Excel : 
 - https://youtu.be/IrVA1BBHFHw - Rollercoaster in Excel
+### Powerpoint : 
+- https://youtu.be/b-Fa6HtvGtQ - Fractals
 
 # Miniatures : 
 - https://twitter.com/wowinteresting8/status/1570893035939823616?s=20&t=GEG8yduZUTjya5n9lZ4Pjg
