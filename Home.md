@@ -487,6 +487,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Origami / Kirigami : 
 - https://youtu.be/DA-UOlTccmI
 
+# Paper Craft : 
+- https://youtu.be/J2WGl8w4lb4
+
 # Pattern Generator : 
 - https://www.flaticon.com/pattern/ - Website making Random Patterns
 - http://hexagonal.surge.sh/ - Isometric Tile Pattern Generator
