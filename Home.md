@@ -196,6 +196,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://store.steampowered.com/app/1885690/Virtual_Circuit_Board/?utm_source=SteamPeek - Paid Sandbox
 - https://twitter.com/ExperimentClips/status/1574034682903408642?s=20&t=1vytDOzq1C9F70wkjzbTnA
 
+# Electronics : 
+- https://twitter.com/electriciancons/status/1575315166610083840?s=20&t=FDxxcAhEmiVPsxVfCb_hdQ
+
 # Fantasy Consoles :
 ### 1) TIC-80 : 
 - https://tic80.com/ - Fantasy Console for making Games , Animations
