@@ -480,6 +480,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Miniatures : 
 - https://twitter.com/wowinteresting8/status/1570893035939823616?s=20&t=GEG8yduZUTjya5n9lZ4Pjg
+- https://twitter.com/TheFigen_/status/1578722716630515712?s=20&t=N6xGgZc8m77rFe_XID5UQw
 
 # Neural Networks / Evolving Virtual Creatures :
 - https://www.youtube.com/watch?v=3myQK1WXEqE&ab_channel=ReadySetPython - Video about Evolving Racing Cars using **Neural Networks**
