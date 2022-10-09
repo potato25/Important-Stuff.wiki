@@ -429,6 +429,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://faculty.evansville.edu/ck6/encyclopedia/etc.html - **Encyclopedia of Triangle Centers**
 - https://youtu.be/X83vac2uTUs
 - https://twitter.com/MagicPi2/status/1578289048229056512?s=20&t=CQL2TBQtaaLZnZkzTTqN9g
+- https://twitter.com/scdollins/status/1559906118096539657?s=20&t=N36YO4P_h5cnWsBu3jNrWA
 
 ### Graphs : 
 - https://twitter.com/blinry/status/1467112486952443907
