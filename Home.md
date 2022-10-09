@@ -384,7 +384,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Maths : 
 - https://www.codebymath.com/index.php/welcome/lesson_menu - Math Programming Sandbox
-- https://youtu.be/YJU4iy3cnK4 - Avg Distance between two points inside a Square of Lenght = 1
+- https://youtu.be/YJU4iy3cnK4 - Avg Distance between two points inside a Square of Length = 1
 - https://mathigon.org/polypad#logic - Polypad - Math Playground to build stuff
 - https://youtu.be/_hjRvZYkAgA - Video showing all Regular Polyhedra
 - https://twitter.com/74WTungsteno/status/1456501951517110272 - Video showing Complex Plane Transform
