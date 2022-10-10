@@ -560,6 +560,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/yl8vPW5hydQ
 - https://youtu.be/7IqVjcau8x8
 - https://youtu.be/ROR1NQE-2DY
+- https://htmlcheatsheet.com/ - HTML Cheatsheet
 
 ### 1) Hello World Program in Every Language : 
 - https://en.wikipedia.org/wiki/%22Hello,_World!%22_program
