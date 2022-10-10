@@ -357,6 +357,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Kaleidoscope : 
 - https://youtu.be/nugigWA0AR4
 
+# Lego : 
+- https://twitter.com/MartinSchwab9/status/1579219224555581440?s=20&t=7yiZR8XbaeiA37OAjq9gKw
+
 # List of Cool Websites : 
 - https://listoffreeware.com/ - Websites containing links to free online websites
 
