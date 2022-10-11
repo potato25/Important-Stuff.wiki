@@ -23,6 +23,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/TheLapisSea/status/1575839893653069825?s=20&t=I2mTaxnJ-31Dw5GoSCNeEA
 - https://twitter.com/Yann_LeGall/status/1557069413739704320?s=20&t=JyirGeOsyH8n_d1OVILObw
 - https://twitter.com/Yann_LeGall/status/1532230986410303488?s=20&t=JyirGeOsyH8n_d1OVILObw
+- https://twitter.com/MorissaSchwartz/status/1579625513286795264?s=20&t=25aouUKDb9HpAs-kmR7-sA
 - https://twitter.com/RowanFuture/status/1486785830605705217
 - https://twitter.com/the_mantissa/status/1489212935465582593
 - https://twitter.com/elec_gryphon/status/1490223904681455616
