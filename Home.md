@@ -53,6 +53,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/yY9GAyJtuJ0 
 - https://twitter.com/yuugapaint/status/1579192493564125184?s=20&t=0GuRPMGl0wFaGKa4ew_ayQ
 
+### Music Videos + Art / Animation : 
+- https://youtu.be/MhFDVkOANEs
+- https://youtu.be/MHrxWKmzQkY
+
 # Apps / Websites : 
 - https://l-2d.glitch.me/ - Online Website to do 2d Programming
 - https://creately.com/ - Website to make visual Tables , Graphs , Maps , etc
