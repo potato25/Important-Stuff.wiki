@@ -384,6 +384,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Machine Learning : 
 - https://enso.org/ - Visual Machine Learning Software
 
+# Machine Mechanisms : 
+- https://youtube.com/watch?v=vIaYeMVdcjE&feature=share&si=EMSIkaIECMiOmarE6JChQQ
+
 # Marble Race / Contraptions : 
 ### Algodoo : 
 - Software to make Marble Races 
