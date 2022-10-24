@@ -734,6 +734,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Vfx : 
 - https://twitter.com/shouldhaveaduck/status/1584115229151354881?s=20&t=DGIe3DMug6zjer0cn2PlkQ
+- https://twitter.com/wolf_games_vfx/status/1584081240608514049?s=20&t=DGIe3DMug6zjer0cn2PlkQ
 
 # Videos ( Important ones ) : 
 - https://youtu.be/nCR9zMU2Q_M - Video about Interesting Programming Software / Sandbox
