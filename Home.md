@@ -733,6 +733,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/TcsYKj1ZtaE
 - https://youtu.be/yI31KlEwXJQ
 - https://youtu.be/LZ_UVM8AtlY
+- https://twitter.com/Atmonez/status/1584304782390398976?s=20&t=XyB031DlAIpAmtlsCN5O5g
 
 # Vfx : 
 - https://twitter.com/shouldhaveaduck/status/1584115229151354881?s=20&t=DGIe3DMug6zjer0cn2PlkQ
