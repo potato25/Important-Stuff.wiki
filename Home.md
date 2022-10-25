@@ -373,6 +373,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Interesting Stuff:
 - https://twitter.com/pickover/status/1502115918612250624
+- https://twitter.com/coolcatsociety/status/1584704511486357505?s=20&t=AeO1H4sVq0gPazFuQv9BMw - Miniature Cat House
 
 # Kaleidoscope : 
 - https://youtu.be/nugigWA0AR4
