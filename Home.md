@@ -617,6 +617,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.reddit.com/r/altprog/ - Reddit for new Languages created
 - https://github.com/p-ranav/box - Visual Esoteric Programming Language
 - https://twitter.com/andreasgysin/status/1558534310268993536?s=20&t=Dc7VcK9yIoE-5PB40NqPuQ - Quine like
+- https://twitter.com/ikeryou/status/1544427241463234560?s=20&t=1NFKvnA0j_6FUNfYifU6Hg
 
 #### i) Befunge : 
 - https://youtu.be/Q8nTPwwCyI4 - **Befunge Tutorial**
