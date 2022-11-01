@@ -20,6 +20,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Animation / Game Dev Videos : 
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
+- https://twitter.com/AnasAbdin/status/1587043322417364997?s=20&t=uykbiGvUE5TCEevbL1zo_w
 - https://twitter.com/synccreationn/status/1584481392452247555?s=20&t=n4l3bGxsHm87o156H2VD_w
 - https://twitter.com/AnasAbdin/status/1584197013192646656?s=20&t=DGIe3DMug6zjer0cn2PlkQ
 - https://twitter.com/lexaloffle/status/1584208277621346306?s=20&t=DGIe3DMug6zjer0cn2PlkQ
