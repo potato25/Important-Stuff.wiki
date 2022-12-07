@@ -20,6 +20,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Animation / Art / Game Dev Videos : 
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
+- https://twitter.com/juanbuis/status/1600155605112496129?s=20&t=fkssOsV8DVyH_YhebcpIwQ - Rock , Paper , Scissors Battle
 - https://twitter.com/Natural_habitok/status/1593287006435540993?s=20&t=lx08POi7fK1cumAorXKR9g
 - https://twitter.com/MitchLeeuwe/status/1592826309042122752?s=20&t=AEcK0AEQybmUndTAcNJLXQ
 - https://twitter.com/jyuu1010a/status/1592866944348147713?s=20&t=AEcK0AEQybmUndTAcNJLXQ
