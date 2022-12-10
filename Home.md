@@ -447,6 +447,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.mathcha.io/ - Online Math Formulas Editor
 - https://youtu.be/dr2sIoD7eeU - Higher Dimensional Objects
 - https://youtu.be/oE2x_7lPXbU
+- https://youtu.be/FqCZhSIXcv4 - Geometry
 - https://twitter.com/infseriesbot - Infinite Series Sums generating Twitter Bot
 - https://twitter.com/seriesbot_q - Infinite Series Sums generating Twitter Bot
 - https://twitter.com/integralsbot - Twitter Bot generating Integrations
