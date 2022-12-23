@@ -453,6 +453,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - http://oeis.org/webcam - Random Number Sequences
 - https://www.mathcha.io/ - Online Math Formulas Editor
 - https://youtu.be/dr2sIoD7eeU - Higher Dimensional Objects
+- http://hi.gher.space/wiki/Main_Page - Higher Dimensional Objects wiki
 - https://youtu.be/oE2x_7lPXbU
 - https://youtu.be/FqCZhSIXcv4 - Geometry
 - https://twitter.com/infseriesbot - Infinite Series Sums generating Twitter Bot
