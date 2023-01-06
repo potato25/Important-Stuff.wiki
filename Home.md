@@ -630,6 +630,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/m_oka/status/1586265134959587328?s=20&t=1UKZa2L8hYSb0GIcerB-Pg
 - https://github.com/denysdovhan/wtfjs
 - https://youtu.be/Os-1ZQ6BXFI - Building a CPU
+- https://twitter.com/davepvm/status/1610974279348224001?s=20&t=Nk83Ok-pbSDONY_JNbs8dA
 
 ### 1) Hello World Program in Every Language : 
 - https://en.wikipedia.org/wiki/%22Hello,_World!%22_program
