@@ -611,6 +611,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://codegolf.stackexchange.com/questions/35569/tweetable-mathematical-art
 - https://youtu.be/ww55ublLFq8
 - https://twitter.com/takawo/status/1588485646959931393?s=20&t=y95f7KLMbV6CjYKTES7YOQ
+- https://twitter.com/DataNeel/status/1612072120565256201?s=20&t=g-Q5x8l9cY3u4hrxMFMYIA - IMPORTANT
 - https://www.youtube.com/channel/UCfDCXGQwieVhuQp9SfYNOaw/videos
 1) https://twitter.com/vi3jan/status/1569612769737035776
 2) https://codesandbox.io/s/3d-bezier-curve-editor-54k6be?file=/src/App.tsx
