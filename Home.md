@@ -625,6 +625,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/yl8vPW5hydQ
 - https://youtu.be/7IqVjcau8x8
 - https://youtu.be/ROR1NQE-2DY
+- https://twitter.com/kamoshika_vrc/status/1613535884594524165?s=20&t=6lY-omyF-b8foBvwGDyM6w
 - https://htmlcheatsheet.com/ - HTML Cheatsheet
 - https://youtu.be/TtgS-b191V0 - Physics Engine
 - https://editor.p5js.org/ - p5.js online editor with Examples
