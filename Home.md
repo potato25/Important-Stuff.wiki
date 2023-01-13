@@ -606,6 +606,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - http://www.sizecoding.org/wiki/Main_Page - Sizecoding wiki
 - http://www.sizecoding.org/wiki/Fantasy_consoles - Sizecoding wiki
 - https://codegolf.stackexchange.com/ - Code Golfing Stack Exchange Website
+- https://twitter.com/VimLinks/status/1613480875991130114?s=20&t=HMRsDOpPhs-zc2e5kh5EYA
 - https://www.deconbatch.com/2021/10/node-garden.02.html
 - https://www.reddit.com/r/dailyprogrammer/hot/ - Daily Programming Challenge Reddit with answers in comments
 - https://codegolf.stackexchange.com/questions/44680/showcase-of-languages - Different Programming Languages Tutorial
