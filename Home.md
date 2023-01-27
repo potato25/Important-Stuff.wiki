@@ -106,6 +106,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Architecture : 
 - https://twitter.com/fasc1nate/status/1579338198085701632?s=20&t=SZwJnQm9_z5Pxia85BdidA
+- https://twitter.com/DJIGlobal/status/1618609706330726400?s=20&t=BTlDF3M1jtfE6YT863Ephg
 
 # Art & Craft : 
 - https://youtu.be/R348P9TVChg
