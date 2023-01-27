@@ -574,6 +574,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/J2WGl8w4lb4
 - https://twitter.com/buitengebieden/status/1586070754323566592?s=20&t=JrLp4xVAyUtFdT2mBXqglQ
 
+# Patterns :
+- https://twitter.com/KangarooPhysics/status/1518275476934074369?s=20&t=ViPkLbUUoADSgbcK-hXK9A
+- https://twitter.com/KangarooPhysics/status/1491858072251342850?s=20&t=ViPkLbUUoADSgbcK-hXK9A
+
 # Pattern Generator : 
 - https://www.flaticon.com/pattern/ - Website making Random Patterns
 - http://hexagonal.surge.sh/ - Isometric Tile Pattern Generator
