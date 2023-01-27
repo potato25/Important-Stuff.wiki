@@ -459,6 +459,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://encyclopediaofmath.org/wiki/Special:AllPages - Encyclopedia of Mathematics
 - https://oeis.org/ - Number Sequences
 - http://oeis.org/webcam - Random Number Sequences
+- https://www.youtube.com/@lonnykight8736/videos - Higher Dimensional Maths Channel
 - https://www.mathcha.io/ - Online Math Formulas Editor
 - https://youtu.be/dr2sIoD7eeU - Higher Dimensional Objects
 - http://hi.gher.space/wiki/Main_Page - Higher Dimensional Objects wiki
