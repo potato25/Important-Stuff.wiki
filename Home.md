@@ -510,6 +510,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/naderi_yeganeh/status/1563099162752974850?s=20&t=Qlk9iMud8zpk8konos8Adg
 - https://twitter.com/naderi_yeganeh/status/1575802654793601025?s=20&t=dkKXPsiU60YloX3ms3JCog
 - https://twitter.com/BurrCanCode/status/1597505437636919296?s=20&t=yWWoeQq-UjKBEP4SPxCUFg
+- https://twitter.com/KangarooPhysics/status/1395821885523472390?s=20&t=ViPkLbUUoADSgbcK-hXK9A
 
 ### Desmos : 
 - https://www.desmos.com/calculator
