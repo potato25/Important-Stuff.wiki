@@ -577,6 +577,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Patterns :
 - https://twitter.com/KangarooPhysics/status/1518275476934074369?s=20&t=ViPkLbUUoADSgbcK-hXK9A
 - https://twitter.com/KangarooPhysics/status/1491858072251342850?s=20&t=ViPkLbUUoADSgbcK-hXK9A
+- https://twitter.com/Pixelated_Donut/status/1585070057725775873?s=20&t=cUXpIEDiGnNm8DJ9g0h8mw
 
 # Pattern Generator : 
 - https://www.flaticon.com/pattern/ - Website making Random Patterns
