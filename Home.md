@@ -586,6 +586,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.flaticon.com/pattern/ - Website making Random Patterns
 - http://hexagonal.surge.sh/ - Isometric Tile Pattern Generator
 
+# Physics : 
+- https://twitter.com/pickover/status/1619041519088058368?s=20&t=PxHZHsVigfSxt067Hlr7jA
+
 # Physics Interactive Tools :
 - https://javalab.org/en/resistance_connection_en/ - Tool Showcasing Electricity Resistance
 - https://javalab.org/en/ - Website Showcasing Interactive Tools for Physics , Chemistry , Biology , Maths
