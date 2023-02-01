@@ -26,6 +26,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/SovanJedi/status/1607959686916997121?s=20&t=9XCbiNrZOoINUaRgTRyFMg
 - https://twitter.com/mr_Hk_/status/1610213130910441474?s=20&t=zI0V-REDftOu7-Es_qDhLQ
 - https://twitter.com/MorissaSchwartz/status/1607139113215590400?s=20&t=_VWfB9pVZ09cAMaH4H72Ng
+- https://twitter.com/cgcookie/status/1620445175083585536?s=20&t=KW1lAYclJFXaI9T1acwDxQ
 - https://twitter.com/Xavier_Gd/status/1605733324554543105?s=20&t=T4ehM4kBtDxqRfqEluRWBw
 - https://twitter.com/SovanJedi/status/1604866303302451215?s=20&t=BQbXcHthRVbtvHE9Afol3Q
 - https://twitter.com/juanbuis/status/1600155605112496129?s=20&t=fkssOsV8DVyH_YhebcpIwQ - Rock , Paper , Scissors Battle
