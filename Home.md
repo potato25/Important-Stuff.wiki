@@ -157,6 +157,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/c/MangoTownPlays/videos - Channel playing different Board games , chess variants
 - https://www.youtube.com/watch?v=qM1oOH1Qjlw&ab_channel=VvL - Study of Infinite Board Games
 
+# Book : 
+- https://deep-fold.itch.io/book-of-monsters - Monster Book with Images and Text , both generated with AI
+
 # Build : 
 - https://twitter.com/TansuYegen/status/1571407742136635392?s=20&t=qDY0JoaP1SvMErKU1lMjkg
 
