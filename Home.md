@@ -15,6 +15,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=os4DcbpL0Nc&ab_channel=CodeBullet - Tetris AI + Bot + Neural Network
 - https://www.youtube.com/watch?v=XRVA5PMSKKE&ab_channel=CodeBullet - AI plays Connect 4
 
+# AI Apps / Tools : 
+- https://dream.ai/create - Generate Images with different Styles
+- ChatGPT - Text based AI
+
 # Algorithms : 
 - https://youtu.be/xXvNDrF4obQ
 
