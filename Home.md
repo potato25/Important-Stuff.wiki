@@ -175,6 +175,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - http://golly.sourceforge.net/ - Software to run Game of Life
 - https://conwaylife.com/ref/lexicon/lex.htm - Life Lexicon - Wiki containing all Game of Life Patterns
 
+# ChatGPT : 
+- https://github.com/f/awesome-chatgpt-prompts - ChatGPT Prompts
+
 # Chemistry : 
 - https://twitter.com/chemicalsreacts/status/1571807503746486277?s=20&t=L37VFvZ4q_mamVeqU5iVSg
 - https://twitter.com/ExperimentClips/status/1574037917177352192?s=20&t=1vytDOzq1C9F70wkjzbTnA
@@ -314,6 +317,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://store.steampowered.com/app/1584170/Block_Machine/?utm_source=SteamPeek - Programming Square Game
 - https://www.gog.com/en/game/the_signal_state?utm_campaign=adtraction&utm_medium=affiliate&utm_source=adtraction - Logic Game
 - https://youtu.be/P177kz3MVdk - Game Generator
+- https://youtu.be/eu7SbN8GtoI - The Continuing Adventures of CyberBox 
+- https://youtu.be/4MI4jbs0onQ - CyberBox Gameplay
 
 ### Bart Bonte : 
 - https://play.google.com/store/apps/details?id=air.com.bartbonte.blue - Blue
@@ -369,6 +374,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/VTDKqW_GLkw
 - https://www.youtube.com/watch?v=sxiKlOK3EJY&ab_channel=CodeParade
 - https://youtu.be/xV1aKUdlljU - Firing squad synchronization problem
+- https://youtu.be/74ZNSQp-O3I - Tetris Game Theory
 
 # Gaming Consoles : 
 ### Retro Gaming Consoles / NES , SNES , GBA , etc : 
