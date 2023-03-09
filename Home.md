@@ -25,6 +25,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Animation / Art / Game Dev Videos : 
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/oNwR2c2Q8gE
+- https://twitter.com/SquareAnon/status/1633549936049397777?s=20
 - https://twitter.com/mathladyhazel/status/1619918426763587585?s=20&t=aYq_rT-p1yRxEdZ9vLPNgw
 - https://twitter.com/KangarooPhysics/status/1157603888767414272?s=20&t=ViPkLbUUoADSgbcK-hXK9A
 - https://twitter.com/SovanJedi/status/1607959686916997121?s=20&t=9XCbiNrZOoINUaRgTRyFMg
