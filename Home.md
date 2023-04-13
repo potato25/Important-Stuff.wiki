@@ -28,6 +28,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Animation / Art / Game Dev Videos : 
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/oNwR2c2Q8gE
+- https://youtu.be/gooWdc6kb80
 - https://twitter.com/SquareAnon/status/1633549936049397777?s=20
 - https://twitter.com/mathladyhazel/status/1619918426763587585?s=20&t=aYq_rT-p1yRxEdZ9vLPNgw
 - https://twitter.com/KangarooPhysics/status/1157603888767414272?s=20&t=ViPkLbUUoADSgbcK-hXK9A
@@ -839,6 +840,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/shouldhaveaduck/status/1584115229151354881?s=20&t=DGIe3DMug6zjer0cn2PlkQ
 - https://twitter.com/wolf_games_vfx/status/1584081240608514049?s=20&t=DGIe3DMug6zjer0cn2PlkQ
 - https://twitter.com/TheFigen_/status/1644059830213136407?s=20
+- https://youtu.be/gooWdc6kb80
 
 # Videos ( Important ones ) : 
 - https://youtu.be/nCR9zMU2Q_M - Video about Interesting Programming Software / Sandbox
