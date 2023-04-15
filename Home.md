@@ -29,6 +29,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/oNwR2c2Q8gE
 - https://youtu.be/gooWdc6kb80
+- https://twitter.com/Yudou/status/1645142426686726145?s=20
+- https://twitter.com/Guandanarian/status/1646965047682387985?s=20
+- https://twitter.com/junkiyoshi/status/1646840678150967297?s=20
 - https://twitter.com/SquareAnon/status/1633549936049397777?s=20
 - https://twitter.com/mathladyhazel/status/1619918426763587585?s=20&t=aYq_rT-p1yRxEdZ9vLPNgw
 - https://twitter.com/KangarooPhysics/status/1157603888767414272?s=20&t=ViPkLbUUoADSgbcK-hXK9A
@@ -237,6 +240,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # CPU : 
 - https://www.youtube.com/watch?v=R4o0J3HgggY&ab_channel=Mathis - How a CPU works
+- https://www.sim8085.com/ - 8085 microprocessor software
+- https://schweigi.github.io/assembler-simulator/ - 8 bit assembler simulation
 
 # Discord :
 - https://youtu.be/0fWdU8JCT6Y - Video showing game made with **Discord Bot**
@@ -397,6 +402,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Gaming Engines : 
 - https://gamemaker.io/en/gamemaker - Game Maker
+- https://www.modd.io/ - Make IO Games
 - https://editor.gdevelop.io/ - GDevelop5
 - https://godotengine.org/ - Godot
 - https://love2d.org/ - Love2D
@@ -547,6 +553,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.reddit.com/r/desmos/comments/qwmfhw/m%C3%B6bius_transformation/?utm_source=share&utm_medium=web2x&context=3
 - https://www.youtube.com/watch?v=Zz58S4OA3vY&ab_channel=MathEnthusiast314
 - https://twitter.com/ntsutae/status/1521190629769826304?s=20&t=2rsp7xa7vR_tEF6gRKQZKA
+- https://twitter.com/TOMOQ8192/status/1610046608569413633?s=20
 
 ### Geogebra : 
 - https://www.geogebra.org/?lang=en
@@ -761,6 +768,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### 12) Quantum Programming : 
 - https://youtu.be/F_Riqjdh2oM
 - https://wybiral.github.io/quantum/?example=Quantum%20Teleportation - Quantum Circuit Simulator
+
+### 13) CPU : 
+- https://www.youtube.com/watch?v=daAfbqeP4lI&ab_channel=An%C4%B1lGen%C3%A7er
 
 # Puzzles : 
 - https://youtu.be/7WWcbBwvG40
