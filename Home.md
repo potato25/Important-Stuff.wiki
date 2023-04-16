@@ -29,6 +29,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/oNwR2c2Q8gE
 - https://youtu.be/gooWdc6kb80
+- https://twitter.com/Gogolitus/status/1647237749248761859?s=20
 - https://twitter.com/Yudou/status/1645142426686726145?s=20
 - https://twitter.com/Guandanarian/status/1646965047682387985?s=20
 - https://twitter.com/junkiyoshi/status/1646840678150967297?s=20
