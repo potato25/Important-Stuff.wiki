@@ -791,6 +791,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/3-hEHTPfUWY - AI Robot
 - https://twitter.com/amazing_physics/status/1644194704349712385?s=20
 
+# Rubik's Cube : 
+- https://youtu.be/kN5_1vJbW9M
+
 # Sandboxes : 
 - https://store.steampowered.com/app/808100/Galimulator/ - **Galimulator** - Space Civilization Sandbox
 - https://onemanband.itch.io/the-sequence - **The Sequence** - Game
