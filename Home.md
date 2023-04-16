@@ -777,6 +777,12 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### 13) CPU : 
 - https://www.youtube.com/watch?v=daAfbqeP4lI&ab_channel=An%C4%B1lGen%C3%A7er
 
+### 14) Assembly : 
+#### (i) 6502
+- http://skilldrick.github.io/easy6502/#intro
+- https://www.masswerk.at/6502/assembler.html
+- http://txt3.de/
+
 # Puzzles : 
 - https://youtu.be/7WWcbBwvG40
 - https://youtu.be/EitWHthBY30
