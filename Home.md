@@ -589,6 +589,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/IrVA1BBHFHw - Rollercoaster in Excel
 ### Powerpoint : 
 - https://youtu.be/b-Fa6HtvGtQ - Fractals
+- https://youtu.be/aBwuPmY4lec - coding in powerpoint
 
 # Miniatures : 
 - https://twitter.com/wowinteresting8/status/1570893035939823616?s=20&t=GEG8yduZUTjya5n9lZ4Pjg
