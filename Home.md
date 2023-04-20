@@ -129,6 +129,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://turingmachinesimulator.com/ - Turing Machine Simulator
 - http://turingmachine.vassar.edu/ - Turing Machine Simulator
 - https://math.hws.edu/eck/js/turing-machine/TM.html - Turing Machine Simulator
+- https://blockly.games/ - Coding for kids
 
 # Architecture : 
 - https://twitter.com/fasc1nate/status/1579338198085701632?s=20&t=SZwJnQm9_z5Pxia85BdidA
