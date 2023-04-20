@@ -791,6 +791,15 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.masswerk.at/6502/assembler.html
 - http://txt3.de/
 
+### 15) Turing Machine : 
+- http://www.netlogoweb.org/launch#http://ccl.northwestern.edu/netlogo/models/models/Sample%20Models/Computer%20Science/Turing%20Machine%202D.nlogo
+- https://jessecrossen.github.io/ttsim/#s=13,17&z=32&cc=6&cr=7&t=3&sp=1&sc=0&b=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA0AAAASCAYAAACAa1QyAAAAAXNSR0IArs4c6QAAAM1JREFUOE/tkzEOwjAMRX8W5o6Mzhk4QDtwkFbhHs1FIrX3YMjIhLhBMjIhTtBUBhKVJjAyYSlSYv8XK7EtrLVT27bgNQwDmqaBtRbR1n6tNUSEWOSch5SUgLgxxkOpp78AORGFUsrg3Ps5g5aCLNXLwRelTHVdpwyfgOgfxzE83vSHfvoRWutpXZu+71Pduq4L67ggogxy3kGShPEGilRW7wxadnWpOzhezBTBEsTjU4RYzGDJeN4EEMKBdjhXN2zue1yrI7YXj9OXzp0BlEGTsHUafoQAAAAASUVORK5CYII=
+- http://morphett.info/turing/turing.html
+- https://turingmachine.io/
+- https://turingmachinesimulator.com/
+- http://turingmachine.vassar.edu/
+- https://math.hws.edu/eck/js/turing-machine/TM.html
+
 # Puzzles : 
 - https://youtu.be/7WWcbBwvG40
 - https://youtu.be/EitWHthBY30
