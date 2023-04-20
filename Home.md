@@ -122,6 +122,13 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://paleotronic.com/software/microm8/
 - http://dweetabase.3d2k.com/
 - https://llesha.itch.io/2d-house-generator - 2D House Generator
+- http://www.netlogoweb.org/launch#http://ccl.northwestern.edu/netlogo/models/models/Sample%20Models/Computer%20Science/Turing%20Machine%202D.nlogo - Turing Machine Simulator
+- https://jessecrossen.github.io/ttsim/#s=13,17&z=32&cc=6&cr=7&t=3&sp=1&sc=0&b=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA0AAAASCAYAAACAa1QyAAAAAXNSR0IArs4c6QAAAM1JREFUOE/tkzEOwjAMRX8W5o6Mzhk4QDtwkFbhHs1FIrX3YMjIhLhBMjIhTtBUBhKVJjAyYSlSYv8XK7EtrLVT27bgNQwDmqaBtRbR1n6tNUSEWOSch5SUgLgxxkOpp78AORGFUsrg3Ps5g5aCLNXLwRelTHVdpwyfgOgfxzE83vSHfvoRWutpXZu+71Pduq4L67ggogxy3kGShPEGilRW7wxadnWpOzhezBTBEsTjU4RYzGDJeN4EEMKBdjhXN2zue1yrI7YXj9OXzp0BlEGTsHUafoQAAAAASUVORK5CYII= - Turing Machine Simulator
+- http://morphett.info/turing/turing.html - Turing Machine Simulator
+- https://turingmachine.io/ - Turing Machine Simulator
+- https://turingmachinesimulator.com/ - Turing Machine Simulator
+- http://turingmachine.vassar.edu/ - Turing Machine Simulator
+- https://math.hws.edu/eck/js/turing-machine/TM.html - Turing Machine Simulator
 
 # Architecture : 
 - https://twitter.com/fasc1nate/status/1579338198085701632?s=20&t=SZwJnQm9_z5Pxia85BdidA
