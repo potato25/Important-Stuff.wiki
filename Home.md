@@ -515,6 +515,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/oE2x_7lPXbU
 - https://twitter.com/Aureus_N/media - Fibonacci Bot
 - https://youtu.be/FqCZhSIXcv4 - Geometry
+- https://youtu.be/dvpAFWBVgy0
 - https://twitter.com/infseriesbot - Infinite Series Sums generating Twitter Bot
 - https://twitter.com/seriesbot_q - Infinite Series Sums generating Twitter Bot
 - https://twitter.com/integralsbot - Twitter Bot generating Integrations
