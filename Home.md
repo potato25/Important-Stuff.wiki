@@ -25,6 +25,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Algorithms : 
 - https://youtu.be/xXvNDrF4obQ
+### Sorting Algorithms : 
+- https://youtu.be/vr5dCRHAgb0
 
 # Animation / Art / Game Dev Videos : 
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
