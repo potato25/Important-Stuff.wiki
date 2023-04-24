@@ -14,6 +14,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=qwrp3lB-jkQ&ab_channel=Pezzza%27sWork - Predator , Prey Sim
 - https://www.youtube.com/watch?v=os4DcbpL0Nc&ab_channel=CodeBullet - Tetris AI + Bot + Neural Network
 - https://www.youtube.com/watch?v=XRVA5PMSKKE&ab_channel=CodeBullet - AI plays Connect 4
+- https://youtu.be/L_4BPjLBF4E - AI learns to walk
 
 # AI Apps / Tools : 
 - https://dream.ai/create - Generate Images with different Styles
