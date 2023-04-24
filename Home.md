@@ -820,6 +820,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/coredmotor/status/1621852770293944321?s=20&t=JTOQ7v8in6PqNVHTQGTREA
 - https://youtu.be/3-hEHTPfUWY - AI Robot
 - https://twitter.com/amazing_physics/status/1644194704349712385?s=20
+- https://youtu.be/LloG_Jn_TI0
 
 # Rubik's Cube : 
 - https://youtu.be/kN5_1vJbW9M
