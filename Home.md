@@ -812,6 +812,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - http://turingmachine.vassar.edu/
 - https://math.hws.edu/eck/js/turing-machine/TM.html
 
+### 16) Lambda Calculus :
+- https://youtu.be/6BnVo7EHO_8
+
 # Puzzles : 
 - https://youtu.be/7WWcbBwvG40
 - https://youtu.be/EitWHthBY30
