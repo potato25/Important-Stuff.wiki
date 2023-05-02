@@ -832,6 +832,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/3-hEHTPfUWY - AI Robot
 - https://twitter.com/amazing_physics/status/1644194704349712385?s=20
 - https://youtu.be/LloG_Jn_TI0
+- https://youtu.be/bOqQIfqfens
 
 # Rubik's Cube : 
 - https://youtu.be/kN5_1vJbW9M
