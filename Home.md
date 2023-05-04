@@ -841,6 +841,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Rubik's Cube : 
 - https://youtu.be/kN5_1vJbW9M
+- https://twitter.com/pickover/status/1653892176739172352?s=20
 
 # Sandboxes : 
 - https://store.steampowered.com/app/808100/Galimulator/ - **Galimulator** - Space Civilization Sandbox
