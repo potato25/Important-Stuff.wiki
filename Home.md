@@ -32,6 +32,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/oNwR2c2Q8gE
 - https://youtu.be/gooWdc6kb80
+- https://twitter.com/pickover/status/1658239357487071232?s=20
 - https://twitter.com/JiangStory/status/1655606970840383488?s=20
 - https://twitter.com/flight404/status/1653086197521039363?s=20
 - https://www.youtube.com/watch?v=cX9vuokQ7Xg&ab_channel=OliverEnde
