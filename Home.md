@@ -256,6 +256,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Contraptions : 
 - Rube Goldberg Machine
+- https://youtube.com/shorts/_GZXgTu711s?feature=share
 - https://twitter.com/Serendippo/status/1477255999320899589
 - https://twitter.com/steffanglynn/status/1560560566644707328?s=20&t=h5V6FuDuVgJHR3xfZVNjig
 - https://www.youtube.com/c/JosephsMachines/videos - Channel showcasing various contraptions
