@@ -111,6 +111,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Apps / Websites : 
 - https://playcode.io/
 - https://www.pcjs.org/software/pcx86/ - *** - Important
+- https://archive.org/details/windows-1-0 - *** - Important
 - https://tiled.art/en/home/?id=cats29 - Website to make Tilings
 - https://apphive.io/ - Online website to Build Apps for Android and IOS 
 - https://l-2d.glitch.me/ - Online Website to do 2d Programming
