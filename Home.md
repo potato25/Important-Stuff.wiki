@@ -83,6 +83,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/oo_kk_aa/status/1485423173067628544
 - https://twitter.com/jagarikin/status/1502104385140461574
 - https://twitter.com/ArsXC
+- https://youtu.be/HQp5cbGKtns
 - https://twitter.com/MIRAI_MIZUE/status/1650276905244045313?s=20
 - https://www.facebook.com/100055544345640/videos/734405461428476/
 - https://twitter.com/CosmicGaiaX/status/1579098101318619137?s=20&t=TueOsJwzWlTZZHkLk_Kkyg
@@ -264,6 +265,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Computer Simulations ( Actual OS like Windows ) : 
 - https://johanpeitz.itch.io/picopicotron
+- https://tic80.com/play?cart=2603
 
 # Contraptions : 
 - Rube Goldberg Machine
