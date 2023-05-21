@@ -624,6 +624,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/9M2QqaGbPCw
 - https://youtu.be/HaO0zyi-TD4
 - https://youtu.be/jocT0s8Vyoo
+- https://youtu.be/r02oNu5t4Bs
 
 # Microsoft : 
 ### Excel : 
