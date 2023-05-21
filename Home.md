@@ -259,6 +259,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Comparisons Videos : 
 - https://youtu.be/rIvRzvIE9Xc
 
+# Computer Simulations ( Actual OS like Windows ) : 
+- https://johanpeitz.itch.io/picopicotron
+
 # Contraptions : 
 - Rube Goldberg Machine
 - https://youtube.com/shorts/_GZXgTu711s?feature=share
