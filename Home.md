@@ -112,6 +112,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://playcode.io/
 - https://www.pcjs.org/software/pcx86/ - *** - Important
 - https://archive.org/details/windows-1-0 - *** - Important
+- https://twitter.com/johanpeitz/status/1525528830517157888?s=20
+- https://twitter.com/johanpeitz/status/1525924953002061824?s=20
+- https://twitter.com/johanpeitz/status/1654154668711243779?s=20
 - https://tiled.art/en/home/?id=cats29 - Website to make Tilings
 - https://apphive.io/ - Online website to Build Apps for Android and IOS 
 - https://l-2d.glitch.me/ - Online Website to do 2d Programming
@@ -695,6 +698,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://nintendoeverything.com/pokemon-leaks-continue-another-round-of-early-sprites-shared-and-more/
 - https://twitter.com/Lewchube/status/1363451830198501377
 - https://twitter.com/Lewchube/status/1485954518768656387
+
+# Procedural Generation : 
+- https://twitter.com/johanpeitz/status/1515838809790988288?s=20
 
 # Programming Languages + Esoteric Programming Languages: 
 - https://www.dwitter.net/d/15003 - Draw a squiggle and watch it move
