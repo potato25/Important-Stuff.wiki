@@ -256,6 +256,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Comics : 
 - http://neorice.com/archive
 
+# Comparisons Videos : 
+- https://youtu.be/rIvRzvIE9Xc
+
 # Contraptions : 
 - Rube Goldberg Machine
 - https://youtube.com/shorts/_GZXgTu711s?feature=share
