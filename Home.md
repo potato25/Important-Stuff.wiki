@@ -527,6 +527,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/numerus_bot - Numbers Bot
 - https://youtu.be/5q32heFz1bs
 - https://x.st/visual-sum-of-cubes/
+- https://twitter.com/pickover/status/1660703416207671297?s=20
 - https://youtu.be/YJU4iy3cnK4 - Avg Distance between two points inside a Square of Length = 1
 - https://mathigon.org/polypad#logic - Polypad - Math Playground to build stuff
 - https://youtu.be/_hjRvZYkAgA - Video showing all Regular Polyhedra
