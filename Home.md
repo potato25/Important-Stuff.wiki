@@ -871,6 +871,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/amazing_physics/status/1644194704349712385?s=20
 - https://youtu.be/LloG_Jn_TI0
 - https://youtu.be/bOqQIfqfens
+- https://youtu.be/ZMQbHMgK2rw
 
 # Rubik's Cube : 
 - https://youtu.be/kN5_1vJbW9M
