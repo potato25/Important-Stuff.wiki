@@ -957,6 +957,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/r7x-RGfd0Yk - FPS System / Imperial System : All Length Conversions
 - https://youtu.be/Y0aOxj5lrKY - How to design wheels for any surface
 - https://twitter.com/tech9icaIs/status/1570210109833478144?s=20&t=VMV83WPUruGO9znr4gowQw
+- https://www.youtube.com/watch?v=xGxSTzaID3k&ab_channel=Morphocular
+- https://www.youtube.com/watch?v=Y0aOxj5lrKY&ab_channel=Morphocular
 
 # Voxel : 
 - https://ephtracy.github.io/index.html?page=mv_main - **MagicaVoxel**
