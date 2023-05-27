@@ -857,6 +857,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### 16) Lambda Calculus :
 - https://youtu.be/6BnVo7EHO_8
 
+### 17) Computer Sim : 
+- https://www.101computing.net/LMC/
+- https://www.peterhigginson.co.uk/LMC/?F5=27-May-23_11:59:17
+
 # Puzzles : 
 - https://youtu.be/7WWcbBwvG40
 - https://youtu.be/EitWHthBY30
