@@ -931,6 +931,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Sprite Generator : 
 - http://img.uninhabitant.com/spritegen.html?controls=false&controls=true&autorandomize=false&pal=arne&colours=3&bg=0&size=16&spacing=4&tiles=16&zoom=1&scaler0=eagle2x&scaler1=none&advanced=false&seed=1612111860964&autoreseed=false&autoreseed=true&falloff=linear&probmin=0&probmax=1&bias=0.5&gain=0.5&mirrorh=0.75&mirrorv=0.25&mirrord1=0.25&mirrord2=0.25&despeckle=0.9&despur=0.5
 
+# Technology : 
+- https://youtu.be/mIdnYd8ur9I
+
 # Toys : 
 - https://youtu.be/hkixwk5-Kmc
 - https://youtu.be/inb6uPLY8yQ
