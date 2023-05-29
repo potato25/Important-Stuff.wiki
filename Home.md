@@ -42,6 +42,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/rand0mograph/status/1649799053822107648?s=20
 - https://twitter.com/Gogolitus/status/1647237749248761859?s=20
 - https://twitter.com/Yudou/status/1645142426686726145?s=20
+- https://twitter.com/MIRAI_MIZUE/status/1662837129570062337?s=20
+- https://twitter.com/MIRAI_MIZUE/status/1662954251428175873?s=20
 - https://twitter.com/Guandanarian/status/1646965047682387985?s=20
 - https://twitter.com/junkiyoshi/status/1646840678150967297?s=20
 - https://twitter.com/SquareAnon/status/1633549936049397777?s=20
