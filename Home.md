@@ -33,6 +33,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/oNwR2c2Q8gE
 - https://youtu.be/gooWdc6kb80
+- https://twitter.com/DataVelvet/status/1663547948679204865?s=20
 - https://twitter.com/kerimsafa/status/1660686163294707712?s=20
 - https://youtube.com/shorts/GLDpKSmUyp8?feature=share
 - https://twitter.com/pickover/status/1658239357487071232?s=20
