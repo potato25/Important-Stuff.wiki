@@ -222,6 +222,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/NPlAEnGX4Dg
 - https://youtu.be/Gjk8yME4W-A
 - https://youtu.be/N_uJ65idgH4
+- https://youtu.be/x7dRyRPbRa0
 ### Game of Life : 
 - https://conwaylife.com/wiki/ - Wiki containing all Game of Life Patterns
 - http://golly.sourceforge.net/ - Software to run Game of Life
