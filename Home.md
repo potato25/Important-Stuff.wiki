@@ -937,6 +937,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Technology : 
 - https://youtu.be/mIdnYd8ur9I
+- https://twitter.com/TheFigen_/status/1663874212656738308?s=20
 
 # Toys : 
 - https://youtu.be/hkixwk5-Kmc
