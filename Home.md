@@ -233,6 +233,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # ChatGPT : 
 - https://github.com/f/awesome-chatgpt-prompts - ChatGPT Prompts
+- https://twitter.com/goodside/status/1664750905588056065?s=20
 
 # Chemistry : 
 - https://twitter.com/chemicalsreacts/status/1571807503746486277?s=20&t=L37VFvZ4q_mamVeqU5iVSg
