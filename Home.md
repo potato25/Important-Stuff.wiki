@@ -254,6 +254,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Chess + Chess Variants : 
 - https://www.chess.com/variants - **Chess Website** with **4 Player Chess** and other Variants ( **Official Chess Website** )
+- https://www.infinitechess.org/play - PLAY INFINITE CHESS ONLINE - *****
 - https://fishrandom.io/
 - https://www.pychess.org/
 - https://www.omnichess.club/
