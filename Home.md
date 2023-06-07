@@ -34,6 +34,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/oNwR2c2Q8gE
 - https://youtu.be/gooWdc6kb80
 - https://youtu.be/9yW--eQaA2I
+- https://twitter.com/jagarikin/status/1581193068186771456?s=20
 - https://twitter.com/jagarikin/status/1582555604949663745?s=20
 - https://twitter.com/jagarikin/status/1595565266960027649?s=20
 - https://twitter.com/jagarikin/status/1657609398582415361?s=20
