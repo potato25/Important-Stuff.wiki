@@ -36,6 +36,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/oNwR2c2Q8gE
 - https://youtu.be/gooWdc6kb80
 - https://youtu.be/9yW--eQaA2I
+- https://twitter.com/Gogolitus/status/1668640914816770049?s=20
 - https://twitter.com/zanrai_int/status/1668363501193293833?s=20
 - https://twitter.com/_1mposter/status/1668037232886702080?s=20
 - https://twitter.com/jagarikin/status/1581193068186771456?s=20
