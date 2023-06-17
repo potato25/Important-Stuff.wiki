@@ -641,6 +641,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=Zz58S4OA3vY&ab_channel=MathEnthusiast314
 - https://twitter.com/ntsutae/status/1521190629769826304?s=20&t=2rsp7xa7vR_tEF6gRKQZKA
 - https://twitter.com/TOMOQ8192/status/1610046608569413633?s=20
+- https://youtu.be/v4KDRI1Tkv0
 
 ### Geogebra : 
 - https://www.geogebra.org/?lang=en
