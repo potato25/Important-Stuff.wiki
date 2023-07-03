@@ -714,6 +714,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=Rs_rAxEsAvI&ab_channel=freeCodeCamp.org - Self Driving car sim animation in JS with Neural Networks
 - https://www.lexaloffle.com/bbs/?pid=108398#p - PICO 8 Cart - Neural Network to identify Numbers written using mouse
 - https://youtu.be/pRlv8hzdEsc
+- https://youtu.be/OAUZeKpLixw
 
 # Origami / Kirigami : 
 - https://youtu.be/DA-UOlTccmI
