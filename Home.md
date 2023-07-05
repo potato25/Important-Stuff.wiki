@@ -1013,6 +1013,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/ProductionCrate/status/1670856183748653057?s=20
 - https://twitter.com/Palenica1/status/1672496742170804224?s=20
 
+# Video Editing : 
+- https://twitter.com/jakejfried/status/1676397484317323264?s=20
+
 # Videos ( Important ones ) : 
 - https://youtu.be/nCR9zMU2Q_M - Video about Interesting Programming Software / Sandbox
 - https://youtu.be/w34pAwAsPug - Video about Interesting Programming Software / Sandbox
