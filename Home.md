@@ -19,6 +19,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/80Level/status/1660965044044304385?s=20
 - https://twitter.com/c_valenzuelab/status/1666972498334990336?s=20
 - https://twitter.com/Kdawg5000/status/1668673714819309575?s=20
+- https://twitter.com/_akhaliq/status/1677072785313546240
 
 # AI Apps / Tools : 
 - https://dream.ai/create - Generate Images with different Styles
