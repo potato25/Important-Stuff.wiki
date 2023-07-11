@@ -39,6 +39,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/gooWdc6kb80
 - https://youtu.be/9yW--eQaA2I
 - https://youtu.be/B1J6Ou4q8vE
+- https://twitter.com/adelfaure/status/1678661493083045888?s=20 - Ascii
 - https://twitter.com/Gogolitus/status/1676261448891105280?s=20
 - https://twitter.com/Figensport/status/1675111759491788801?s=20
 - https://twitter.com/Gogolitus/status/1671412550049644545?s=20
