@@ -149,6 +149,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://playcode.io/
 - https://www.pcjs.org/software/pcx86/ - *** - Important
 - https://archive.org/details/windows-1-0 - *** - Important
+- https://twitter.com/ChrisVranos/status/1678863851528355841?s=20
 - https://twitter.com/johanpeitz/status/1525528830517157888?s=20
 - https://twitter.com/johanpeitz/status/1525924953002061824?s=20
 - https://twitter.com/johanpeitz/status/1654154668711243779?s=20
