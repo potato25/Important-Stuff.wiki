@@ -926,6 +926,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Robotics : 
 - https://youtu.be/Do3mfeR1isg
+- https://twitter.com/SixoTF/status/1681795463194857473?s=20
 - https://www.youtube.com/watch?v=-UsIABWyOtI&ab_channel=4EverGreen
 - https://twitter.com/canneo2103145/status/1577159976266584066?s=20&t=jhfWDmccLJzDLGwDXNxi_g
 - https://twitter.com/coredmotor/status/1621852770293944321?s=20&t=JTOQ7v8in6PqNVHTQGTREA
