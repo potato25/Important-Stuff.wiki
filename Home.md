@@ -24,6 +24,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # AI Apps / Tools : 
 - https://dream.ai/create - Generate Images with different Styles
 - ChatGPT - Text based AI
+- https://www.artbreeder.com/create/mixer
 
 # AI Robots : 
 - - https://youtu.be/3-hEHTPfUWY - AI Robot
