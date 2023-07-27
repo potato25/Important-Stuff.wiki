@@ -324,6 +324,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/steffanglynn/status/1560560566644707328?s=20&t=h5V6FuDuVgJHR3xfZVNjig
 - https://www.youtube.com/c/JosephsMachines/videos - Channel showcasing various contraptions
 - https://twitter.com/cctv_idiots/status/1570294086527078400?s=20&t=fibdESSGAFkL798DGeTAXQ
+- https://twitter.com/Enezator/status/1684142515950157825?s=20
 ### Lego Contraptions : 
 - https://www.youtube.com/user/BeyondTheBrickTV/videos - Channel showcasing Lego Great Ball Contraption ( Eg : https://youtu.be/saR-YYsrtb8 )
 
