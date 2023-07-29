@@ -875,6 +875,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://en.wikipedia.org/wiki/Quine_(computing) - Quine Wiki Page
 - https://esolangs.org/wiki/List_of_quines - List of Esoteric Programming Languages Quine Codes
 - https://codegolf.stackexchange.com/questions/69/golf-you-a-quine-for-great-good
+- https://twitter.com/linuxopsys/status/1684982061528952843?s=20
 
 ### 8) Visual Programming Languages : 
 - https://github.com/ivanreese/visual-programming-codex - Github Repository containing links to all Visual Programming Languages
