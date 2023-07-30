@@ -588,6 +588,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/5q32heFz1bs
 - https://x.st/visual-sum-of-cubes/
 - https://youtu.be/4xnRZqD7rAo
+- https://youtu.be/ZYj4NkeGPdM
 - https://dlmf.nist.gov/1 - Website
 - https://www.mathpages.com/home/index.htm - Website
 - https://twitter.com/MagicPi2/status/1643910843296370689?s=20
