@@ -44,6 +44,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/gooWdc6kb80
 - https://youtu.be/9yW--eQaA2I
 - https://youtu.be/B1J6Ou4q8vE
+- https://twitter.com/Friedemann_A/status/1687122590207258624
 - https://www.lexaloffle.com/bbs/?pid=132376#p - *** Important
 - https://twitter.com/HBCoop_/status/1684924798839717888?s=20 - Earth Core Art
 - https://twitter.com/adelfaure/status/1678661493083045888?s=20 - Ascii
