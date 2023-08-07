@@ -44,6 +44,12 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/gooWdc6kb80
 - https://youtu.be/9yW--eQaA2I
 - https://youtu.be/B1J6Ou4q8vE
+- https://twitter.com/AnasAbdin/status/1688142842323959808
+- https://twitter.com/AnasAbdin/status/1687529350667669505
+- https://twitter.com/AnasAbdin/status/1685390169979949061
+- https://twitter.com/AnasAbdin/status/1684284362324422657
+- https://twitter.com/AnasAbdin/status/1679783315153231872
+- https://twitter.com/AnasAbdin/status/1677732276149317635
 - https://twitter.com/DataVelvet/status/1664624105058967555?s=20
 - https://twitter.com/Friedemann_A/status/1687122590207258624
 - https://www.lexaloffle.com/bbs/?pid=132376#p - *** Important
