@@ -590,6 +590,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=8BOvLL8ok8I&ab_channel=TheActionLab - Computer running with marbles
 - https://www.youtube.com/watch?v=i1e0T7lAELQ&ab_channel=CodeBullet - Marble calculator
 - https://www.youtube.com/watch?v=7z1gStHibQE&ab_channel=BATTLELAB - Multiply or Release
+- https://youtu.be/CFfOac4tuns
 
 # Maths : 
 - https://www.codebymath.com/index.php/welcome/lesson_menu - Math Programming Sandbox
