@@ -601,6 +601,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/4xnRZqD7rAo
 - https://youtu.be/ZYj4NkeGPdM
 - https://youtu.be/UlsYcQakx20
+- https://twitter.com/pickover/status/1689423725815304193
 - https://dlmf.nist.gov/1 - Website
 - https://www.mathpages.com/home/index.htm - Website
 - https://twitter.com/MagicPi2/status/1643910843296370689?s=20
