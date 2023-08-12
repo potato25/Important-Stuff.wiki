@@ -600,6 +600,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/curves_bot - Curves Bot
 - https://twitter.com/numerus_bot - Numbers Bot
 - https://youtu.be/5q32heFz1bs
+- https://youtu.be/ZRca3Ggpy_g
 - https://x.st/visual-sum-of-cubes/
 - https://youtu.be/4xnRZqD7rAo
 - https://youtu.be/ZYj4NkeGPdM
