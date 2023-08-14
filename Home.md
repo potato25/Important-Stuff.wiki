@@ -45,6 +45,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/gooWdc6kb80
 - https://youtu.be/9yW--eQaA2I
 - https://youtu.be/B1J6Ou4q8vE
+- https://twitter.com/pipouz01/status/1690679960220905472?s=20
 - https://twitter.com/pipouz01/status/1689732333643919361?s=20
 - https://twitter.com/vollut/status/1689333218368172035?s=20
 - https://twitter.com/AnasAbdin/status/1688142842323959808
