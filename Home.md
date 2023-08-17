@@ -605,6 +605,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.codebymath.com/index.php/welcome/lesson_menu - Math Programming Sandbox
 - https://twitter.com/curves_bot - Curves Bot
 - https://twitter.com/numerus_bot - Numbers Bot
+- https://youtu.be/C_konuQKGtQ- Wall Paper Group
+- https://math.hws.edu/eck/js/symmetry/wallpaper.html - Wall Paper group tool
 - https://youtu.be/5q32heFz1bs
 - https://youtu.be/ZRca3Ggpy_g
 - https://x.st/visual-sum-of-cubes/
