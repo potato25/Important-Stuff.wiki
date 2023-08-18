@@ -509,6 +509,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/Y7hm0Xeicus - Conway's Checkers
 - https://www.youtube.com/watch?v=Or0uWM9bT5w&ab_channel=Numberphile2 - Conway's Checkers Proof
 - https://youtu.be/VTDKqW_GLkw
+- https://youtu.be/64pA31_WJa0
 - https://www.youtube.com/watch?v=sxiKlOK3EJY&ab_channel=CodeParade
 - https://youtu.be/xV1aKUdlljU - Firing squad synchronization problem
 - https://youtu.be/74ZNSQp-O3I - Tetris Game Theory
