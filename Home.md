@@ -219,6 +219,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://math.hws.edu/eck/js/turing-machine/TM.html - Turing Machine Simulator
 - https://blockly.games/ - Coding for kids
 
+# AR : 
+- https://twitter.com/hturan/status/1693637815404241239
+
 # Architecture : 
 - https://twitter.com/fasc1nate/status/1579338198085701632?s=20&t=SZwJnQm9_z5Pxia85BdidA
 - https://twitter.com/DJIGlobal/status/1618609706330726400?s=20&t=BTlDF3M1jtfE6YT863Ephg
