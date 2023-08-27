@@ -47,6 +47,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/gooWdc6kb80
 - https://youtu.be/9yW--eQaA2I
 - https://youtu.be/B1J6Ou4q8vE
+- https://youtu.be/F5GjEwI8wEA?si=fhB8LUSm9tHQpMFy - Important Emoji Animation
 - https://youtu.be/BDofDsiSzLo?si=kYLT39NvVw7ePmMJ
 - https://twitter.com/ItsRyanAnderson/status/1693626507749736553?s=20
 - https://twitter.com/offshoot3D/status/1693373000794484902?s=20
