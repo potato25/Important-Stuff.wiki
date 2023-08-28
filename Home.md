@@ -48,6 +48,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/9yW--eQaA2I
 - https://twitter.com/cmzw_/status/1695817195702677711?s=20
 - https://youtu.be/B1J6Ou4q8vE
+- https://twitter.com/ekvitki/status/1695922870369538408?s=20
 - https://youtu.be/F5GjEwI8wEA?si=fhB8LUSm9tHQpMFy - Important Emoji Animation
 - https://youtu.be/BDofDsiSzLo?si=kYLT39NvVw7ePmMJ
 - https://twitter.com/ItsRyanAnderson/status/1693626507749736553?s=20
