@@ -763,6 +763,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/jocT0s8Vyoo
 - https://youtu.be/r02oNu5t4Bs
 - https://youtu.be/KT4SwdPagSk
+- https://youtu.be/qYTguJ_fWmA?si=nQVnNweIaKSJWsRh
 
 # Microsoft : 
 ### Excel : 
