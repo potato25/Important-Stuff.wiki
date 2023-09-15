@@ -46,6 +46,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/oNwR2c2Q8gE
 - https://youtu.be/gooWdc6kb80
 - https://youtu.be/9yW--eQaA2I
+- https://x.com/HODLFrance/status/1702436789519101963?s=20
 - https://twitter.com/congming33/status/1699483003653873681?s=20
 - https://twitter.com/Ryo_Yambe_jp/status/1698712873143558624?s=20
 - https://youtu.be/8DBhTXM_Br4?si=4leb8cbkOCnb4iV7
