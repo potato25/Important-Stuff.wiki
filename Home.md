@@ -999,6 +999,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Puzzles : 
 - https://youtu.be/7WWcbBwvG40
 - https://youtu.be/EitWHthBY30
+- https://youtu.be/dX-rqg0H584?si=2q1j4SFrq9-IuEkF
 - https://www.youtube.com/watch?v=Hc3yfuXiWe0&ab_channel=HenrySegerman
 - https://twitter.com/FieraIngenieria/status/1579470555501281280?s=20&t=TIbRxvpuDsh0jWsfxjHlHw
 
