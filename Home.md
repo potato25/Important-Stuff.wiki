@@ -188,6 +188,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Apps / Websites : 
 - https://playcode.io/
+- https://castpixel.itch.io/fossil-maker
 - https://www.pcjs.org/software/pcx86/ - *** - Important
 - https://archive.org/details/windows-1-0 - *** - Important
 - https://twitter.com/ChrisVranos/status/1678863851528355841?s=20
