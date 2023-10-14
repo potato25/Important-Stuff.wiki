@@ -403,6 +403,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Emoji : 
 - https://emoji.supply/kitchen/ - Emoji Combiner
 
+# Encryption / Decryption : 
+- https://youtu.be/Cm1tBF4h8nQ?si=xywzdaNGO5EDMwJE
+
 # Fantasy Consoles :
 ### 1) TIC-80 : 
 - https://tic80.com/ - Fantasy Console for making Games , Animations
