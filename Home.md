@@ -47,6 +47,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/shapiro500/status/1703132678776639494?s=20
 - https://youtu.be/gooWdc6kb80
 - https://youtu.be/9yW--eQaA2I
+- https://twitter.com/sjpalmer1994/status/1558422545753202688
 - https://youtu.be/yDBUkdE9gCg?si=NYSWC0ty2N5JxShQ
 - https://twitter.com/abakcus/status/1712833819819000160
 - https://x.com/XRarchitect/status/1708862603584573683?s=20 - AR Gaming
