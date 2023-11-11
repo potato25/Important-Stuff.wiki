@@ -663,6 +663,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/4xnRZqD7rAo
 - https://youtu.be/ZYj4NkeGPdM
 - https://youtu.be/UlsYcQakx20
+- https://mathsbot.com/ - maths website with interactive tools
 - https://youtu.be/Lju6aYms2EA?si=6Sj7lWYHT9QwHEjH
 - https://twitter.com/pickover/status/1689423725815304193
 - https://dlmf.nist.gov/1 - Website
