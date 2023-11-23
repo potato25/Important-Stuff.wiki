@@ -47,6 +47,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/shapiro500/status/1703132678776639494?s=20
 - https://youtu.be/gooWdc6kb80
 - https://youtu.be/9yW--eQaA2I
+- https://twitter.com/_nonfigurativ_/status/1727322594570027343
 - https://youtu.be/AtVGwHPzyNc?si=kq3espBJVKzYpVQA
 - https://x.com/MarcelDeneuve/status/1724084498415923423?s=20
 - https://youtu.be/0sxrwt9gBeE?si=4xhwuUognWfHGb7q
