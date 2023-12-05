@@ -738,6 +738,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/NWbP2YpiQvo
 - https://www.tungsteno.io/post/exp-knot_gallery/ - Knot Gallery
 
+### Animations : 
+- https://youtu.be/ZwZD5zhwJQY?si=Yt0U0cqhKCDCe8fB
+
 ### Graphs : 
 - https://twitter.com/blinry/status/1467112486952443907
 - https://twitter.com/abakcus/status/1493255276077670403 - Heart Graphs
