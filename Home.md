@@ -751,6 +751,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/BurrCanCode/status/1597505437636919296?s=20&t=yWWoeQq-UjKBEP4SPxCUFg
 - https://twitter.com/KangarooPhysics/status/1395821885523472390?s=20&t=ViPkLbUUoADSgbcK-hXK9A
 - https://youtu.be/FwubNnXa61U
+- https://x.com/mathladyhazel/status/1732273551703757145?s=20
 
 ### Desmos : 
 - https://www.desmos.com/calculator
