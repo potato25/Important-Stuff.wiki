@@ -23,6 +23,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/Kdawg5000/status/1668673714819309575?s=20
 - https://twitter.com/_akhaliq/status/1677072785313546240
 - https://twitter.com/dr_cintas/status/1683473643462860808?s=20
+- https://twitter.com/marckohlbrugge/status/1734244284499399061
 
 # AI Apps / Tools : 
 - https://dream.ai/create - Generate Images with different Styles
@@ -44,6 +45,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Animation / Art / Game Dev Videos : 
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/oNwR2c2Q8gE
+- https://x.com/dr_smey/status/1734300246837018779?s=20
 - https://youtu.be/ekibVX3gK5Q?si=l2AT31Q6TuppRBNh
 - https://x.com/shapiro500/status/1703132678776639494?s=20
 - https://youtu.be/gooWdc6kb80
