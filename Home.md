@@ -661,6 +661,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/curves_bot - Curves Bot
 - https://youtu.be/ZykdsnIpXNk?si=qnoQhHGEXC9ReyBJ
 - https://twitter.com/numerus_bot - Numbers Bot
+- https://x.com/loackme_/status/1734973613390905811?s=20
 - https://youtu.be/C_konuQKGtQ- Wall Paper Group
 - https://math.hws.edu/eck/js/symmetry/wallpaper.html - Wall Paper group tool
 - https://youtu.be/lt_QHey_yIQ?si=P399g7PCO9hgYhAq
