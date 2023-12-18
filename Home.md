@@ -413,6 +413,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Electronics : 
 - https://twitter.com/electriciancons/status/1575315166610083840?s=20&t=FDxxcAhEmiVPsxVfCb_hdQ
 - https://youtu.be/ABWU7FlM1T0 - Arduino
+- https://youtu.be/8MFhoGbUYPY?si=I_j-HTuw1t72mDZl
 
 # Emoji : 
 - https://emoji.supply/kitchen/ - Emoji Combiner
