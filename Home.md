@@ -359,6 +359,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/utK3WYRB_ww
 - https://www.youtube.com/watch?v=xMRnP7_XLr0&ab_channel=MarkFrank
 - https://youtu.be/-nQc3MJukPI
+- https://youtu.be/mbjKKEId4fM?si=gd_MXOVR0HepK3ze
 
 # Color Palette : 
 - https://lospec.com/palette-list - Website to find Color Palettes
@@ -375,6 +376,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Contraptions : 
 - Rube Goldberg Machine
+- https://youtu.be/mbjKKEId4fM?si=gd_MXOVR0HepK3ze
 - https://youtube.com/shorts/_GZXgTu711s?feature=share
 - https://twitter.com/Serendippo/status/1477255999320899589
 - https://twitter.com/steffanglynn/status/1560560566644707328?s=20&t=h5V6FuDuVgJHR3xfZVNjig
