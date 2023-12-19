@@ -763,6 +763,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### Desmos : 
 - https://www.desmos.com/calculator
 - https://www.reddit.com/r/desmos/
+- https://x.com/Pixelated_Donut/status/1722526737882612159?s=20
 - https://www.reddit.com/r/desmos/comments/qwmfhw/m%C3%B6bius_transformation/?utm_source=share&utm_medium=web2x&context=3
 - https://www.youtube.com/watch?v=Zz58S4OA3vY&ab_channel=MathEnthusiast314
 - https://twitter.com/ntsutae/status/1521190629769826304?s=20&t=2rsp7xa7vR_tEF6gRKQZKA
