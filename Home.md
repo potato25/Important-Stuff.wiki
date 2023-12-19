@@ -1118,11 +1118,12 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Twitter : 
 - https://twitter.com/_IAmSaKo_/status/1578934019353214976?s=20&t=0iOfUBJIVzYxVwJ4qruhMw
 
-# UI : 
+# UI / UX Design : 
 - https://youtu.be/LcSevy6HUQc
 - https://youtu.be/TcsYKj1ZtaE
 - https://youtu.be/yI31KlEwXJQ
 - https://youtu.be/LZ_UVM8AtlY
+- https://x.com/oguzyagizkara/status/1734178288082284822?s=20
 - https://twitter.com/Atmonez/status/1584304782390398976?s=20&t=XyB031DlAIpAmtlsCN5O5g
 
 # Vfx : 
