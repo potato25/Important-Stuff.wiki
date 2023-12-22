@@ -24,6 +24,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/_akhaliq/status/1677072785313546240
 - https://twitter.com/dr_cintas/status/1683473643462860808?s=20
 - https://twitter.com/marckohlbrugge/status/1734244284499399061
+- https://x.com/JessMacAI/status/1737880185041817951?s=20
 
 # AI Apps / Tools : 
 - https://dream.ai/create - Generate Images with different Styles
