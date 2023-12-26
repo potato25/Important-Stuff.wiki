@@ -1053,6 +1053,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/kN5_1vJbW9M
 - https://twitter.com/pickover/status/1653892176739172352?s=20
 - https://twitter.com/jagarikin/status/1593771091738374144?s=20
+- https://youtu.be/nq_asJgkxtk?si=ASbwurbJojv74CYJ
 
 # Sandboxes : 
 - https://store.steampowered.com/app/808100/Galimulator/ - **Galimulator** - Space Civilization Sandbox
