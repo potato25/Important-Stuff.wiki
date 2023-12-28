@@ -796,6 +796,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/c/SolidworksFunPraveenSingh/videos - Channel showing various Mechanical stuff
 - https://youtu.be/3eVQA6AyE7A
 - https://youtu.be/xHbOMFkUvAY
+- https://x.com/AmeSekka/status/1728976216408162687?s=20
 - https://youtu.be/MFmFAgohkIM
 - https://youtu.be/rMHQndvvTBI
 - https://youtu.be/XJiSMZMGiLQ
