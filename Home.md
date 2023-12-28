@@ -799,6 +799,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/AmeSekka/status/1728976216408162687?s=20
 - https://youtu.be/MFmFAgohkIM
 - https://youtu.be/rMHQndvvTBI
+- https://x.com/Kuu3_Mechanics/status/1731989767741477203?s=20
 - https://youtu.be/XJiSMZMGiLQ
 - https://youtu.be/9M2QqaGbPCw
 - https://youtu.be/HaO0zyi-TD4
