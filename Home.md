@@ -802,6 +802,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/yuyuandhoney/status/1533838726941802497?s=20&t=WYQocEDl978xVrtwzLTMyA
 
 # Mechanics : 
+- https://x.com/pickover/status/1749233969978134569?s=20
 - https://www.youtube.com/shorts/9isbgJz3E-s
 - https://www.youtube.com/watch?v=E010Zj9dYKg&list=PLtlxmZWJsU4JbkDSYnzE2ghF_guHNnf0T&ab_channel=MathteachChannel - Desmos Linkages
 - https://www.youtube.com/user/thang010146/videos - Showcasing various Mechanisms
