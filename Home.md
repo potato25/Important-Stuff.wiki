@@ -1146,6 +1146,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/60fpsdesign/status/1740954570510192845?s=20
 - https://x.com/oguzyagizkara/status/1734178288082284822?s=20
 - https://twitter.com/Atmonez/status/1584304782390398976?s=20&t=XyB031DlAIpAmtlsCN5O5g
+- https://x.com/anton_skv/status/1760706921353335132?s=20
 
 # Vfx : 
 - https://twitter.com/shouldhaveaduck/status/1584115229151354881?s=20&t=DGIe3DMug6zjer0cn2PlkQ
