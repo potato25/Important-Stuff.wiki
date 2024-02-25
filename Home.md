@@ -47,6 +47,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Animation / Art / Game Dev Videos : 
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/oNwR2c2Q8gE
+- https://youtu.be/UqJJktxCY9U?si=UWYYCweU3S2EltJK
 - https://youtu.be/FF70U8sjlaQ?si=0a3KrmftntWxdVBi
 - https://x.com/r_vizzz/status/1311776780991242241?s=20
 - https://x.com/takawo/status/1750904537752236058?s=20
