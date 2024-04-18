@@ -677,6 +677,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/CFfOac4tuns
 
 # Maths : 
+- http://mathstud.io/ - Math App
 - https://www.codebymath.com/index.php/welcome/lesson_menu - Math Programming Sandbox
 - https://x.com/74WTungsteno/status/1780114012828479870
 - https://twitter.com/curves_bot - Curves Bot
