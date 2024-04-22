@@ -47,6 +47,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Animation / Art / Game Dev Videos : 
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/oNwR2c2Q8gE
+- https://x.com/selgroostik/status/1782144883190358072
 - https://x.com/lukas_trips/status/1782369252042740136
 - https://x.com/Rainmaker1973/status/1771546442298962260?s=20
 - https://youtu.be/UqJJktxCY9U?si=UWYYCweU3S2EltJK
@@ -784,6 +785,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### Desmos : 
 - https://www.desmos.com/calculator
 - https://www.reddit.com/r/desmos/
+- https://x.com/Pixelated_Donut/status/1742483503244349573
 - https://www.desmos.com/calculator/zt2vztpmcs
 - https://x.com/Pixelated_Donut/status/1722526737882612159?s=20
 - https://x.com/Pixelated_Donut/status/1717115685522784411?s=20
