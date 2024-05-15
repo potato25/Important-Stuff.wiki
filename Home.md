@@ -312,6 +312,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/0xe1s65IH0w?si=ccQW1MPzrz5KOzM9
 - https://www.youtube.com/watch?v=NDIJexTT9j0
 - https://youtu.be/gG7uCskUOrA?si=jBYlDbnGnQKLONkS
+- https://youtu.be/7Hk9jct2ozY?si=Ju9Sp5_URFZ7BUj0
 
 # Blender : 
 - https://twitter.com/MelvilleTw/status/1673731906033291265?s=20
