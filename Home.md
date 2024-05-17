@@ -262,6 +262,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # AR : 
 - https://twitter.com/hturan/status/1693637815404241239
+- https://x.com/EricPresidentVR/status/1791157729857503589
 
 # Architecture : 
 - https://twitter.com/fasc1nate/status/1579338198085701632?s=20&t=SZwJnQm9_z5Pxia85BdidA
