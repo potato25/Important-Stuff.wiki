@@ -721,7 +721,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/matthen2/status/1604117218027077634?s=20&t=aqcQDPMbvLX5_5qxhTQDrA
 - https://twitter.com/74WTungsteno/status/1456501951517110272 - Video showing Complex Plane Transform
 - https://inderjtaneja.com/2020/12/28/21-mathematical-hightlights-for-2021/ - Year **2021**
-- https://sites.google.com/site/tpiezas/Home - Maths Formulas Collections
+- https://web.archive.org/web/20230326021830/http://sites.google.com/site/tpiezas/ - Maths Formulas Collections
 - https://www.imsc.res.in/~rao/ramanujan/notebookindex.htm - **Ramanujan's Notebooks**
 - https://functions.wolfram.com/ - All Math Functions Formulas by Wolfram
 - https://encyclopediaofmath.org/wiki/Special:AllPages - Encyclopedia of Mathematics
