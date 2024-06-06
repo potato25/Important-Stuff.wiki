@@ -15,6 +15,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=os4DcbpL0Nc&ab_channel=CodeBullet - Tetris AI + Bot + Neural Network
 - https://www.youtube.com/watch?v=XRVA5PMSKKE&ab_channel=CodeBullet - AI plays Connect 4
 - https://youtu.be/L_4BPjLBF4E - AI learns to walk
+- https://youtu.be/hCmrMOzx5VA?si=vevJeWrxP7pfkA9B - AI plays tag
 - https://youtu.be/9JW41BNH9CM - AI learns to play Table Tennis Part - 1
 - https://youtu.be/WS9ST9A6XEM - AI learns to play Table Tennis Part - 2
 - https://twitter.com/_akhaliq/status/1673485851416997888?s=20
