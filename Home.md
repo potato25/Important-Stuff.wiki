@@ -652,6 +652,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/MartinSchwab9/status/1564538376983805953?s=20&t=wpkpUpwavb3g48Uq_ji63A
 - https://youtu.be/QrVuW5RtaRE
 - https://youtube.com/shorts/5hfEFHET_aA?feature=share
+- https://x.com/Dexerto/status/1798520182308036981
 
 # List of Cool Websites : 
 - https://listoffreeware.com/ - Websites containing links to free online websites
