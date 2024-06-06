@@ -656,6 +656,14 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # List of Cool Websites : 
 - https://listoffreeware.com/ - Websites containing links to free online websites
 
+# Logic : 
+## Combinatory Logic : 
+- https://www.uiua.org/docs/combinators
+- https://combinatorylogic.com/table.html
+- https://combinatorylogic.com/links.html
+- https://wiki.xxiivv.com/site/logic.html#ref
+- https://www.angelfire.com/tx4/cus/combinator/birds.html
+
 # Logic Gates : 
 - https://www.youtube.com/watch?v=qzvdj2eUO6U&list=PL2y0kqkwHsq1WPpIRrnZtvJ9343ngMWh-&ab_channel=MaxKopinsky - Building CPU using Logic Gates
 - https://lodev.org/logicemu/# - Logic Gates Encyclopedia + Simulator ( *** Very Important )
