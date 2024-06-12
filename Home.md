@@ -273,6 +273,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/R348P9TVChg
 - https://streetsofzine.com/ - Streets of Antarctica , Australia , Brazil , etc
 - https://youtu.be/MRfIkTwUxIw - Art Ideas
+- https://x.com/toThePixel/status/1800581619956564319
 
 # Artificial Life : 
 - https://www.youtube.com/watch?v=7-97RhAZhXI&ab_channel=NeatAI - Video on Lenia
