@@ -288,6 +288,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/_1M4IddCtBI
 - https://youtu.be/gWDQQ18KVMk?si=BOkbbdbqFGBDHnoA
 - https://youtu.be/6kiBYjvyojQ?si=a7r-dszTn7CAAQCR
+- https://x.com/erayzesen/status/1804342610527395966
 
 # ASCII : 
 - https://youtu.be/ztlNvaiT-K8 - Ascii Animation
