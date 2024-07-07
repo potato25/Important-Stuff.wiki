@@ -1099,6 +1099,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/LloG_Jn_TI0
 - https://youtu.be/bOqQIfqfens
 - https://youtu.be/ZMQbHMgK2rw
+- https://x.com/oto_mura/status/1809191131500138819
 - https://x.com/H0meMadeGarbage/status/1803008543903346775
 
 # Rubik's Cube : 
