@@ -212,6 +212,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/yuugapaint/status/1579192493564125184?s=20&t=0GuRPMGl0wFaGKa4ew_ayQ
 - https://youtu.be/UBVVq-xz5i0
 - https://twitter.com/concinnus/status/1644867746835095552?s=20
+- https://youtu.be/54RHoJ6cXWQ?si=LCC_wR_iVsM2s-CF
 
 ### Music Videos + Art / Animation : 
 - https://youtu.be/MhFDVkOANEs
@@ -803,6 +804,17 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/ZahlenRMD/status/1801598955555590311
 - https://x.com/KangarooPhysics/status/1489647430392066050
 - https://x.com/74WTungsteno/status/1767913712055124061
+- https://youtu.be/xGuN6KM_D18?si=fukyzIJn5xMIdhos
+- https://youtu.be/WdF6SuJMN9U?si=wmW51KgR6U7i2gTI
+- https://youtu.be/3wEth2tcL5k?si=9dnCca5bjwneVwl2
+- https://youtu.be/m-Lv1Tf8D04?si=XimY_PG2jzY517y2
+- https://youtu.be/jrhVJKSKNwk?si=RJ2LAFEQ6eUp1vgs
+- https://youtu.be/eHVchEZuU7Q?si=mTE-DDoWXv2ZPQDk
+- https://youtu.be/wjgl3eAdj54?si=ze4qJ0Ay3HJP6H-F
+- https://youtu.be/KdzxdNpFm8A?si=ipIg5KtcZ8m7BHp0
+- https://youtu.be/hzSRPsTwYZo?si=R4CRr7wnOSqJ_PqD
+- https://youtu.be/wwZwzilkh8g?si=s8Ep4bfQRxKIbQUe
+- https://youtu.be/U9TK65sVI_4?si=niVLzL-MEJGNavhR
 
 ### Animations : 
 - https://youtu.be/ZwZD5zhwJQY?si=Yt0U0cqhKCDCe8fB
