@@ -828,6 +828,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/n-YrdmlcNQ4?si=94aEl2IUCfan_FxL
 - https://youtu.be/qYTguJ_fWmA?si=4d41g3786i5-Y10i
 - https://youtu.be/BV5mYjh8m4E?si=S8QaYM-juErY1opl
+- https://youtu.be/BV5mYjh8m4E?si=sBquKXDMVFXwpsFv
+- https://youtu.be/ZYj4NkeGPdM?si=bYcMBZfj5R1_uIbW
+- https://youtu.be/4xnRZqD7rAo?si=gYeTgbmbasN7AckG
+- https://youtu.be/sw7UAZNgGg8?si=d45cH2w--qDIU12Z
 
 ### Animations : 
 - https://youtu.be/ZwZD5zhwJQY?si=Yt0U0cqhKCDCe8fB
