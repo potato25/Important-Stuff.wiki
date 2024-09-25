@@ -857,6 +857,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/KT4SwdPagSk
 - https://youtu.be/qYTguJ_fWmA?si=nQVnNweIaKSJWsRh
 - https://x.com/AmeSekka/status/1838694344578220094
+- https://x.com/AmeSekka/status/1830186609020666363
 
 # Microsoft : 
 ### Excel : 
