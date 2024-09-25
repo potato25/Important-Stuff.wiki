@@ -794,6 +794,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/XXzhqStLG-4
 - https://youtu.be/NWbP2YpiQvo
 - https://www.tungsteno.io/post/exp-knot_gallery/ - Knot Gallery
+- https://x.com/Anthony_Bonato/status/1832087081050665082
 
 ### Animations : 
 - https://youtu.be/ZwZD5zhwJQY?si=Yt0U0cqhKCDCe8fB
