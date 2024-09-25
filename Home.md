@@ -323,6 +323,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/SmartBiology3D/status/1819735072703995963
 - https://x.com/dustmrtn/status/1500213839106920450
 - https://x.com/ScienceGuys_/status/1783827112861868444
+- https://youtu.be/X_tYrnv_o6A?si=JF489qsnyQplurtz
+- https://youtu.be/dYt5135_0bs?si=5p14NWxzK-MrnHpd
 
 # Blender : 
 - https://twitter.com/MelvilleTw/status/1673731906033291265?s=20
@@ -815,6 +817,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/hzSRPsTwYZo?si=R4CRr7wnOSqJ_PqD
 - https://youtu.be/wwZwzilkh8g?si=s8Ep4bfQRxKIbQUe
 - https://youtu.be/U9TK65sVI_4?si=niVLzL-MEJGNavhR
+- https://youtu.be/zLEyIT_BCgk?si=kLkV_wP586-YV3BZ
+- https://youtu.be/5RHSS-zMaAQ?si=Kjykg0zds5WSNvbk
 
 ### Animations : 
 - https://youtu.be/ZwZD5zhwJQY?si=Yt0U0cqhKCDCe8fB
