@@ -46,6 +46,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/wyfYPDp2qME - 4D Life
 
 # Animation / Art / Game Dev Videos : 
+- https://x.com/calebdwood/status/1745453007825711533
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/oNwR2c2Q8gE
 - https://x.com/m_hakozaki/status/1782900904708235265
@@ -796,6 +797,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/NWbP2YpiQvo
 - https://www.tungsteno.io/post/exp-knot_gallery/ - Knot Gallery
 - https://x.com/Anthony_Bonato/status/1832087081050665082
+- https://x.com/GeometryDad/status/1802703927785230457
+- https://x.com/ZahlenRMD/status/1801598955555590311
 
 ### Animations : 
 - https://youtu.be/ZwZD5zhwJQY?si=Yt0U0cqhKCDCe8fB
