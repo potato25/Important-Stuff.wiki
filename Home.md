@@ -874,6 +874,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/mathladyhazel/status/1758243923783283174
 - https://x.com/AmeSekka/status/1784446064583729305
 - https://x.com/AmeSekka/status/1796277400969560304
+- https://x.com/AmeSekka/status/1676139650388471808
 
 # Microsoft : 
 ### Excel : 
@@ -919,6 +920,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Physics : 
 - https://twitter.com/pickover/status/1619041519088058368?s=20&t=PxHZHsVigfSxt067Hlr7jA
 - https://x.com/pickover/status/1798701711873479008
+- https://x.com/Rainmaker1973/status/1742537569852645424
 
 # Physics Interactive Tools :
 - https://javalab.org/en/resistance_connection_en/ - Tool Showcasing Electricity Resistance
