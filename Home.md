@@ -320,6 +320,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/7Hk9jct2ozY?si=Ju9Sp5_URFZ7BUj0
 - https://youtu.be/gDb8ENGOrvw?si=ExZ3VRE4ofiEEwQh
 - https://x.com/SmartBiology3D/status/1819735072703995963
+- https://x.com/dustmrtn/status/1500213839106920450
+- https://x.com/ScienceGuys_/status/1783827112861868444
 
 # Blender : 
 - https://twitter.com/MelvilleTw/status/1673731906033291265?s=20
