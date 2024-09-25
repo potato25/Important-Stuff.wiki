@@ -819,6 +819,15 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/U9TK65sVI_4?si=niVLzL-MEJGNavhR
 - https://youtu.be/zLEyIT_BCgk?si=kLkV_wP586-YV3BZ
 - https://youtu.be/5RHSS-zMaAQ?si=Kjykg0zds5WSNvbk
+- https://youtu.be/Lw6Auu2knhI?si=xrFDF0m45-ZLxOTE
+- https://youtu.be/uiq-EcQz_uU?si=f8XTXot8Kw0WmN3M
+- https://youtu.be/uiq-EcQz_uU?si=hyyRAwKuCrn99cQL
+- https://youtu.be/9CBS5CAynBE?si=y9wQznsbpTpDYEu0
+- https://youtu.be/ZwZD5zhwJQY?si=Nsn5YBRo_laLRLV7
+- https://youtu.be/SI7om5wYgDQ?si=MJtk95GZIzgbSavx
+- https://youtu.be/n-YrdmlcNQ4?si=94aEl2IUCfan_FxL
+- https://youtu.be/qYTguJ_fWmA?si=4d41g3786i5-Y10i
+- https://youtu.be/BV5mYjh8m4E?si=S8QaYM-juErY1opl
 
 ### Animations : 
 - https://youtu.be/ZwZD5zhwJQY?si=Yt0U0cqhKCDCe8fB
