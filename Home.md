@@ -864,6 +864,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/AmeSekka/status/1838694344578220094
 - https://x.com/AmeSekka/status/1830186609020666363
 - https://x.com/Kuu3_Mechanics/status/1836363664523432425
+- https://x.com/mathladyhazel/status/1758243923783283174
 
 # Microsoft : 
 ### Excel : 
