@@ -799,6 +799,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/Anthony_Bonato/status/1832087081050665082
 - https://x.com/GeometryDad/status/1802703927785230457
 - https://x.com/ZahlenRMD/status/1801598955555590311
+- https://x.com/KangarooPhysics/status/1489647430392066050
 
 ### Animations : 
 - https://youtu.be/ZwZD5zhwJQY?si=Yt0U0cqhKCDCe8fB
@@ -869,6 +870,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/Kuu3_Mechanics/status/1836363664523432425
 - https://x.com/mathladyhazel/status/1758243923783283174
 - https://x.com/AmeSekka/status/1784446064583729305
+- https://x.com/AmeSekka/status/1796277400969560304
 
 # Microsoft : 
 ### Excel : 
