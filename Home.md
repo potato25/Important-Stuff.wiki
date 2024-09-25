@@ -551,6 +551,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### NES / SNES / GB / GBA etc Games : 
 - https://youtu.be/c-ki9KoViuc - Mario Party Advance All Mini Games
 
+### Sudoku : 
+- https://x.com/Anthony_Bonato/status/1790823470521057426
+
 ### There is No Game ( Game ) : 
 - https://store.steampowered.com/app/1240210/There_Is_No_Game_Wrong_Dimension/ - Game Link
 - https://youtu.be/0dZSZppXN-4 - Walkthrough 
