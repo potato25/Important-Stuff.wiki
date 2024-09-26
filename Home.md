@@ -213,6 +213,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/UBVVq-xz5i0
 - https://twitter.com/concinnus/status/1644867746835095552?s=20
 - https://youtu.be/54RHoJ6cXWQ?si=LCC_wR_iVsM2s-CF
+- https://x.com/junkiyoshi/status/1839264033305932143
 
 ### Music Videos + Art / Animation : 
 - https://youtu.be/MhFDVkOANEs
