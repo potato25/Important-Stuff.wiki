@@ -508,6 +508,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://gladiabots.com/ - **Gladiabots** - Program Bots to fight with each other
 - Bad Piggies - https://play.google.com/store/apps/details?id=com.rovio.BadPiggies&hl=en_IN&gl=US
 - Crossout
+- UFO 50
 - https://youtu.be/BASZIQEWYpg?si=msvXUwHedWeYdGLj
 - https://youtu.be/TdWFzpgnljs?si=G7xAKBpa1TYVIqcY
 - Spelunky 2
