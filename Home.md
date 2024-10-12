@@ -46,6 +46,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/wyfYPDp2qME - 4D Life
 
 # Animation / Art / Game Dev Videos : 
+- https://x.com/Scrygl/status/1844989046252064992
 - https://x.com/calebdwood/status/1745453007825711533
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/oNwR2c2Q8gE
