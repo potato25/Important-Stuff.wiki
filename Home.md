@@ -1276,5 +1276,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://wordpress.com/ - Website to design websites using Drag & Drop .
 - https://build.mmm.page/explore - Website to design websites
 
+# wonderful Places : 
+- https://x.com/othingstodo_com/status/1850596322249756842
+
 # Youtube :
 - https://youtu.be/j70AA9arThc
