@@ -911,6 +911,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/AmeSekka/status/1676139650388471808
 - https://x.com/AmeSekka/status/1853994584206192680
 - https://x.com/Yugemaku/status/1854158761021276525
+- https://x.com/AmeSekka/status/1838183603529785670
 
 # Microsoft : 
 ### Excel : 
