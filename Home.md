@@ -725,6 +725,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/loackme_/status/1734973613390905811?s=20
 - https://youtu.be/C_konuQKGtQ- Wall Paper Group
 - https://x.com/pickover/status/1845590460271661488
+- https://www.youtube.com/watch?v=piJkuavhV50&ab_channel=3Blue1Brown
 - https://youtu.be/pTQHAZG0r3M?si=gl_m0fILZ8JCcSLx
 - https://math.hws.edu/eck/js/symmetry/wallpaper.html - Wall Paper group tool
 - https://youtu.be/lt_QHey_yIQ?si=P399g7PCO9hgYhAq
