@@ -723,6 +723,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/ZykdsnIpXNk?si=qnoQhHGEXC9ReyBJ
 - https://twitter.com/numerus_bot - Numbers Bot
 - https://mathlog.info/
+- https://youtu.be/YVdGdYt6PBw?si=LjmkpitIJagNRqGq
 - https://x.com/loackme_/status/1734973613390905811?s=20
 - https://youtu.be/C_konuQKGtQ- Wall Paper Group
 - https://x.com/pickover/status/1845590460271661488
