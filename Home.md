@@ -722,6 +722,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/_6j4xoG5F0Y?si=rxmL2MxsYP50lxHA
 - https://twitter.com/curves_bot - Curves Bot
 - https://youtu.be/ZykdsnIpXNk?si=qnoQhHGEXC9ReyBJ
+- https://youtu.be/RP0prKblYMg?si=aDdm6zlIFVOI60UO - Abundant, Composite, Highly Composite numbers etc
 - https://twitter.com/numerus_bot - Numbers Bot
 - https://mathlog.info/
 - https://youtu.be/wdYNRYhS6x8?si=MBb4O7jAzJDWpRWp - Dynamic System
