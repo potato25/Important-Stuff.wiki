@@ -737,6 +737,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/loackme_/status/1734973613390905811?s=20
 - https://youtu.be/sfH9uIY3ln4?si=44mqEMeWtXxgw7bs
 - https://youtu.be/C_konuQKGtQ- Wall Paper Group
+- https://youtu.be/YQnEB5rio_A?si=4RXycPAIzWSABQ98
 - https://x.com/pickover/status/1845590460271661488
 - https://www.youtube.com/watch?v=piJkuavhV50&ab_channel=3Blue1Brown
 - https://youtu.be/pTQHAZG0r3M?si=gl_m0fILZ8JCcSLx
