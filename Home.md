@@ -727,6 +727,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://mathlog.info/
 - https://youtu.be/wdYNRYhS6x8?si=MBb4O7jAzJDWpRWp - Dynamic System
 - https://youtu.be/WQQrFOgRjDg?si=9dOV7yFaUYBpabVk - Puzzle
+- https://youtu.be/_Qe_0aj4eEM?si=k1mxNYZxsEzWK6Ng
 - https://x.com/pickover/status/1861489787573584075
 - https://youtu.be/3uHll539jUM?si=KpeixpNayiXbXGK6
 - https://youtu.be/kK3tpcw33J4?si=9j-ViYM4xyMwd1jg
