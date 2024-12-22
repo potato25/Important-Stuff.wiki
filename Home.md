@@ -363,6 +363,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://vassi.life/teaching/alife
 - https://frotaur.notion.site/Course-2-Von-Neumann-CA-433a9d36f8104935b2b4db4f8cb40675
 - https://en.wikipedia.org/wiki/Von_Neumann_cellular_automaton
+- https://youtu.be/oVAqRXA-z3w?si=2F9CqPD76OY61StF
 ### Game of Life : 
 - https://conwaylife.com/wiki/ - Wiki containing all Game of Life Patterns
 - http://golly.sourceforge.net/ - Software to run Game of Life
