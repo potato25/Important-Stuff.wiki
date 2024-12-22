@@ -733,6 +733,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/WQQrFOgRjDg?si=9dOV7yFaUYBpabVk - Puzzle
 - https://youtu.be/i3B7--gqt5A?si=z1FGATiEXzjkRrwk - p-adic numbers
 - https://youtu.be/3gyHKCDq1YA?si=Q3zzbXekuC5udsFD - p-adic numbers
+- https://youtu.be/VZiLpYC0t5E?si=YYocXp0MfLE5kSAC - Group Homo, Iso, Auto Morphisms
 - https://youtu.be/vHlj0UPo7R0?si=2V15an7lK_CMzDzO 
 - https://youtu.be/_Qe_0aj4eEM?si=k1mxNYZxsEzWK6Ng
 - https://x.com/pickover/status/1861489787573584075
