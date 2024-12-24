@@ -404,6 +404,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/-nQc3MJukPI
 - https://youtu.be/mbjKKEId4fM?si=gd_MXOVR0HepK3ze
 - https://youtu.be/iCvsbx3FcoI?si=7r9rCE96m341tM57
+- https://youtu.be/B4nGoZaMmjg?si=zPquoo-cvAMLr02u
 
 # Color Palette : 
 - https://lospec.com/palette-list - Website to find Color Palettes
