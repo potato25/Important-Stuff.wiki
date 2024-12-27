@@ -882,6 +882,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/KangarooPhysics/status/1395821885523472390?s=20&t=ViPkLbUUoADSgbcK-hXK9A
 - https://youtu.be/FwubNnXa61U
 - https://x.com/mathladyhazel/status/1732273551703757145?s=20
+- https://x.com/Yugemaku/status/1872585151122915359
 
 ### Desmos : 
 - https://www.desmos.com/calculator
