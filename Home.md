@@ -733,6 +733,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/74WTungsteno/status/1780114012828479870
 - https://youtu.be/_6j4xoG5F0Y?si=rxmL2MxsYP50lxHA
 - https://twitter.com/curves_bot - Curves Bot
+- https://youtu.be/xVRRykIyll0?si=JkTOprA-qR5vW4mU - Dice Problem
 - https://youtu.be/ZykdsnIpXNk?si=qnoQhHGEXC9ReyBJ
 - https://youtu.be/2sMs_5Zb_zo?si=ZBqWtvlFUbj9nUIu
 - https://youtu.be/RP0prKblYMg?si=aDdm6zlIFVOI60UO - Abundant, Composite, Highly Composite numbers etc
