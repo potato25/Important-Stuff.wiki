@@ -57,6 +57,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/Rainmaker1973/status/1771546442298962260?s=20
 - https://youtu.be/UqJJktxCY9U?si=UWYYCweU3S2EltJK
 - https://youtu.be/FF70U8sjlaQ?si=0a3KrmftntWxdVBi
+- https://x.com/yuruyurau/status/1875565755254894621
 - https://x.com/r_vizzz/status/1311776780991242241?s=20
 - https://x.com/takawo/status/1750904537752236058?s=20
 - https://x.com/takawo/status/1750323119737430128?s=20
