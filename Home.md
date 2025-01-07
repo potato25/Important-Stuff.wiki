@@ -524,6 +524,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/BASZIQEWYpg?si=msvXUwHedWeYdGLj
 - https://youtu.be/TdWFzpgnljs?si=G7xAKBpa1TYVIqcY
 - Spelunky 2
+- https://youtu.be/Bb2edTKhSj4?si=wTso8dsW8ZY32yZU - Fractal stuff
 - https://youtu.be/F2pjeRNxlJs?si=iKJuR0a2tlZFwMF1
 - https://youtu.be/PeDNuITuJPA?si=JMl86rpMjpTTdORb
 - https://mutmedia.itch.io/pacman - Important - ***
