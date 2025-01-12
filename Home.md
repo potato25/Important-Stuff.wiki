@@ -1025,6 +1025,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Programming Languages + Esoteric Programming Languages: 
 - https://www.dwitter.net/d/15003 - Draw a squiggle and watch it move
 - https://twitter.com/maybeshalinii/status/1696174634473795814
+- https://youtu.be/L5l_G5A3T1k?si=OAJdTVabs0RU-zBc - Flocking
 - https://www.youtube.com/watch?v=nDdKIxnEyh0&ab_channel=Pjotsze - Programming Console Game
 - https://www.codingame.com/home - Website to learn coding by making Games
 - https://youtu.be/HM5d-NcXcwA - Video showcasing Software that help you learn Programming by making Games
