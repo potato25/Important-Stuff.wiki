@@ -1190,6 +1190,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/dX-rqg0H584?si=2q1j4SFrq9-IuEkF
 - https://www.youtube.com/watch?v=Hc3yfuXiWe0&ab_channel=HenrySegerman
 - https://twitter.com/FieraIngenieria/status/1579470555501281280?s=20&t=TIbRxvpuDsh0jWsfxjHlHw
+- https://youtu.be/uS3EtLG1qqc?si=5jTvB_5v8AMxngTc
 
 # Robotics : 
 - https://youtu.be/Do3mfeR1isg
