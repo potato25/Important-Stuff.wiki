@@ -580,6 +580,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### Sudoku : 
 - https://x.com/Anthony_Bonato/status/1790823470521057426
 
+### Super Mario Maker : 
+- https://youtu.be/a1YzOVEbguw?si=F637-aeVBLL3_-c6 - Calculator
+
 ### There is No Game ( Game ) : 
 - https://store.steampowered.com/app/1240210/There_Is_No_Game_Wrong_Dimension/ - Game Link
 - https://youtu.be/0dZSZppXN-4 - Walkthrough 
