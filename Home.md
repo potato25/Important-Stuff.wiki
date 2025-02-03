@@ -32,6 +32,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://dream.ai/create - Generate Images with different Styles
 - ChatGPT - Text based AI
 - https://www.artbreeder.com/create/mixer
+- https://www.deepseek.com/ - Deepseek
 
 # AI Robots : 
 - - https://youtu.be/3-hEHTPfUWY - AI Robot
@@ -50,6 +51,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/calebdwood/status/1745453007825711533
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/oNwR2c2Q8gE
+- https://youtu.be/ZeaMWG9XC54?si=x8HcMxDBLfMffVcr
 - https://x.com/CrecyGeoffroy/status/1877338580101603331
 - https://x.com/m_hakozaki/status/1782900904708235265
 - https://youtu.be/90OC4TQ7uHc?si=f2kLHgOqcX3qGlCM
