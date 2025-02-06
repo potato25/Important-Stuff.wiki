@@ -756,6 +756,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/RP0prKblYMg?si=aDdm6zlIFVOI60UO - Abundant, Composite, Highly Composite numbers etc
 - https://twitter.com/numerus_bot - Numbers Bot
 - https://mathlog.info/
+- https://youtu.be/Y6bWUfmJ0-4?si=jH33mTeqlwb_tqY1
 - https://youtu.be/wdYNRYhS6x8?si=MBb4O7jAzJDWpRWp - Dynamic System
 - https://youtu.be/WQQrFOgRjDg?si=9dOV7yFaUYBpabVk - Puzzle
 - https://youtu.be/i3B7--gqt5A?si=z1FGATiEXzjkRrwk - p-adic numbers
