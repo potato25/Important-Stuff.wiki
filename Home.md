@@ -538,6 +538,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/PeDNuITuJPA?si=JMl86rpMjpTTdORb
 - https://mutmedia.itch.io/pacman - Important - ***
 - **Patrick's Parabox**
+- https://youtu.be/2Wn8v8zBvW4?si=iB24AUKsic1p5tjj - Opus Magnum
 - https://youtu.be/gmgFN6XyOjY?si=unEIh8GaWrl06nin
 - https://twitter.com/KalinarmDev/status/1628511495066726401?s=20
 - https://www.youtube.com/watch?v=050wURxZtkU&ab_channel=Aliensrock - Programming Food Factory Game
