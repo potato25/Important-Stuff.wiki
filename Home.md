@@ -655,6 +655,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://scratch.mit.edu/
 - https://youtu.be/Rv1tvWTtd5M - Scratch Tutorial
 
+# Gears : 
+- https://x.com/Kuu3_Mechanics/status/1888980842120413318
+
 # Illusions : 
 - https://twitter.com/Ham_Ham2001/status/1492565857792233472
 - https://mathworld.wolfram.com/topics/Illusions.html
