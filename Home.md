@@ -753,6 +753,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - http://mathstud.io/ - Math App
 - https://www.lmfdb.org/ - Math Modular Forms database ****
 - https://www.codebymath.com/index.php/welcome/lesson_menu - Math Programming Sandbox
+- https://youtu.be/q1e1-xnwcB0?si=x0-hz8rb0iGu1NoY - Bases
 - https://x.com/74WTungsteno/status/1780114012828479870
 - https://youtu.be/_6j4xoG5F0Y?si=rxmL2MxsYP50lxHA
 - https://x.com/pickover/status/1889732075575558602
