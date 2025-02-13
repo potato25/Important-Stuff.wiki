@@ -758,6 +758,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/pickover/status/1889732075575558602
 - https://youtube.com/shorts/EdFbpfb0rdU?si=1o3ND5htqPvHSq-3
 - https://twitter.com/curves_bot - Curves Bot
+- https://youtu.be/I0vDXO5FeaI?si=OO2VBp1Tx9VReLgh
 - https://youtu.be/xVRRykIyll0?si=JkTOprA-qR5vW4mU - Dice Problem
 - https://youtu.be/ZykdsnIpXNk?si=qnoQhHGEXC9ReyBJ
 - https://youtu.be/2sMs_5Zb_zo?si=ZBqWtvlFUbj9nUIu
