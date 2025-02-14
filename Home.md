@@ -711,6 +711,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://listoffreeware.com/ - Websites containing links to free online websites
 
 # Logic : 
+- https://youtu.be/Y5EZiiotJmI?si=uVWPy8fftOLhuUdS
 ## Combinatory Logic : 
 - https://www.uiua.org/docs/combinators
 - https://combinatorylogic.com/table.html
