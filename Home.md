@@ -477,6 +477,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Encryption / Decryption : 
 - https://youtu.be/Cm1tBF4h8nQ?si=xywzdaNGO5EDMwJE
 
+# English : 
+- https://youtu.be/zWIsnrxL-Zc?si=N72D7kM3r3gWHg8K
+
 # Fantasy Consoles :
 ### 1) TIC-80 : 
 - https://tic80.com/ - Fantasy Console for making Games , Animations
