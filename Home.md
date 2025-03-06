@@ -1071,6 +1071,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - http://www.sizecoding.org/wiki/Fantasy_consoles - Sizecoding wiki
 - https://codegolf.stackexchange.com/ - Code Golfing Stack Exchange Website
 - https://x.com/zozuar/status/1865850795822104948 - Animation
+- https://x.com/okazz_/status/1885987293091274754 - Animation
 - https://x.com/zozuar/status/1868050458297979195
 - https://youtu.be/PXN7jTNGQIw?si=tIictFylAPfE9Xsv
 - https://x.com/zozuar/status/1861521606390018548
