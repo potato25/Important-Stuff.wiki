@@ -53,6 +53,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/oNwR2c2Q8gE
 - https://x.com/spacefillerart/status/1898118457734173097 - Particle simulation
+- https://x.com/jitanpon/status/1898131987669660162 - Fourier Animation
 - https://youtu.be/EFmxPMdBqmU?si=prLdPc03rjb1-CjL - Animation vs Coding
 - https://youtu.be/dCiMUWw1BBc?si=37KU58KOJ_we2i1P
 - https://youtu.be/ZeaMWG9XC54?si=x8HcMxDBLfMffVcr
