@@ -725,6 +725,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Logic : 
 - https://youtu.be/Y5EZiiotJmI?si=uVWPy8fftOLhuUdS
+- https://x.com/Housefiregames/status/1901658733505073314
 ## Combinatory Logic : 
 - https://www.uiua.org/docs/combinators
 - https://combinatorylogic.com/table.html
