@@ -52,6 +52,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/calebdwood/status/1745453007825711533
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/oNwR2c2Q8gE
+- https://youtube.com/shorts/joYJahY4FUI?si=BJiY_SugRepDSCmZ
 - https://x.com/MIRAI_MIZUE/status/1901664828655391222
 - https://youtu.be/ZeS8h1t-uMA?si=VjoWftG4h8S-RqWs
 - https://x.com/spacefillerart/status/1898118457734173097 - Particle simulation
