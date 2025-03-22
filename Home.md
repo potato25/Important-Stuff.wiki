@@ -299,6 +299,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/a0xYF_c3GrM - ???
 - https://youtu.be/8CvNimsfvzg?si=KIpT0SXY2I8z6y8b
 - https://youtu.be/AP3zeHyWakw?si=whjSA-YY2QhoNWHi
+- https://x.com/ciphrd/status/1902772850240496108
 - https://youtu.be/p4YirERTVF0
 - https://youtu.be/ozlfEnLfXWQ
 - https://youtu.be/_1M4IddCtBI
