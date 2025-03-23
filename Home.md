@@ -52,6 +52,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/calebdwood/status/1745453007825711533
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/oNwR2c2Q8gE
+- https://youtu.be/bcoPG0oSqPI?si=F2y9L1uf9aSW8Iea
 - https://youtu.be/F5GjEwI8wEA?si=9hwssBM8nkv-GiGO
 - https://youtube.com/shorts/joYJahY4FUI?si=BJiY_SugRepDSCmZ
 - https://x.com/MIRAI_MIZUE/status/1901664828655391222
