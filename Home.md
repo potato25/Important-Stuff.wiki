@@ -1235,6 +1235,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 ### 16) Lambda Calculus :
 - https://youtu.be/6BnVo7EHO_8
+- https://youtu.be/RcVA8Nj6HEo?si=7rQsZWnYLy60G4JR
 
 ### 17) Computer Sim : 
 - https://www.101computing.net/LMC/
