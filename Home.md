@@ -983,6 +983,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/c/SolidworksFunPraveenSingh/videos - Channel showing various Mechanical stuff
 - https://youtu.be/3eVQA6AyE7A
 - https://youtu.be/xHbOMFkUvAY
+- https://youtu.be/ycNdH1OftcQ?si=eZZKLJKcVXMpv0hq - Toy
 - https://x.com/Rainmaker1973/status/1794338788128510154
 - https://x.com/AmeSekka/status/1728976216408162687?s=20
 - https://youtu.be/MFmFAgohkIM
