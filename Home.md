@@ -784,6 +784,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/q1e1-xnwcB0?si=x0-hz8rb0iGu1NoY - Bases
 - https://youtu.be/gHUZFXvy4yE?si=A0tP8hsM3Uq_QqcS - Measure Theory
 - https://youtu.be/wiWEP5Kf8sk?si=51SHFQjCziz_Zhjn - Tiling - IMPORTANT ***
+- https://youtu.be/4m3vaC1b5qU?si=d3pKu7KppByIpoRO
+- https://youtu.be/rkn2iTubdx8?si=y2Afk5vr8oWmym2_
 - https://youtu.be/o6N0hbNycqk?si=Z7Qt_TLxqfVso5oT
 - https://youtu.be/o8swNKLHDzo?si=vEsyG1ivGp_HKLtw
 - https://youtu.be/rvTkN2wDdm0?si=-NYnriLzrlE_hNWu
