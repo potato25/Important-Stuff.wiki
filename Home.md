@@ -782,6 +782,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.codebymath.com/index.php/welcome/lesson_menu - Math Programming Sandbox
 - https://youtu.be/q1e1-xnwcB0?si=x0-hz8rb0iGu1NoY - Bases
 - https://youtu.be/gHUZFXvy4yE?si=A0tP8hsM3Uq_QqcS - Measure Theory
+- https://youtu.be/o8swNKLHDzo?si=vEsyG1ivGp_HKLtw
 - https://youtu.be/rvTkN2wDdm0?si=-NYnriLzrlE_hNWu
 - https://youtube.com/shorts/_n7TMDnYdVY?si=9VFLclarw3eWRBbU
 - https://youtu.be/ocDnfeFAsCg?si=otqbCdI_dswUrqmx
