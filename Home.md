@@ -729,6 +729,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/Dexerto/status/1798520182308036981
 - https://youtu.be/HY6q9hwYcoc?si=n3866s1bWVapp-xI
 - https://youtu.be/aPO5JaShu2U?si=0Irg2E91ED2dExXJ
+- https://youtu.be/CpLROkUj818?si=Clna-_Brhys0YF4u - Lego Illusions
 
 # List of Cool Websites : 
 - https://listoffreeware.com/ - Websites containing links to free online websites
