@@ -55,6 +55,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/oNwR2c2Q8gE
 - https://youtu.be/ARv0czlVnAA?si=W-VQLXMbsb0QxJ0K - Text / Typography
 - https://youtu.be/P9aYlm3nul8?si=5_1nvJAmsZvPe-sb - Text / Typography
+- https://x.com/Yann_LeGall/status/1910546922714362330 - Gear with Stereographic Projection
 - https://youtu.be/B55SjEm4spw?si=aTc8tNfKyub6D9ME
 - https://youtu.be/bcoPG0oSqPI?si=F2y9L1uf9aSW8Iea
 - https://youtu.be/yOXhUJA_Rts?si=Mm2o_b1KNcfuMXkj
