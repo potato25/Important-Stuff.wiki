@@ -1096,6 +1096,14 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/Lewchube/status/1363451830198501377
 - https://twitter.com/Lewchube/status/1485954518768656387
 
+# Polyform, Polyomino, Polyiamonds, Polyhexes, Polystick, Polycube, Tetromino, Pentomino, Tetris, etc:
+- https://en.wikipedia.org/wiki/Polyform
+- https://youtu.be/LPDAzHpSyAo?si=RUshAuC25H4TMw4X - Pentomino Facts
+- https://youtu.be/nToLoH_JxNE?si=b554-HGygbFbAqWG - Hexomino Facts
+- http://www.recmath.org/PolyPages/index.htm - Website
+- https://en.m.wikipedia.org/wiki/Rep-tile - Rep-tile
+- https://www.futilitycloset.com/2024/03/17/eight-flights/ - Magic square using Polyomino
+
 # Procedural Generation : 
 - https://twitter.com/johanpeitz/status/1515838809790988288?s=20
 
