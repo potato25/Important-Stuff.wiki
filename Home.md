@@ -1103,6 +1103,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - http://www.recmath.org/PolyPages/index.htm - Website
 - https://en.m.wikipedia.org/wiki/Rep-tile - Rep-tile
 - https://www.futilitycloset.com/2024/03/17/eight-flights/ - Magic square using Polyomino
+- https://www.geomagicsquares.com/ - Geomagic squares *** Important
+- https://en.wikipedia.org/wiki/Geometric_magic_square - Geometric Magic Squares
 
 # Procedural Generation : 
 - https://twitter.com/johanpeitz/status/1515838809790988288?s=20
