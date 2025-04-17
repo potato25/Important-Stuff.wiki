@@ -1285,6 +1285,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/FieraIngenieria/status/1579470555501281280?s=20&t=TIbRxvpuDsh0jWsfxjHlHw
 - https://youtu.be/uS3EtLG1qqc?si=5jTvB_5v8AMxngTc
 - https://youtu.be/SvdJWcijn4M?si=XUwFJbIjfVh2qVoe
+- https://youtu.be/bZgR6M8E9wY?si=qNkBghOxlzJ5YQXg
 
 # Robotics : 
 - https://youtu.be/Do3mfeR1isg
@@ -1373,6 +1374,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Toys : 
 - https://youtu.be/hkixwk5-Kmc
 - https://youtu.be/inb6uPLY8yQ
+- https://youtu.be/koN1SnLldGU?si=zcnOFgqgmD4WjGBI - Artificial Pet
 
 # Train Sets : 
 - https://youtu.be/lgiGoq0j2m8
