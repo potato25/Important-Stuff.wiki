@@ -665,6 +665,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=sxiKlOK3EJY&ab_channel=CodeParade
 - https://youtu.be/xV1aKUdlljU - Firing squad synchronization problem
 - https://youtu.be/74ZNSQp-O3I - Tetris Game Theory
+- https://youtu.be/hEE3V7vain4?si=PLdzTCG2D9xUeXSm
 
 # Gaming Consoles : 
 ### Retro Gaming Consoles / NES , SNES , GBA , etc : 
