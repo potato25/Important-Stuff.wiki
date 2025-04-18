@@ -1287,6 +1287,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/uS3EtLG1qqc?si=5jTvB_5v8AMxngTc
 - https://youtu.be/SvdJWcijn4M?si=XUwFJbIjfVh2qVoe
 - https://youtu.be/bZgR6M8E9wY?si=qNkBghOxlzJ5YQXg
+- https://youtu.be/d7aoDmCcpOk?si=3hvHgTQCsx1lAoXB
 
 # Robotics : 
 - https://youtu.be/Do3mfeR1isg
