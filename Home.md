@@ -997,7 +997,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=yuf8cd1eypA&ab_channel=Ferenc - Maze solving Algorithm
 - https://twitter.com/yuyuandhoney/status/1533838726941802497?s=20&t=WYQocEDl978xVrtwzLTMyA
 
-# Mechanics : 
+# Mechanics, Gears, Linkages : 
 - https://x.com/pickover/status/1749233969978134569?s=20
 - https://www.youtube.com/shorts/9isbgJz3E-s
 - https://www.youtube.com/watch?v=E010Zj9dYKg&list=PLtlxmZWJsU4JbkDSYnzE2ghF_guHNnf0T&ab_channel=MathteachChannel - Desmos Linkages
@@ -1029,6 +1029,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/AmeSekka/status/1853994584206192680
 - https://x.com/Yugemaku/status/1854158761021276525
 - https://x.com/AmeSekka/status/1838183603529785670
+- https://x.com/Kuu3_Mechanics/status/1913144445266252051
 
 # Microsoft : 
 ### Excel : 
