@@ -789,6 +789,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/q1e1-xnwcB0?si=x0-hz8rb0iGu1NoY - Bases
 - https://youtu.be/gHUZFXvy4yE?si=A0tP8hsM3Uq_QqcS - Measure Theory
 - https://youtu.be/wiWEP5Kf8sk?si=51SHFQjCziz_Zhjn - Tiling - IMPORTANT ***
+- https://erich-friedman.github.io/mathmagic/ - Website - Important ***
 - https://youtu.be/nToLoH_JxNE?si=fG4xKtZdF7QQYym_ - Hexomino
 - https://youtu.be/kn0FHuK8ihs?si=eUgrYnF0_PbHcCPB
 - https://youtu.be/eyhtBSUspqc?si=deFBLE_5rXvHAOK3
