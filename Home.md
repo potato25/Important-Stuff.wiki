@@ -1111,6 +1111,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.geomagicsquares.com/ - Geomagic squares *** Important
 - https://en.wikipedia.org/wiki/Geometric_magic_square - Geometric Magic Squares
 - https://www.geomagicsquares.com/gallery.php?page=1 - Important ***
+- http://www.recmath.com/PolyCur/polycur.html - Website
 
 # Procedural Generation : 
 - https://twitter.com/johanpeitz/status/1515838809790988288?s=20
