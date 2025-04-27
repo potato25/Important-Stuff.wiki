@@ -791,6 +791,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/wiWEP5Kf8sk?si=51SHFQjCziz_Zhjn - Tiling - IMPORTANT ***
 - https://erich-friedman.github.io/mathmagic/ - Website - Important ***
 - https://youtu.be/nToLoH_JxNE?si=fG4xKtZdF7QQYym_ - Hexomino
+- https://youtu.be/zVRNcRFaZ94?si=52dje9Lp7ub8Ckz2 - Symmetries
 - https://youtu.be/HeCUgK6VdXM?si=6jlQg-kGl4YsHz41
 - https://youtu.be/kn0FHuK8ihs?si=eUgrYnF0_PbHcCPB
 - https://youtu.be/eyhtBSUspqc?si=deFBLE_5rXvHAOK3
