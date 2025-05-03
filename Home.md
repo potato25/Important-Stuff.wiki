@@ -416,6 +416,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://store.steampowered.com/app/1396290/Chess_Mega_Bundle/?utm_source=SteamPeek - Chess Variants Paid Game
 - https://youtu.be/2h8sUeQSnnY - Knight's Infinite Odyssey ( Knight's Infinite Tour )
 - https://youtube.com/shorts/grAM2Iaapig?si=0CpIDUkC5OBsHpaK - Hyperbolic Chess
+- https://x.com/itseieio/status/1916885678157357452 - Website
 
 ### Videos :
 - https://twitter.com/pickover/status/1470104951535898625 - Infinite Chess
