@@ -305,6 +305,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=UPduBpe91AY&ab_channel=ArtemYashin
 - https://youtu.be/_Aow6P3oBAg - ???
 - https://youtu.be/a0xYF_c3GrM - ???
+- https://x.com/lisyarus/status/1919430931217051880
 - https://x.com/spacefillerart/status/1914011874926202959
 - https://youtu.be/8CvNimsfvzg?si=KIpT0SXY2I8z6y8b
 - https://youtu.be/AP3zeHyWakw?si=whjSA-YY2QhoNWHi
