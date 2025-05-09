@@ -53,6 +53,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/cMnuMjXeHrY?si=oxoyyLjtRkQugjtE
 - https://youtu.be/oNwR2c2Q8gE
+- https://youtu.be/tRXy-b6_lBc?si=3B-hPUEUvgOiS_z_
 - https://youtu.be/ARv0czlVnAA?si=W-VQLXMbsb0QxJ0K - Text / Typography
 - https://youtu.be/P9aYlm3nul8?si=5_1nvJAmsZvPe-sb - Text / Typography
 - https://x.com/Yann_LeGall/status/1910546922714362330 - Gear with Stereographic Projection
