@@ -1140,6 +1140,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/maybeshalinii/status/1696174634473795814
 - https://youtu.be/L5l_G5A3T1k?si=OAJdTVabs0RU-zBc - Flocking
 - https://x.com/junkiyoshi/status/1897243834792477076
+- https://www.youtube.com/watch?v=jUiEzVwbdco&list=WL&index=8&t=105s&ab_channel=JoyofCode - HTML+CSS+JS
 - https://www.youtube.com/watch?v=nDdKIxnEyh0&ab_channel=Pjotsze - Programming Console Game
 - https://www.codingame.com/home - Website to learn coding by making Games
 - https://youtu.be/HM5d-NcXcwA - Video showcasing Software that help you learn Programming by making Games
