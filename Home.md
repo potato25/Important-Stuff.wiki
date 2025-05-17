@@ -1314,6 +1314,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Puzzles : 
 - https://youtu.be/7WWcbBwvG40
 - https://youtu.be/EitWHthBY30
+- https://youtu.be/_F_3-m6H9Ak?si=38JvwxerJTY5ofRx
 - https://youtu.be/CX3brALUDpI?si=Mb74f0XtzFBukIfH
 - https://youtu.be/dX-rqg0H584?si=2q1j4SFrq9-IuEkF
 - https://www.youtube.com/watch?v=Hc3yfuXiWe0&ab_channel=HenrySegerman
