@@ -29,6 +29,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/JessMacAI/status/1737880185041817951?s=20
 - https://youtu.be/xk8wHY1AFpI?si=a2InrtDcX3SwVFV9
 - https://youtu.be/F6iVsA47qiM?si=IT-1HM5DOoNzGZi6
+- https://youtu.be/ehAStJmx_Fo?si=fB4SEv8ddHBZTK70 - AI plays minesweeper
 
 # AI Apps / Tools : 
 - https://dream.ai/create - Generate Images with different Styles
