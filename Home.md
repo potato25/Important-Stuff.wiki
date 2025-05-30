@@ -1470,6 +1470,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://ephtracy.github.io/index.html?page=mv_main - **MagicaVoxel**
 - https://www.lexaloffle.com/voxatron.php - **Voxatron**
 
+# Websites :
+- https://javier.xyz/emoji-to-scale - Important Website
+
 # Website Building : 
 - https://glitch.com/ - Website to build and run websites with html , js , css with user friendly interface .
 - https://wordpress.com/ - Website to design websites using Drag & Drop .
