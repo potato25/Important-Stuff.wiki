@@ -1110,6 +1110,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/pickover/status/1619041519088058368?s=20&t=PxHZHsVigfSxt067Hlr7jA
 - https://x.com/pickover/status/1798701711873479008
 - https://x.com/Rainmaker1973/status/1742537569852645424
+- https://youtu.be/MciIbzU1JR4?si=ZAfsKh4wX3mfTQDn - Bubbles
 
 # Physics Interactive Tools :
 - https://javalab.org/en/resistance_connection_en/ - Tool Showcasing Electricity Resistance
