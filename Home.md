@@ -16,6 +16,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=XRVA5PMSKKE&ab_channel=CodeBullet - AI plays Connect 4
 - https://youtu.be/g32Candon3A?si=r7F1H92rCaIqFfhQ - Self Evolving virtual creatures
 - https://youtu.be/L_4BPjLBF4E - AI learns to walk
+- https://youtu.be/ta99S6Fh53c?si=4H8i2f6l7TbL05lg - AI plays soccer
 - https://youtu.be/hCmrMOzx5VA?si=vevJeWrxP7pfkA9B - AI plays tag
 - https://youtu.be/9JW41BNH9CM - AI learns to play Table Tennis Part - 1
 - https://youtu.be/WS9ST9A6XEM - AI learns to play Table Tennis Part - 2
