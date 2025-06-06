@@ -355,6 +355,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/xvxmWynv_-4?si=X_jEoZxBpJrnxfK8
 - https://youtu.be/f7vH2Li9KOw?si=kUAGx6rerXNxN-yM
 - https://youtu.be/nLu4n7yNGdk?si=usO6W4lrlQ6AW-57
+- https://youtu.be/GrtKxfATyTw?si=Y6jrZxScN7O25ENQ - Mimicry
 ### Animations : 
 - https://youtu.be/0xe1s65IH0w?si=ccQW1MPzrz5KOzM9
 - https://youtube.com/shorts/tbIltLRFOPY?si=jN2h9OcVwy3ytt1g
