@@ -9,6 +9,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://app.spline.design/files - Spline - Design 3D Models + Animations in Web Browser
 - https://www.youtube.com/c/splinetool/videos - Spline Tutorial
 
+# 4D and Higher D : 
+- https://en.wikipedia.org/wiki/List_of_four-dimensional_games#Games
+
 # AI : 
 - https://www.youtube.com/watch?v=LGNiWRhuIoA&ab_channel=ForrestKnight - AI plays Tetris
 - https://www.youtube.com/watch?v=qwrp3lB-jkQ&ab_channel=Pezzza%27sWork - Predator , Prey Sim
