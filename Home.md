@@ -1141,6 +1141,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://nintendoeverything.com/pokemon-leaks-continue-another-round-of-early-sprites-shared-and-more/
 - https://twitter.com/Lewchube/status/1363451830198501377
 - https://twitter.com/Lewchube/status/1485954518768656387
+- https://youtu.be/JW9STKS1eWU?si=YtQ7PVIPs7otG3dV
 
 # Polyform, Polyomino, Polyiamonds, Polyhexes, Polystick, Polycube, Tetromino, Pentomino, Tetris, etc:
 - https://en.wikipedia.org/wiki/Polyform
