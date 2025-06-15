@@ -1175,7 +1175,6 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=jUiEzVwbdco&list=WL&index=8&t=105s&ab_channel=JoyofCode - HTML+CSS+JS
 - https://www.youtube.com/watch?v=nDdKIxnEyh0&ab_channel=Pjotsze - Programming Console Game
 - https://www.codingame.com/home - Website to learn coding by making Games
-- https://glsl-captcha.vercel.app/ - GLSL Captcha
 - https://youtu.be/HM5d-NcXcwA - Video showcasing Software that help you learn Programming by making Games
 - https://twitter.com/andreasgysin/status/1479399473151365125
 - http://www.sizecoding.org/wiki/Main_Page - Sizecoding wiki
@@ -1332,6 +1331,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### 17) Computer Sim : 
 - https://www.101computing.net/LMC/
 - https://www.peterhigginson.co.uk/LMC/?F5=27-May-23_11:59:17
+
+### 18) Shaders : 
+- https://shader-competition.saina.jp/ - Shader practice problems
+- - https://glsl-captcha.vercel.app/ - GLSL Captcha
 
 # Puzzles : 
 - https://youtu.be/7WWcbBwvG40
