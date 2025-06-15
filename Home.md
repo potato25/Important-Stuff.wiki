@@ -1442,6 +1442,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/hkixwk5-Kmc
 - https://youtu.be/inb6uPLY8yQ
 - https://youtu.be/koN1SnLldGU?si=zcnOFgqgmD4WjGBI - Artificial Pet
+- https://youtu.be/K3r6a3fUqCk?si=AEI8A7SjtMk9qnEA - Modular Power Rangers Megazords
 
 # Train Sets : 
 - https://youtu.be/lgiGoq0j2m8
