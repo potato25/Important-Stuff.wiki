@@ -1052,6 +1052,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/c/SolidworksFunPraveenSingh/videos - Channel showing various Mechanical stuff
 - https://youtu.be/3eVQA6AyE7A
 - https://youtu.be/xHbOMFkUvAY
+- https://x.com/Yugemaku/status/1934940389838148015
 - https://x.com/end_tt/status/1927529143589044574
 - https://youtu.be/ycNdH1OftcQ?si=eZZKLJKcVXMpv0hq - Toy
 - https://x.com/Rainmaker1973/status/1794338788128510154
