@@ -386,6 +386,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://boardgamearena.com/welcome - Website to Play 1000s of Board Games online with other Players
 - https://www.youtube.com/c/MangoTownPlays/videos - Channel playing different Board games , chess variants
 - https://www.youtube.com/watch?v=qM1oOH1Qjlw&ab_channel=VvL - Study of Infinite Board Games
+- https://youtu.be/z59aTeqXg4Q?si=uLxbwZdmVii7BWSx
 
 # Book : 
 - https://deep-fold.itch.io/book-of-monsters - Monster Book with Images and Text , both generated with AI
