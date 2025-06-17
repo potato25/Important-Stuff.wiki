@@ -1418,6 +1418,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/tech9icaIs/status/1571295919567679488?s=20&t=qs5cPvCPJgfNxPNDFnhZLg
 - https://youtu.be/ZeS8h1t-uMA
 - https://x.com/PeRossello/status/1780311724194771247
+- https://x.com/forallcurious/status/1934405643412078969
 
 # Spaces ( Math Spaces like Euclidean , Hyperbolic, etc ) : 
 - https://youtu.be/ZwZD5zhwJQY
