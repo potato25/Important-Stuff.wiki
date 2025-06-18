@@ -1172,6 +1172,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.dwitter.net/d/15003 - Draw a squiggle and watch it move
 - https://youtu.be/_k_IZhIu_BU?si=vluKbTH26XOLYqPv
 - https://twitter.com/maybeshalinii/status/1696174634473795814
+- https://youtu.be/nZy0tZLNNZE?si=A1m1hGqfERkAFdOJ - Different Screensavers animations / art
 - https://youtu.be/L5l_G5A3T1k?si=OAJdTVabs0RU-zBc - Flocking
 - https://x.com/junkiyoshi/status/1897243834792477076
 - https://youtu.be/5Qn94UgqR8k?si=gCEymefn5dMAg62q - building cpu
