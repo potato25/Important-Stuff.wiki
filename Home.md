@@ -42,6 +42,13 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.artbreeder.com/create/mixer
 - https://www.deepseek.com/ - Deepseek
 
+# AI Generated Content : 
+- https://x.com/infiniteyay/status/1943152680731578621
+- https://x.com/ciguleva/status/1943395574763667571
+- https://x.com/ciguleva/status/1943437291906830617
+- https://x.com/ciguleva/status/1942044950801388027
+- https://x.com/ciguleva/status/1940560475668074786
+
 # AI Robots : 
 - - https://youtu.be/3-hEHTPfUWY - AI Robot
 
