@@ -843,6 +843,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/zVRNcRFaZ94?si=52dje9Lp7ub8Ckz2 - Symmetries
 - https://youtu.be/m0quJbWFiyA?si=f_KUiTHgZDckGHm8 - IMPORTANT ***
 - https://erich-friedman.github.io/packing/index.html - Website - IMPORTANT ***
+- https://youtu.be/cLOzeefEiVo?si=a9GVK7pkcHf7LwEK
 - https://youtu.be/socTu-NZlUs?si=KEZ3OrOJg7wWoegr
 - https://youtu.be/0OP9guFmWfs?si=ZmsT-1llxQOikO4l
 - https://youtu.be/L3SEW6fJASE?si=htsvxum7GheCKfRy
