@@ -68,6 +68,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/cMnuMjXeHrY?si=oxoyyLjtRkQugjtE
 - https://youtu.be/oNwR2c2Q8gE
 - https://youtu.be/tRXy-b6_lBc?si=3B-hPUEUvgOiS_z_
+- https://youtu.be/Lw8LPXPyrl0?si=k44RRIDYdDoyLmLp
 - https://youtu.be/ARv0czlVnAA?si=W-VQLXMbsb0QxJ0K - Text / Typography
 - https://youtu.be/P9aYlm3nul8?si=5_1nvJAmsZvPe-sb - Text / Typography
 - https://youtu.be/__ncJR7x_sY?si=F_DxUKkDfyWcaKQ- - inaccurate but cool geometry shapes animations
