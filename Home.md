@@ -72,6 +72,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/Lw8LPXPyrl0?si=k44RRIDYdDoyLmLp
 - https://youtu.be/ARv0czlVnAA?si=W-VQLXMbsb0QxJ0K - Text / Typography
 - https://youtu.be/P9aYlm3nul8?si=5_1nvJAmsZvPe-sb - Text / Typography
+- https://youtu.be/kg8TSDO9POU?si=m8XqWnLvoPwRov12
 - https://youtu.be/FmzTvQMOAbM?si=fAK3Jws50Oz5iyO8
 - https://youtu.be/efOW5NUTYB8?si=Swj_1giZ03RwCSH-
 - https://youtu.be/razazuLr20w?si=wvmYE0McR18uw6Q4
