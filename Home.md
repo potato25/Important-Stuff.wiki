@@ -72,6 +72,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/Lw8LPXPyrl0?si=k44RRIDYdDoyLmLp
 - https://youtu.be/ARv0czlVnAA?si=W-VQLXMbsb0QxJ0K - Text / Typography
 - https://youtu.be/P9aYlm3nul8?si=5_1nvJAmsZvPe-sb - Text / Typography
+- https://youtu.be/razazuLr20w?si=wvmYE0McR18uw6Q4
 - https://x.com/deekaymotion/status/1943294140814385315
 - https://youtu.be/__ncJR7x_sY?si=F_DxUKkDfyWcaKQ- - inaccurate but cool geometry shapes animations
 - https://x.com/Yann_LeGall/status/1910546922714362330 - Gear with Stereographic Projection
