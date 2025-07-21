@@ -458,6 +458,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/2h8sUeQSnnY - Knight's Infinite Odyssey ( Knight's Infinite Tour )
 - https://youtube.com/shorts/grAM2Iaapig?si=0CpIDUkC5OBsHpaK - Hyperbolic Chess
 - https://x.com/itseieio/status/1916885678157357452 - Website
+- https://youtu.be/YZjdissxTyA?si=XCjmhqKPvBH_g_rd
 
 ### Videos :
 - https://twitter.com/pickover/status/1470104951535898625 - Infinite Chess
