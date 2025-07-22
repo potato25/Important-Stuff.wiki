@@ -426,6 +426,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/x7dRyRPbRa0
 - https://vassi.life/teaching/alife
 - https://youtu.be/UdU9GNX3rWY?si=JA45RXneWrT9G8Z2 - Domino
+- https://youtu.be/fjNFRLcvgwY?si=A0etRVQkQp93mZGH - Domino Adder
 - https://youtu.be/aC9fHTyHF_c?si=LvlHaccFg317fFpi
 - https://frotaur.notion.site/Course-2-Von-Neumann-CA-433a9d36f8104935b2b4db4f8cb40675
 - https://en.wikipedia.org/wiki/Von_Neumann_cellular_automaton
