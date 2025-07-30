@@ -1359,6 +1359,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 ### 13) CPU : 
 - https://www.youtube.com/watch?v=daAfbqeP4lI&ab_channel=An%C4%B1lGen%C3%A7er
+- https://youtu.be/EtIJUwkOAwM?si=1yiDvhsc7A8-Fs2s
 
 ### 14) Assembly : 
 #### (i) 6502
