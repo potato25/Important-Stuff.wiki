@@ -858,6 +858,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/m0quJbWFiyA?si=f_KUiTHgZDckGHm8 - IMPORTANT ***
 - https://erich-friedman.github.io/packing/index.html - Website - IMPORTANT ***
 - https://youtu.be/1PmyjQ7L0l0?si=X_B--3qDimcf_6UC - Clifford Algebra
+- https://youtu.be/9yfWkUpYuq8?si=_qFfKi8vU-sAcloL - Angle measurements units
 - https://youtu.be/idqAkx_zP_c?si=RP-XH1Y93FypLGN0
 - https://youtu.be/DuNXn6qA2NE?si=ufsfUhqTgupzFzD5
 - https://youtu.be/R7_85n2Gf50?si=f913wwH5aj1PjpU1
