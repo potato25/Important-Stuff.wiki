@@ -460,6 +460,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtube.com/shorts/grAM2Iaapig?si=0CpIDUkC5OBsHpaK - Hyperbolic Chess
 - https://x.com/itseieio/status/1916885678157357452 - Website
 - https://youtu.be/YZjdissxTyA?si=XCjmhqKPvBH_g_rd
+- https://youtu.be/VfWFZPJJ_sg?si=W_3zrcNEXZGM6eCq - 10,000 player chess
 
 ### Videos :
 - https://twitter.com/pickover/status/1470104951535898625 - Infinite Chess
