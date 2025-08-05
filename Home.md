@@ -1230,6 +1230,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/nZy0tZLNNZE?si=A1m1hGqfERkAFdOJ - Different Screensavers animations / art
 - https://youtu.be/L5l_G5A3T1k?si=OAJdTVabs0RU-zBc - Flocking
 - https://x.com/junkiyoshi/status/1897243834792477076
+- https://youtu.be/h1Bi0granxM?si=T7CFSozBAp2IOU3_ - Sorting Algorithms
 - https://youtu.be/5Qn94UgqR8k?si=gCEymefn5dMAg62q - building cpu
 - https://www.youtube.com/watch?v=jUiEzVwbdco&list=WL&index=8&t=105s&ab_channel=JoyofCode - HTML+CSS+JS
 - https://www.youtube.com/watch?v=nDdKIxnEyh0&ab_channel=Pjotsze - Programming Console Game
