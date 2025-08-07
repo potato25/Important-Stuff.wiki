@@ -865,6 +865,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/9yfWkUpYuq8?si=_qFfKi8vU-sAcloL - Angle measurements units
 - https://youtu.be/koHqD2s0SdM?si=uJMGCxDxNP5o0f-J - Look and Say sequence
 - https://youtu.be/QDjEi5QtdSo?si=jpVtUcgnzerEuVOb - Primes
+- https://youtu.be/qiPBbdY6CRY?si=vqUXAvb24ypuVrB3 - Primes
 - https://youtu.be/UK8SMrS0G4Y?si=XA9dibQojTjSr23Z - Latex
 - https://youtu.be/idqAkx_zP_c?si=RP-XH1Y93FypLGN0
 - https://youtu.be/DuNXn6qA2NE?si=ufsfUhqTgupzFzD5
