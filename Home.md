@@ -715,6 +715,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Game Dev : 
 - https://youtu.be/wttsKqAvwTY?si=cv2YMUrpUF9_WHHg
+- https://youtu.be/tURCyqJ1OAg?si=_AwMF1oWmvw6UI22
 
 # Game Ideas : 
 - http://www.squidi.net/three/ - Website containing hundreds of Game Ideas
