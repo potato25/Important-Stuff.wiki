@@ -872,6 +872,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/UK8SMrS0G4Y?si=XA9dibQojTjSr23Z - Latex
 - https://youtu.be/h5EOXASQhgY?si=ogG6qyXr1AHzRdp9 - Dimensions
 - https://youtu.be/fy3NxL8KHAU?si=giKIxE9o4HhLFmMO - Reimann surfaces
+- https://youtu.be/KZeIEiBrT_w?si=7Xlykwa9GtOWZcQY - Markov Chain
 - https://youtu.be/YMNDYAbBvNg?si=o5xYU2SZr3pBnyWW
 - https://youtu.be/BCiv97u1ZP8?si=spTtIJpGRjDQc65-
 - https://youtu.be/idqAkx_zP_c?si=RP-XH1Y93FypLGN0
