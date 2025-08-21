@@ -616,6 +616,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/klyz3Sq30rQ?si=Qp7FVPPR9AXp4-wW
 - https://youtu.be/wv_oYZyVs44?si=OgCKQKrBfFcMlnIA - ***
 - https://youtu.be/A4jsF2C68fw?si=I7W7XhdpsuZHkJvR - ***
+- https://youtu.be/FuamtQqgoxA?si=_-fKrXvrnKgzQfyM - ***
 - https://youtu.be/TbrJ3NNGWQU?si=ZHB5aC3LwC9yfe_k
 - https://youtu.be/CFWDxA50_DA?si=dCVxXS2t87NeVC31
 - https://youtu.be/2R-GgvsXPks?si=81m8IRtCTyCIijwW
