@@ -887,6 +887,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://en.wikipedia.org/wiki/Generating_function_transformation - ***
 - https://en.wikipedia.org/wiki/Divisor_sum_identities - ***
 - https://en.wikipedia.org/wiki/Lambert_series - ***
+- https://youtu.be/tkZcovBiNGI?si=JiE5iG6AsIsZbF3s - Factorials video
 - https://youtube.com/shorts/0nfEhcaSRF0?si=z2I94qk6rveGIgYi
 - https://youtu.be/mMMRghKLdYE?si=GA0YOhdUTBof921S
 - https://youtu.be/nsj3gTGh9K0?si=7QgvielqIKO7Y9T_
