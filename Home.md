@@ -1250,6 +1250,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.geomagicsquares.com/gallery.php?page=1 - Important ***
 - http://www.recmath.com/PolyCur/polycur.html - Website
 - https://www.iread.it/lz/index.html - Website
+- https://abarothsworld.com/Puzzles/Polyforms.htm - Website ***
 - https://polyominoes.org/data/5L#title
 - https://polyominoes.org/rectifiable
 - https://youtu.be/OguVFckZ_Xc?si=F48lBQotSQ_CRmhu - Game
