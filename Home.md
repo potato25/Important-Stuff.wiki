@@ -1249,6 +1249,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://en.wikipedia.org/wiki/Geometric_magic_square - Geometric Magic Squares
 - https://www.geomagicsquares.com/gallery.php?page=1 - Important ***
 - http://www.recmath.com/PolyCur/polycur.html - Website
+- http://www.recmath.org/PolyCur/catalogues.html - Website
 - https://www.iread.it/lz/index.html - Website
 - https://abarothsworld.com/Puzzles/Polyforms.htm - Website ***
 - https://polyominoes.org/data/5L#title
