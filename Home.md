@@ -464,6 +464,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/VfWFZPJJ_sg?si=W_3zrcNEXZGM6eCq - 10,000 player chess
 - https://youtu.be/dR76717W3JM?si=H8APO6lOHGZDcfmo - Chess variant
 - https://youtu.be/X-aULHXsAaI?si=E_8cdCWcC0ag4mq0 - Racing kings
+- https://youtu.be/dwiAKx06Q9E?si=azGdjGucH5q7yoTX
 - https://youtu.be/vqxA5bBUoVA?si=DRTyKz4Udp05ExZS
 
 ### Videos :
