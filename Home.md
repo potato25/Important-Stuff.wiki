@@ -892,6 +892,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/tkZcovBiNGI?si=JiE5iG6AsIsZbF3s - Factorials video
 - https://en.wikipedia.org/wiki/Iterated_function - ***
 - https://youtu.be/O-bMxw21EJc?si=tVkUl0XxUQtIKL1I - Hyperoperation
+- https://en.wikipedia.org/wiki/Iverson_bracket - ***
 - https://www.mathcurve.com/index.htm - Website
 - https://youtube.com/shorts/0nfEhcaSRF0?si=z2I94qk6rveGIgYi
 - https://youtu.be/mMMRghKLdYE?si=GA0YOhdUTBof921S
