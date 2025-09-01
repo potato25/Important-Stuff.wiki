@@ -893,6 +893,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://en.wikipedia.org/wiki/Iterated_function - ***
 - https://youtu.be/O-bMxw21EJc?si=tVkUl0XxUQtIKL1I - Hyperoperation
 - https://en.wikipedia.org/wiki/Iverson_bracket - ***
+- https://youtu.be/7fOrxcmf1-M?si=jHOyY4G4L4C5mDka
 - https://www.mathcurve.com/index.htm - Website
 - https://youtu.be/b-GpwCGtuwA?si=Cg6O5VxsGy1lRRko
 - https://youtube.com/shorts/0nfEhcaSRF0?si=z2I94qk6rveGIgYi
