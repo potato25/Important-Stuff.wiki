@@ -1334,6 +1334,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/32bC33nJR3A - Automata Programming in Python
 - https://x.com/Ash_uxi/status/1711821510850347298?s=20
 - https://x.com/ui_zsolt/status/1778457200781914253
+- https://youtu.be/rNwnvaj9PA0?si=EX1y84MwoU39UA-d - Regex
 
 ### 1) Hello World Program in Every Language : 
 - https://en.wikipedia.org/wiki/%22Hello,_World!%22_program
