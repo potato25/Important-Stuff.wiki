@@ -901,6 +901,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://en.wikipedia.org/wiki/Iverson_bracket - ***
 - https://youtu.be/rQzu5JUjaG0?si=rHtiZK1eHPSoKbXL - *****
 - https://youtu.be/D0EUFP7-P1M?si=pl767IMIR4ovYsfz - *****
+- https://youtu.be/qZ6O4zQRuVc?si=GGN_we77Mb7-V4I6
 - https://youtu.be/K-zE6fPeZfI?si=E_lQXhHyBEUNyABl
 - https://youtu.be/rnWyTRpmzKQ?si=v087RPwnwSCq2X0q
 - https://youtu.be/7fOrxcmf1-M?si=jHOyY4G4L4C5mDka
