@@ -467,6 +467,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/dR76717W3JM?si=H8APO6lOHGZDcfmo - Chess variant
 - https://youtu.be/X-aULHXsAaI?si=E_8cdCWcC0ag4mq0 - Racing kings
 - https://youtu.be/3_eutZExN2c?si=eeUU0LASZPH3uqdT - Giveaway Chess
+- https://youtu.be/PPe7vscru0o?si=pP8gQ2Th0_3nhUAW - King of the hill
 - https://youtu.be/dwiAKx06Q9E?si=azGdjGucH5q7yoTX
 - https://youtu.be/vqxA5bBUoVA?si=DRTyKz4Udp05ExZS
 
