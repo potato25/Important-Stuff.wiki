@@ -627,6 +627,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/wv_oYZyVs44?si=OgCKQKrBfFcMlnIA - ***
 - https://youtu.be/A4jsF2C68fw?si=I7W7XhdpsuZHkJvR - ***
 - https://youtu.be/FuamtQqgoxA?si=_-fKrXvrnKgzQfyM - ***
+- https://x.com/ianmaclarty/status/1971350664266793297 - ****
 - https://youtu.be/uFPgCRJmEPk?si=iouDfgoqIjHV-knc
 - https://youtu.be/IlppYQj2IRY?si=uMrfhA8vMiUJqSdh
 - https://youtu.be/TbrJ3NNGWQU?si=ZHB5aC3LwC9yfe_k
