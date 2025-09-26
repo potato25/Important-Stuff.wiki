@@ -81,6 +81,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/deekaymotion/status/1943294140814385315
 - https://youtu.be/__ncJR7x_sY?si=F_DxUKkDfyWcaKQ- - inaccurate but cool geometry shapes animations
 - https://x.com/Yann_LeGall/status/1910546922714362330 - Gear with Stereographic Projection
+- https://x.com/ClaymaticGames/status/1971213099802984950
 - https://x.com/gunsnrosesgirl3/status/1943558729435169213
 - https://www.youtube.com/watch?v=RiLBR6roAsM&list=WL&index=1
 - https://youtu.be/Zd37W3CAgI0?si=qagnD1-s1lNhgcmd
