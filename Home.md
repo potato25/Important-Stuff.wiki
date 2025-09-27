@@ -18,6 +18,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=os4DcbpL0Nc&ab_channel=CodeBullet - Tetris AI + Bot + Neural Network
 - https://www.youtube.com/watch?v=XRVA5PMSKKE&ab_channel=CodeBullet - AI plays Connect 4
 - https://youtu.be/g32Candon3A?si=r7F1H92rCaIqFfhQ - Self Evolving virtual creatures
+- https://youtu.be/M8eSyh4YlbI?si=pTP_aj01f7rb5iLk - AI Squid game
 - https://youtu.be/L_4BPjLBF4E - AI learns to walk
 - https://youtu.be/5a5O8yQpQu8?si=THFbAJaMEWo4qaf0
 - https://youtu.be/ta99S6Fh53c?si=4H8i2f6l7TbL05lg - AI plays soccer
