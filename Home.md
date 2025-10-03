@@ -72,6 +72,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/oNwR2c2Q8gE
 - https://youtu.be/tRXy-b6_lBc?si=3B-hPUEUvgOiS_z_
 - https://youtu.be/Lw8LPXPyrl0?si=k44RRIDYdDoyLmLp
+- https://x.com/GaloAndStuff/status/1973724565106012489
+- https://x.com/hby_stuff/status/1973449783122731162
 - https://youtu.be/ARv0czlVnAA?si=W-VQLXMbsb0QxJ0K - Text / Typography
 - https://youtu.be/P9aYlm3nul8?si=5_1nvJAmsZvPe-sb - Text / Typography
 - https://youtu.be/Rvrl1_b8JAw?si=5TgKyEqvdbi4FqGV - fractal
@@ -386,6 +388,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### Animations : 
 - https://youtu.be/0xe1s65IH0w?si=ccQW1MPzrz5KOzM9
 - https://youtube.com/shorts/tbIltLRFOPY?si=jN2h9OcVwy3ytt1g
+- https://x.com/SmartBiology3D/status/1973749886903345538
 - https://www.youtube.com/watch?v=NDIJexTT9j0
 - https://youtu.be/gG7uCskUOrA?si=jBYlDbnGnQKLONkS
 - https://youtu.be/7Hk9jct2ozY?si=Ju9Sp5_URFZ7BUj0
