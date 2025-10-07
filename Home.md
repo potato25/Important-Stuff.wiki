@@ -1291,6 +1291,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - http://www.recmath.org/PolyCur/catalogues.html - Website
 - https://www.iread.it/lz/index.html - Website
 - https://abarothsworld.com/Puzzles/Polyforms.htm - Website ***
+- https://www.polyforms.eu/ - Website ***
 - https://polyominoes.org/data/5L#title
 - https://polyominoes.org/rectifiable
 - https://youtu.be/OguVFckZ_Xc?si=F48lBQotSQ_CRmhu - Game
