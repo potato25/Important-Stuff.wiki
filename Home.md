@@ -1297,6 +1297,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://polyominoes.org/data/5L#title
 - https://polyominoes.org/rectifiable
 - https://youtu.be/OguVFckZ_Xc?si=F48lBQotSQ_CRmhu - Game
+- https://puzzlezapper.com/blog/2012/05/a-polyformists-toolkit-symmetry-variations/ - IMPORTANT - ***
+- https://puzzlezapper.com/aom/mathrec/miscpoly.html
+- https://puzzlezapper.com/aom/mathrec/polycover.html
 
 # Procedural Generation : 
 - https://twitter.com/johanpeitz/status/1515838809790988288?s=20
