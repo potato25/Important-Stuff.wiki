@@ -1496,6 +1496,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/bZgR6M8E9wY?si=qNkBghOxlzJ5YQXg
 - https://youtu.be/d7aoDmCcpOk?si=3hvHgTQCsx1lAoXB
 
+# Roads , Highways, etc : 
+- https://x.com/Rainmaker1973/status/1976135533546881392
+
 # Robotics : 
 - https://youtu.be/Do3mfeR1isg
 - https://twitter.com/SixoTF/status/1681795463194857473?s=20
