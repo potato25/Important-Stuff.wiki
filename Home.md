@@ -922,6 +922,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/D0EUFP7-P1M?si=pl767IMIR4ovYsfz - *****
 - https://www.mathartfun.com/fractaldiversions/WalkableKnots.html - Website ***
 - https://www.mathartfun.com/fractaldiversions/WalkableStructures.html - Website *****
+- https://youtu.be/SNgKyaAvb4E?si=4pbEEYVeBpUvAMTi
 - https://youtu.be/7W92GX23zfA?si=fiORcskvp5GIPLRx
 - https://youtu.be/dQ8F5q5TUus?si=4uYeWELHk5sCo3D3
 - https://youtu.be/OSC7yv9_IJU?si=43imjrcXtioTWAiL
