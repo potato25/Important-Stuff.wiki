@@ -1589,6 +1589,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=KLiz1GM7BuM&list=PLK-l8O0YikOlfDXsGE7Pj5mRceQQch4eY
 - https://www.youtube.com/watch?v=ZWYz9_1Qwt4&list=PLK-l8O0YikOmTo_9JS-8mhPe0ikw4IDms
 - https://youtu.be/0roAZFaqSjw?si=XARcD-7Dc6OEBuIM
+- https://youtu.be/y508abqHPdc?si=jzVaN_omepOP4KOr
 
 # Technology : 
 - https://youtu.be/mIdnYd8ur9I
