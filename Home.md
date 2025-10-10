@@ -901,6 +901,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/koHqD2s0SdM?si=uJMGCxDxNP5o0f-J - Look and Say sequence
 - https://youtu.be/QDjEi5QtdSo?si=jpVtUcgnzerEuVOb - Primes
 - https://youtu.be/qiPBbdY6CRY?si=vqUXAvb24ypuVrB3 - Primes
+- https://youtu.be/h32K0WG0WdM?si=RaUY-hjp9guIPjmW - Fibonacci numbers
 - https://youtu.be/UK8SMrS0G4Y?si=XA9dibQojTjSr23Z - Latex
 - https://youtu.be/h5EOXASQhgY?si=ogG6qyXr1AHzRdp9 - Dimensions
 - https://youtu.be/fy3NxL8KHAU?si=giKIxE9o4HhLFmMO - Reimann surfaces
