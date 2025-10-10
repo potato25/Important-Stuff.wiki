@@ -391,6 +391,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/iVO0amJxx34?si=kwz1wqlDxn1zK_xX - Game
 ### Animations : 
 - https://youtu.be/0xe1s65IH0w?si=ccQW1MPzrz5KOzM9
+- https://x.com/SmartBiology3D/status/1976286687517982909
 - https://youtube.com/shorts/tbIltLRFOPY?si=jN2h9OcVwy3ytt1g
 - https://x.com/SmartBiology3D/status/1973749886903345538
 - https://www.youtube.com/watch?v=NDIJexTT9j0
