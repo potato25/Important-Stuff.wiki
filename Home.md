@@ -1494,6 +1494,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Puzzles : 
 - https://youtu.be/7WWcbBwvG40
+- https://youtu.be/n7vJbO0xH20?si=XDzHoj-Iyn9PpiMq
 - https://youtu.be/EitWHthBY30
 - https://youtu.be/_F_3-m6H9Ak?si=38JvwxerJTY5ofRx
 - https://youtu.be/CX3brALUDpI?si=Mb74f0XtzFBukIfH
