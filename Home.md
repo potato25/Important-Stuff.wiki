@@ -930,6 +930,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/D0EUFP7-P1M?si=pl767IMIR4ovYsfz - *****
 - https://www.mathartfun.com/fractaldiversions/WalkableKnots.html - Website ***
 - https://www.mathartfun.com/fractaldiversions/WalkableStructures.html - Website *****
+- https://youtu.be/qb1SQ4yC6g8?si=h9GZl3uejXde6wmp
 - https://youtu.be/A-c-IvT8FNY?si=MUMJSdKSUIAcwBMH
 - https://youtu.be/UuqwDQfg0GE?si=bEX_wkvsRzH6axNy
 - https://youtu.be/u3xg7tLN-1M?si=l-JLL8obx_gyIPem
