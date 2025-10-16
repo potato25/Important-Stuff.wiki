@@ -77,6 +77,13 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/ARv0czlVnAA?si=W-VQLXMbsb0QxJ0K - Text / Typography
 - https://youtu.be/P9aYlm3nul8?si=5_1nvJAmsZvPe-sb - Text / Typography
 - https://youtu.be/Rvrl1_b8JAw?si=5TgKyEqvdbi4FqGV - fractal
+- https://x.com/lucknknock/status/1978423309420163150
+- https://x.com/hby_stuff/status/1978532207212872031
+- https://x.com/hattori2000/status/1978234370218512621
+- https://x.com/violxiv/status/1978213329702096945
+- https://x.com/killeracid/status/1977814188065173888
+- https://x.com/tetsuoai/status/1977328193926537335
+- https://x.com/yooto40010/status/1977382959813742782
 - https://x.com/GaloAndStuff/status/1974096357385478346
 - https://x.com/UndergroundL0RD/status/1974116468192391350
 - https://x.com/hattori2000/status/1974098447663030671
@@ -89,6 +96,17 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/__ncJR7x_sY?si=F_DxUKkDfyWcaKQ- - inaccurate but cool geometry shapes animations
 - https://x.com/Yann_LeGall/status/1910546922714362330 - Gear with Stereographic Projection
 - https://x.com/SunnyChowTheGuy/status/1976962422822125932
+- https://x.com/G_Godaka/status/1977237799436009629
+- https://x.com/SunnyChowTheGuy/status/1976962422822125932
+- https://x.com/pixel_seget/status/1976519593175941130
+- https://x.com/80Level/status/1975928701322776723
+- https://x.com/ymrun_jp/status/1974435206145912866
+- https://x.com/emeraldappul/status/1974244743497252955
+- https://x.com/GaloAndStuff/status/1973724565106012489
+- https://x.com/ani_obsessive/status/1972787032171905267
+- https://x.com/weirdai_art/status/1970095350083174724
+- https://x.com/weirdai_art/status/1971631296503025875
+- https://x.com/NotLisk/status/1910603728417415353
 - https://x.com/pixel_seget/status/1976519593175941130
 - https://x.com/utugi313/status/1976560485433819197
 - https://x.com/lettier/status/1976606510936371297
@@ -845,6 +863,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # List of Cool Websites : 
 - https://listoffreeware.com/ - Websites containing links to free online websites
+
+# Locations : 
+- https://x.com/TheFigen_/status/1976823993412788363
 
 # Logic : 
 - https://youtu.be/Y5EZiiotJmI?si=uVWPy8fftOLhuUdS
