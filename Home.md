@@ -506,6 +506,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/PPe7vscru0o?si=pP8gQ2Th0_3nhUAW - King of the hill
 - https://youtu.be/dwiAKx06Q9E?si=azGdjGucH5q7yoTX
 - https://youtu.be/vqxA5bBUoVA?si=DRTyKz4Udp05ExZS
+- https://youtu.be/7REcDCBnXZ8?si=cxhOQTfQdQLhHSbW
 
 ### Videos :
 - https://twitter.com/pickover/status/1470104951535898625 - Infinite Chess
