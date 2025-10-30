@@ -1584,6 +1584,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://erich-friedman.github.io/published/index.html - Website ***
 - https://erich-friedman.github.io/rubik/index.html - Website ***
 - https://erich-friedman.github.io/mathmagic/index.html - Math Puzzles - Website ***
+- https://pedros.works/kudamono/genres - Website of various puzzle types *****
 
 # Roads , Highways, etc : 
 - https://x.com/Rainmaker1973/status/1976135533546881392
