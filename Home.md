@@ -1579,6 +1579,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/SvdJWcijn4M?si=XUwFJbIjfVh2qVoe
 - https://youtu.be/bZgR6M8E9wY?si=qNkBghOxlzJ5YQXg
 - https://youtu.be/d7aoDmCcpOk?si=3hvHgTQCsx1lAoXB
+- https://erich-friedman.github.io/puzzle/ - Website ***
 
 # Roads , Highways, etc : 
 - https://x.com/Rainmaker1973/status/1976135533546881392
