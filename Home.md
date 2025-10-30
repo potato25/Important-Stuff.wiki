@@ -66,6 +66,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Animation / Art / Game Dev Videos : 
 - https://x.com/Scrygl/status/1844989046252064992
+- https://x.com/DotEKousakubu/status/1983064852122976746
+- https://x.com/kroimmm/status/1983046926649131253
 - https://x.com/calebdwood/status/1745453007825711533
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/cMnuMjXeHrY?si=oxoyyLjtRkQugjtE
@@ -76,6 +78,30 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/hby_stuff/status/1973449783122731162
 - https://youtu.be/ARv0czlVnAA?si=W-VQLXMbsb0QxJ0K - Text / Typography
 - https://youtu.be/P9aYlm3nul8?si=5_1nvJAmsZvPe-sb - Text / Typography
+- https://x.com/killeracid/status/1977814188065173888
+- https://x.com/tetsuoai/status/1977328193926537335
+- https://x.com/cemhah/status/1979633258364379573
+- https://x.com/mou14da/status/1979144013971362023
+- https://x.com/bibbleayy/status/1979033483868549183
+- https://x.com/interesting_aIl/status/1982273997573144765
+- https://x.com/__Stew__/status/1978765070164177341
+- https://x.com/hby_stuff/status/1978532207212872031
+- https://x.com/hattori2000/status/1978234370218512621
+- https://x.com/violxiv/status/1978213329702096945
+- https://x.com/salmagedone/status/1980490180592300321
+- https://x.com/canekzapata/status/1980351206355792147
+- https://x.com/UnknownCo123/status/1980346842832593152
+- https://x.com/kior_____/status/1980497206831632636
+- https://x.com/Rainmaker1973/status/1980194332192948666
+- https://x.com/TOMOQ8192/status/1700880995120206150
+- https://x.com/DotEKousakubu/status/1982497129345270045
+- https://x.com/Waterflowing0/status/1980985233005756767
+- https://x.com/hattori2000/status/1982395937579499648
+- https://x.com/70UK1/status/1974391188611608622
+- https://x.com/sueo_oeus/status/1982027055475909042
+- https://x.com/sinusoidalsnail/status/1982481961105924532
+- https://x.com/pickover/status/1981818259545665869
+- https://x.com/cemhah/status/1981375398576562397
 - https://youtu.be/tm6VSkm_ko8?si=aoFpMQmCJVMFRGjT
 - https://youtu.be/Rvrl1_b8JAw?si=5TgKyEqvdbi4FqGV - fractal
 - https://x.com/EU_00_rasia/status/1983158089634459697
@@ -419,6 +445,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/GrtKxfATyTw?si=Y6jrZxScN7O25ENQ - Mimicry
 - https://youtu.be/iVO0amJxx34?si=kwz1wqlDxn1zK_xX - Game
 ### Animations : 
+- https://x.com/Waterflowing0/status/1983204619636342924
 - https://youtu.be/0xe1s65IH0w?si=ccQW1MPzrz5KOzM9
 - https://x.com/SmartBiology3D/status/1976286687517982909
 - https://youtube.com/shorts/tbIltLRFOPY?si=jN2h9OcVwy3ytt1g
@@ -720,6 +747,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/WCmDBrjq_KI
 - https://youtu.be/FypmbYJHScI
 - https://youtu.be/riSKZImVuec?si=uuhg6CqgX6FJOoHj
+- https://x.com/kizuki_oO/status/1977738997955793143
 
 ### Bart Bonte : 
 - https://play.google.com/store/apps/details?id=air.com.bartbonte.blue - Blue
@@ -778,6 +806,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/tURCyqJ1OAg?si=_AwMF1oWmvw6UI22
 - https://youtu.be/sk6TCi_2cZM?si=UC7bvveD6oRJw2Nt - particle Sandbox simulation
 - https://x.com/mustache_dev/status/1974143384710492289 - space ship 3d in space
+- https://x.com/heytibo/status/1982082992005951822
+- https://x.com/Just_Game_Dev/status/1981038337797365986 - Trains
+- https://x.com/GaloAndStuff/status/1980763181128511594
+- https://x.com/Sydnus83/status/1979704432448491618
 
 # Game Ideas : 
 - http://www.squidi.net/three/ - Website containing hundreds of Game Ideas
@@ -837,6 +869,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/e8pvjEHAt6U
 - https://twitter.com/historyinmemes/status/1691494727823110158
 - https://x.com/threejsresource/status/1971642048731127919 - Tiny Planet builder
+- https://x.com/Rainmaker1973/status/1979482557851881489
 
 # Interior Design : 
 - https://x.com/Rainmaker1973/status/1787138851045064764
@@ -1205,6 +1238,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/v4KDRI1Tkv0
 - https://youtu.be/o17YQkfQugE?si=ebY4jryvQMmybJn- - 4D
 - https://youtu.be/TugPN0BWYFs?si=5pWubeNWMA6hZGeu
+- https://x.com/morningwalk123/status/1680083983080763394
 
 ### Geogebra : 
 - https://www.geogebra.org/?lang=en
