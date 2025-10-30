@@ -78,6 +78,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/P9aYlm3nul8?si=5_1nvJAmsZvPe-sb - Text / Typography
 - https://youtu.be/tm6VSkm_ko8?si=aoFpMQmCJVMFRGjT
 - https://youtu.be/Rvrl1_b8JAw?si=5TgKyEqvdbi4FqGV - fractal
+- https://x.com/EU_00_rasia/status/1983158089634459697
 - https://x.com/kroimmm/status/1983046926649131253
 - https://x.com/GaloAndStuff/status/1980763181128511594
 - https://x.com/mou14da/status/1979144013971362023
