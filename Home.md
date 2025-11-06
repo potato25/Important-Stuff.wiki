@@ -1647,6 +1647,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Simulation : 
 - https://youtu.be/k4YnvDbPPu4?si=adSsrqHWtVl-Mqc5 - Particle life
+- https://x.com/ZoldenGames/status/1985766401920156166
 
 # Sokoban : 
 - https://www.sokobanonline.com/ - Official Website to make and Play Sokoban Games
