@@ -689,6 +689,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/uqZOCC5X7Xg?si=Zb6AiCCw1cxGjZPQ
 - https://youtu.be/7O7HoJeO764?si=eoJaKnu8UMdgB0Ae - Mazes
 - https://youtu.be/NeXDCGQ77rI?si=LbUsrox26S9IEtH5 - knots
+- https://youtu.be/Dx7f-nGohVc?si=AqQltioz0vinbSh3 - knot video
 - https://youtu.be/GySidmt9sZY?si=cU8emY739e8HgVOb - Baba is you - custom levels
 - https://youtu.be/iuW5tMmNbUY?si=nPIuxmnl_kO07g0V
 - https://youtu.be/wiJ-bSGqRBE?si=lE1Sb_za3Zj4LrQ8
