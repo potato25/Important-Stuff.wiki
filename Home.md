@@ -873,6 +873,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/threejsresource/status/1971642048731127919 - Tiny Planet builder
 - https://x.com/Rainmaker1973/status/1979482557851881489
 - https://x.com/kwkmk_illust/status/1983472786447516013
+- https://x.com/Rainmaker1973/status/1986488108829884775?s=20
+- https://x.com/noyawassalam/status/1986277394219737291?s=20 - idea - micro ecosystem in closed rock filled with water
 
 # Interior Design : 
 - https://x.com/Rainmaker1973/status/1787138851045064764
