@@ -811,6 +811,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/Just_Game_Dev/status/1981038337797365986 - Trains
 - https://x.com/GaloAndStuff/status/1980763181128511594
 - https://x.com/Sydnus83/status/1979704432448491618
+- https://x.com/interesting_aIl/status/1986622678845792389?s=20 - 1D pacman
 
 # Game Ideas : 
 - http://www.squidi.net/three/ - Website containing hundreds of Game Ideas
