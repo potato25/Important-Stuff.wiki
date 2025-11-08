@@ -668,6 +668,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://zaratustra.itch.io/abime - Fractal Programming Language
 - https://youtu.be/p5Iev026dCY?si=ckARDLxk7GcDPP8Y - Fractal - GLSL
 - https://x.com/pickover/status/1889835926819578026
+- https://x.com/smjtyazdi/status/1984936422298550685?s=20
 
 # Games : 
 - https://gladiabots.com/ - **Gladiabots** - Program Bots to fight with each other
