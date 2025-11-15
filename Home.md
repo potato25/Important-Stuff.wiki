@@ -72,6 +72,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/CJF4ZNJYoSY - Terrain Generator
 - https://youtu.be/cMnuMjXeHrY?si=oxoyyLjtRkQugjtE
 - https://youtu.be/oNwR2c2Q8gE
+- https://x.com/kwwg_/status/1259504653235924998?s=20
 - https://youtu.be/tRXy-b6_lBc?si=3B-hPUEUvgOiS_z_
 - https://youtu.be/Lw8LPXPyrl0?si=k44RRIDYdDoyLmLp
 - https://x.com/GaloAndStuff/status/1973724565106012489
