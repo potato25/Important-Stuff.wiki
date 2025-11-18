@@ -79,6 +79,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/hby_stuff/status/1973449783122731162
 - https://youtu.be/ARv0czlVnAA?si=W-VQLXMbsb0QxJ0K - Text / Typography
 - https://youtu.be/P9aYlm3nul8?si=5_1nvJAmsZvPe-sb - Text / Typography
+- https://youtu.be/8fvXn-yKC-o?si=X00yRpMw5veV7azo *****
 - https://x.com/killeracid/status/1977814188065173888
 - https://x.com/tetsuoai/status/1977328193926537335
 - https://x.com/cemhah/status/1979633258364379573
