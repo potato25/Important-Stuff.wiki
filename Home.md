@@ -818,6 +818,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/GaloAndStuff/status/1980763181128511594
 - https://x.com/Sydnus83/status/1979704432448491618
 - https://x.com/interesting_aIl/status/1986622678845792389?s=20 - 1D pacman
+- https://x.com/heytibo/status/1991549219040334301?s=20
 
 # Game Ideas : 
 - http://www.squidi.net/three/ - Website containing hundreds of Game Ideas
@@ -881,6 +882,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/kwkmk_illust/status/1983472786447516013
 - https://x.com/Rainmaker1973/status/1986488108829884775?s=20
 - https://x.com/noyawassalam/status/1986277394219737291?s=20 - idea - micro ecosystem in closed rock filled with water
+- https://x.com/ginyoagoldie/status/1991487477127999519?s=20 *****
 
 # Interior Design : 
 - https://x.com/Rainmaker1973/status/1787138851045064764
