@@ -1449,6 +1449,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 2) https://codesandbox.io/s/3d-bezier-curve-editor-54k6be?file=/src/App.tsx
 - https://twitter.com/r21nomi_px/status/1566022616493633537?s=20&t=I7n4nmSEwHXQx4P_x0C1Pw
 - https://twitter.com/ntsutae/status/1268820823952916486?s=20&t=2rsp7xa7vR_tEF6gRKQZKA
+- https://x.com/jh3yy/status/1991143188321456459?s=20
 - https://youtu.be/HWpi9n2H3kE
 - https://youtu.be/yOyaJXpAYZQ
 - https://youtu.be/yl8vPW5hydQ
