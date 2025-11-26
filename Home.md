@@ -1014,6 +1014,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/Rr_I0tdgubY?si=LcsoZUTRKwaQG7Yy - ****
 - https://puzzling.stackexchange.com/questions/40339/expressing-numbers-using-0-1-2-3-and-4 - Numbers 0-100 using 0,1,2,3,4 *****
 - https://youtu.be/rDHHETIZqlk?si=XaOewiZLNd_jldvd - Split complex numbers
+- https://youtu.be/Fkc0pti6I3E?si=peSsUta06pl-XZ6R - q integers
 - https://youtu.be/2CHpNWMVBwQ?si=7VmbQf3IuW3KwQH9
 - https://youtu.be/XhA5U9pFXuU?si=ahahr6cHC481GCU1
 - https://youtu.be/WOkiJvBrcWE?si=GIIoNXWd1HKSy263
