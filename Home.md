@@ -442,6 +442,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/vFE03R8sB0E?si=7r8KcxfIujJ8vbjZ - Virus Simulation video
 - https://youtu.be/5FqFg-rjzPo?si=5cdaSBifujxZNg3o
 - https://youtu.be/GMx8OsTDHfM
+- https://youtu.be/iuf5BK-bgGM?si=4BPqN9EMmVskFnde - DNA
 - https://youtu.be/xvxmWynv_-4?si=X_jEoZxBpJrnxfK8
 - https://youtu.be/f7vH2Li9KOw?si=kUAGx6rerXNxN-yM
 - https://youtu.be/nLu4n7yNGdk?si=usO6W4lrlQ6AW-57
