@@ -1022,6 +1022,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/rDHHETIZqlk?si=XaOewiZLNd_jldvd - Split complex numbers
 - https://youtu.be/Fkc0pti6I3E?si=peSsUta06pl-XZ6R - q integers
 - https://youtu.be/jnzbWdBW8vw?si=ICYQ9pP3xjaswjsa - DNA math
+- https://youtu.be/MjL1nOy7oFI?si=XjM7O_p0ZgZoPGXZ
 - https://youtu.be/P9ApmHdPZeI?si=6LKqEVwUxTBmcXQY
 - https://youtu.be/2CHpNWMVBwQ?si=7VmbQf3IuW3KwQH9
 - https://youtu.be/XhA5U9pFXuU?si=ahahr6cHC481GCU1
