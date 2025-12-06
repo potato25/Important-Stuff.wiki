@@ -912,6 +912,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/wjyi2e0hn_Y?si=ziZHO--XR_SIJFj-
 - https://youtu.be/yPSarEp__FA?si=JJ8YNGBdpbyrvlQC
 - https://youtu.be/4jQNdsdpTuI?si=WlggmcLkOdH66RWq
+- https://youtu.be/ZzKDu4OPjHY?si=ZMhaAdvdoOSk4Nm7 - Lego programming language
 - https://youtu.be/QrVuW5RtaRE
 - https://x.com/vidsthatgohard/status/1902360185244414072
 - https://x.com/MartinSchwab9/status/1809690513492078639
