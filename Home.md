@@ -935,6 +935,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Locations : 
 - https://x.com/TheFigen_/status/1976823993412788363
 - https://x.com/Sydnus83/status/1979704432448491618
+- https://x.com/sciencegirl/status/2000119048949162138?s=20
 
 # Logic : 
 - https://youtu.be/Y5EZiiotJmI?si=uVWPy8fftOLhuUdS
