@@ -549,6 +549,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/dwiAKx06Q9E?si=azGdjGucH5q7yoTX
 - https://youtu.be/vqxA5bBUoVA?si=DRTyKz4Udp05ExZS
 - https://youtu.be/7REcDCBnXZ8?si=cxhOQTfQdQLhHSbW
+- https://youtu.be/YjXV6gL8SsA?si=JB3ZWEagaWtHk-E_
 
 ### Videos :
 - https://twitter.com/pickover/status/1470104951535898625 - Infinite Chess
