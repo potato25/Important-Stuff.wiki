@@ -515,6 +515,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://conwaylife.com/wiki/ - Wiki containing all Game of Life Patterns
 - http://golly.sourceforge.net/ - Software to run Game of Life
 - https://conwaylife.com/ref/lexicon/lex.htm - Life Lexicon - Wiki containing all Game of Life Patterns
+- https://youtu.be/RSwoLHs4ZzQ?si=eAE6XbBcUl9lnzRx
 
 # ChatGPT : 
 - https://github.com/f/awesome-chatgpt-prompts - ChatGPT Prompts
