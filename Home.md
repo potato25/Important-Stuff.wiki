@@ -1031,6 +1031,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/jnzbWdBW8vw?si=ICYQ9pP3xjaswjsa - DNA math
 - https://youtu.be/5y98yXxqGrE?si=Jf93O5fEcjIRtSlB - Pi
 - https://youtu.be/h6pgvzoGNfA?si=e_rlQ6gjPIocXuPz - q Calculus
+- https://youtu.be/84QKeL0kWQ0?si=riU57hmhgxov1jmS - All groups with 4 members
 - https://youtu.be/22MkcTr9TnI?si=KcQ0OL1jgxrSNPm1
 - https://youtu.be/QoBgNjDPOGc?si=RhHuRHMpZ7goncWy
 - https://youtu.be/H40CkWCl4AY?si=LiAF4oD-suI4LM8I
