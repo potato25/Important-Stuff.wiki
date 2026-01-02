@@ -554,6 +554,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/7REcDCBnXZ8?si=cxhOQTfQdQLhHSbW
 - https://youtu.be/YjXV6gL8SsA?si=JB3ZWEagaWtHk-E_
 - https://youtu.be/xg_djfCrRes?si=CsbkC7DFqbxwIQi2
+- https://youtu.be/Zc8ljpWtYWQ?si=7u9Bjc_uu324RHkl
 
 ### Videos :
 - https://twitter.com/pickover/status/1470104951535898625 - Infinite Chess
