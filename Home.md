@@ -1047,6 +1047,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/GOcM9gDwQYY?si=1np-Mcwpw6s1-6CI - Polygons *****
 - https://youtu.be/EIpaEDoogig?si=m7Mh8LMj9DyG396Z - Gamma function
 - https://www.mathcurve.com/courbes2d.gb/courbes2d.shtml - Website of curves and other stuff ***
+- https://youtu.be/2XUKxM7ZBao?si=twNDKgUJ5qewHk-_
 - https://youtu.be/t5iYCJOXD0A?si=1XW5vlpbwIPWf3Vc
 - https://youtu.be/5xL0n1GFvXY?si=7QOKhhXQkRUVm91i
 - https://youtu.be/22MkcTr9TnI?si=KcQ0OL1jgxrSNPm1
