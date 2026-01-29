@@ -517,6 +517,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://en.wikipedia.org/wiki/Von_Neumann_cellular_automaton
 - https://youtu.be/oVAqRXA-z3w?si=2F9CqPD76OY61StF
 - https://youtu.be/EKSoVhHK1Ds?si=5ghLCHfRMUJum_rt
+- https://youtu.be/0HqUYpGQIfs?si=OJsXUhN-D5JEw7Bk
 ### Game of Life : 
 - https://conwaylife.com/wiki/ - Wiki containing all Game of Life Patterns
 - http://golly.sourceforge.net/ - Software to run Game of Life
