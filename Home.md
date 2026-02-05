@@ -1054,6 +1054,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.mathcurve.com/courbes2d.gb/courbes2d.shtml - Website of curves and other stuff ***
 - https://youtu.be/n63FBYqj98E?si=8WpAxSjtoRyzQOVC - Collatz multiverse
 - https://c82.net/euclid/ - Euclid's elements
+- https://youtu.be/yoR2obq4YUw?si=k5P076nHG3GEzrtk
 - https://youtu.be/jViEFMYgDjo?si=hQ4fzSsbkh1XrCOi
 - https://youtu.be/iK1gV0J6EOo?si=wHuyxvCAvlWUx0C2
 - https://youtu.be/H-1l9UWcGXA?si=8Usjl6UJpzUx8Qsg
