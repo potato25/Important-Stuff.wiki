@@ -1053,6 +1053,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/EIpaEDoogig?si=m7Mh8LMj9DyG396Z - Gamma function
 - https://www.mathcurve.com/courbes2d.gb/courbes2d.shtml - Website of curves and other stuff ***
 - https://youtu.be/n63FBYqj98E?si=8WpAxSjtoRyzQOVC - Collatz multiverse
+- https://youtu.be/HlA5NV-Md_w?si=1tOEFTVfe3mdgdEJ - p adic numbers
 - https://c82.net/euclid/ - Euclid's elements
 - https://youtu.be/yoR2obq4YUw?si=k5P076nHG3GEzrtk
 - https://youtu.be/jViEFMYgDjo?si=hQ4fzSsbkh1XrCOi
