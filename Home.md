@@ -75,6 +75,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/cMnuMjXeHrY?si=oxoyyLjtRkQugjtE
 - https://youtu.be/oNwR2c2Q8gE
 - https://youtu.be/CeJz8tsgCPw?si=6YNyzJE6dv_f6dms - planet generator
+- https://youtu.be/zozEm4f_dlw?si=_VcOtYTVh2rq7P9w
 - https://youtu.be/zdwpvxuIYSQ?si=5vqeph07q9mu3jyO
 - https://x.com/avogado6/status/1991489290879271203?s=20
 - https://x.com/kwwg_/status/1259504653235924998?s=20
