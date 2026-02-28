@@ -1476,6 +1476,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Procedural Generation : 
 - https://twitter.com/johanpeitz/status/1515838809790988288?s=20
+- https://youtu.be/AkoTOFw5uKc?si=V2lnQy_btleU8ORe - Gamedev + Tutorial
 
 # Programming Languages + Esoteric Programming Languages: 
 - https://www.dwitter.net/d/15003 - Draw a squiggle and watch it move
