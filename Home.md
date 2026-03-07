@@ -624,6 +624,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/KawaiiSensei_jp/status/1570358092323516418?s=20&t=p5xfbErUpO78ExQdom-CmQ
 - https://twitter.com/KawaiiSensei_jp/status/1584103719649521665?s=20&t=ZZLJLFTCTUYyJ8weK9FyIA
 
+# Ecosystem : 
+- https://youtu.be/M3oT3-4sSOY?si=QlQ7heP4Yv-CPNxO
+
 # Electric Circuits : 
 - https://www.tinkercad.com/circuits - Website to build Electric Circuits / Program them ( **Arduino** )
 - https://wokwi.com/ - Website to build Electric Circuits / Program them ( **Arduino** )
