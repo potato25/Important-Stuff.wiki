@@ -613,6 +613,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.sim8085.com/ - 8085 microprocessor software
 - https://schweigi.github.io/assembler-simulator/ - 8 bit assembler simulation
 
+# Dinosaur : 
+- https://youtu.be/oKIIu3LkwTU?si=YwGZY6gdUeTXPN5q - Size Comparison
+
 # Discord :
 - https://youtu.be/0fWdU8JCT6Y - Video showing game made with **Discord Bot**
 - https://discord.com/developers/applications - **Discord API**
