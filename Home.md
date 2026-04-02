@@ -1066,6 +1066,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.mathcurve.com/courbes2d.gb/courbes2d.shtml - Website of curves and other stuff ***
 - https://youtu.be/n63FBYqj98E?si=8WpAxSjtoRyzQOVC - Collatz multiverse
 - https://youtu.be/HlA5NV-Md_w?si=1tOEFTVfe3mdgdEJ - p adic numbers
+- https://youtu.be/6JrFu0xj0bs?si=qoz7r_m72sg_ZG7Y
 - https://youtu.be/h5fMPhTWOkc?si=KFQ4P4mFhbpaPr-s
 - https://youtu.be/625ZwpjtWZU?si=7P4eB5f6spGUjjBl
 - https://youtu.be/oD8CHrSXFRY?si=KsJE5666UHNQRmSV
