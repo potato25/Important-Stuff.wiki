@@ -931,6 +931,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Kaleidoscope : 
 - https://youtu.be/nugigWA0AR4
 
+# Languages : 
+- https://youtu.be/bUSy13xBPbk?si=rg1DaItbavBIw5oG
+
 # LED : 
 - https://youtu.be/B887D3PVYqs
 - https://youtu.be/RTB5XhjbgZA
