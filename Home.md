@@ -1440,6 +1440,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/Rainmaker1973/status/1742537569852645424
 - https://youtu.be/MciIbzU1JR4?si=ZAfsKh4wX3mfTQDn - Bubbles
 - https://youtu.be/1UsAqvooYj4?si=fVc3VZL1CxSazYPY - Portal - Also Math, Logic - *** Important
+- https://youtu.be/DydIhwLrbMk?si=0qS5N8z59RzSO0xB - Portal
 - https://youtu.be/bV7KeKAPBQc?si=E24KshxEOfbBcSTB
 
 # Physics Interactive Tools :
