@@ -1695,6 +1695,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://pedros.works/kudamono/genres - Website of various puzzle types *****
 - https://youtu.be/zJgqd3qbh4k?si=sxWCNwP6PtemS2vM
 - https://youtu.be/U9kfU7XTBzs?si=CY68T6VxrTpB4Pkx
+- https://youtu.be/m6wDsaeXjZg?si=9SCQuIa80hvA7cyi
 
 # Roads , Highways, etc : 
 - https://x.com/Rainmaker1973/status/1976135533546881392
