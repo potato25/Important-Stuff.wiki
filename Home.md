@@ -1074,6 +1074,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/HlA5NV-Md_w?si=1tOEFTVfe3mdgdEJ - p adic numbers
 - https://youtu.be/8_WPBuYYz9M?si=7V-IJHOZZNN8gdvx - hexponents
 - https://youtu.be/XDAvngNEP2I?si=DsB1wVJQn9RLSje7 - *****
+- https://youtu.be/bOprxEHqY3Q?si=MItPvGCXZg4F_-A1
 - https://youtu.be/6JrFu0xj0bs?si=qoz7r_m72sg_ZG7Y
 - https://youtu.be/h5fMPhTWOkc?si=KFQ4P4mFhbpaPr-s
 - https://youtu.be/625ZwpjtWZU?si=7P4eB5f6spGUjjBl
