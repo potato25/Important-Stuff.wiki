@@ -1054,6 +1054,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/tkZcovBiNGI?si=JiE5iG6AsIsZbF3s - Factorials video
 - https://en.wikipedia.org/wiki/Iterated_function - ***
 - https://youtu.be/O-bMxw21EJc?si=tVkUl0XxUQtIKL1I - Hyperoperation
+- https://youtu.be/CSPVXeMUImU?si=A7PzjcnucQ8r-Ogk - hyperoperation
 - https://en.wikipedia.org/wiki/Iverson_bracket - ***
 - https://youtu.be/rQzu5JUjaG0?si=rHtiZK1eHPSoKbXL - *****
 - https://youtu.be/D0EUFP7-P1M?si=pl767IMIR4ovYsfz - *****
