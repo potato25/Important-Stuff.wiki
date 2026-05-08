@@ -538,6 +538,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://en.wikipedia.org/wiki/Platonic_hydrocarbon
 - https://youtu.be/juai6No3V1I?si=GKy1RT7jeUDiGzlu *****
 - https://youtu.be/6tZXSl1dL5A?si=Slvq78oFV_RBX620 - Atoms
+- https://youtu.be/4_hW_zqmfwo?si=Zq_lyk-zgYKf30Xp - 2nd part
 
 # Chess + Chess Variants : 
 - https://www.chess.com/variants - **Chess Website** with **4 Player Chess** and other Variants ( **Official Chess Website** )
