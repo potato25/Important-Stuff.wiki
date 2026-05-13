@@ -1080,6 +1080,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/XDAvngNEP2I?si=DsB1wVJQn9RLSje7 - *****
 - https://youtu.be/lFEIUcXCEvI?si=8UTGRkPm1rotp4bG - Non euclidean games
 - https://youtu.be/MBPB9aJBfAA?si=n6QTSegwSrR7R1_C - Constants using geometry - Animation
+- https://youtu.be/9JbYDDjhnx4?si=o6h1VdrIkItBEKVI - Wormhole projected on 2d plane
 - https://youtu.be/gAUc7nhqhrU?si=ZKBMiQcNVPeRZJn_
 - https://youtu.be/bOprxEHqY3Q?si=MItPvGCXZg4F_-A1
 - https://youtu.be/6JrFu0xj0bs?si=qoz7r_m72sg_ZG7Y
