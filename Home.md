@@ -992,6 +992,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/watch?v=qzvdj2eUO6U&list=PL2y0kqkwHsq1WPpIRrnZtvJ9343ngMWh-&ab_channel=MaxKopinsky - Building CPU using Logic Gates
 - https://lodev.org/logicemu/# - Logic Gates Encyclopedia + Simulator ( *** Very Important )
 - https://youtube.com/shorts/s7FGqrQk4zY?si=wx1ZNjzrXauIm6ZW
+- https://youtu.be/QcQYEAr0Yos?si=W3J8RuQXQyNZgoRj - CPU in Factorio
 
 # Machine Learning : 
 - https://enso.org/ - Visual Machine Learning Software
