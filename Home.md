@@ -570,6 +570,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/xg_djfCrRes?si=CsbkC7DFqbxwIQi2
 - https://youtu.be/Zc8ljpWtYWQ?si=7u9Bjc_uu324RHkl
 - https://youtu.be/sO-lD2On610?si=go387ZiGMNPoYJ2g - Pacman chess
+- https://youtu.be/9aI3k-acKto?si=hQlUYPBy3qhnYUBi - Hyperbolic Chess
 
 ### Videos :
 - https://twitter.com/pickover/status/1470104951535898625 - Infinite Chess
