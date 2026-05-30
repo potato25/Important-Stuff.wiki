@@ -118,6 +118,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/cemhah/status/1981375398576562397
 - https://youtu.be/tm6VSkm_ko8?si=aoFpMQmCJVMFRGjT
 - https://youtu.be/Rvrl1_b8JAw?si=5TgKyEqvdbi4FqGV - fractal
+- https://youtu.be/pHJIhxZEoxg?si=V84aHUUvbli291Wq
 - https://x.com/EU_00_rasia/status/1983158089634459697
 - https://x.com/kroimmm/status/1983046926649131253
 - https://x.com/GaloAndStuff/status/1980763181128511594
