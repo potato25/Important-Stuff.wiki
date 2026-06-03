@@ -1804,6 +1804,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/forallcurious/status/1935170607290740999 - Animation
 - https://www.lexaloffle.com/bbs/?pid=151297#p
 - https://youtu.be/mPFFUWPXAFs?si=3fcy7yKMOsOTabw_
+- https://youtu.be/3ji4PcqIBEg?si=wDhbgdaBQlfyALkL - IMPORTANT
 
 # Spaces ( Math Spaces like Euclidean , Hyperbolic, etc ) : 
 - https://youtu.be/ZwZD5zhwJQY
