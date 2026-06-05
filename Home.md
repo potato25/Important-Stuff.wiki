@@ -756,6 +756,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/FuamtQqgoxA?si=_-fKrXvrnKgzQfyM - ***
 - https://x.com/ianmaclarty/status/1971350664266793297 - ****
 - https://github.com/stared/science-based-games-list - *** LIST OF SCIENCE GAMES ***
+- https://www.sciencegamecenter.org/games           - *** LIST OF SCIENCE GAMES ***
 - https://youtu.be/T-VSynBawgE?si=vvDjDf7CnuXuameC
 - https://youtu.be/uFPgCRJmEPk?si=iouDfgoqIjHV-knc
 - https://youtu.be/IlppYQj2IRY?si=uMrfhA8vMiUJqSdh
