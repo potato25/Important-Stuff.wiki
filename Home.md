@@ -823,6 +823,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### NES / SNES / GB / GBA etc Games : 
 - https://youtu.be/c-ki9KoViuc - Mario Party Advance All Mini Games
 
+### Rock Paper Scissors : 
+- https://youtu.be/jxuQaM4TBIs?si=fGPEU2bBB-Hw-2mG
+
 ### Sudoku : 
 - https://x.com/Anthony_Bonato/status/1790823470521057426
 
