@@ -826,6 +826,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### Rock Paper Scissors : 
 - https://youtu.be/jxuQaM4TBIs?si=fGPEU2bBB-Hw-2mG
 - https://youtu.be/91PIshdGgIo?si=RvRrqt48Qd8kJ2v_
+- https://youtu.be/r2whuz6tkb0?si=HdU1NCjFS3Ea6vRp
 
 ### Sudoku : 
 - https://x.com/Anthony_Bonato/status/1790823470521057426
