@@ -1868,6 +1868,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/Atmonez/status/1584304782390398976?s=20&t=XyB031DlAIpAmtlsCN5O5g
 - https://x.com/anton_skv/status/1760706921353335132?s=20
 - https://x.com/PuttiMW/status/1849360204586221917
+- https://youtu.be/Tdua8-9CKck?si=AEm2I0YXkHrmJqEg
 
 # Vfx : 
 - https://twitter.com/shouldhaveaduck/status/1584115229151354881?s=20&t=DGIe3DMug6zjer0cn2PlkQ
