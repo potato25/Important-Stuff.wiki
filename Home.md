@@ -578,6 +578,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/pickover/status/1470104951535898625 - Infinite Chess
 - https://www.youtube.com/watch?v=Iy_oYCNhiUI&ab_channel=LexFridman - Infinite Chess
 - https://www.youtube.com/watch?v=1_bVL1FG2gI&ab_channel=TalkMathWithYourFriends - Infinite Chess
+- https://youtu.be/iUUoeJL1FvY?si=_0NjPT1zBXIzlUU5 - Infinite Chess
 
 ### Study of Chess : 
 -https://math.stackexchange.com/questions/3270282/chess-board-knight-distance?noredirect=1&lq=1 - Chess Board Knight Distance
