@@ -564,6 +564,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/X-aULHXsAaI?si=E_8cdCWcC0ag4mq0 - Racing kings
 - https://youtu.be/3_eutZExN2c?si=eeUU0LASZPH3uqdT - Giveaway Chess
 - https://youtu.be/PPe7vscru0o?si=pP8gQ2Th0_3nhUAW - King of the hill
+- https://shogitter.com/rule/%E5%A4%A7%E5%B1%80%E5%B0%86%E6%A3%8B - Japanese Chess with AI playable website
 - https://youtu.be/dKBSZUzVQ1E?si=OwiMYyfhyNe7Dgiz
 - https://youtu.be/dwiAKx06Q9E?si=azGdjGucH5q7yoTX
 - https://youtu.be/vqxA5bBUoVA?si=DRTyKz4Udp05ExZS
