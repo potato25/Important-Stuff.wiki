@@ -1858,6 +1858,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Train Sets : 
 - https://youtu.be/lgiGoq0j2m8
 
+$ Turing Complete : 
+- https://github.com/thaliaarchi/notes/blob/main/topics/unexpected_turing.md - LIST
+
 # TV Shows : 
 - https://youtu.be/NSMiPd9Eby4?si=tgALCbEoaJUvn2Ap
 
