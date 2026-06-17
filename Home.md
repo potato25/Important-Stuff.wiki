@@ -1532,6 +1532,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://twitter.com/johanpeitz/status/1515838809790988288?s=20
 - https://youtu.be/AkoTOFw5uKc?si=V2lnQy_btleU8ORe - Gamedev + Tutorial
 - https://youtu.be/NS1FQFzSz4I?si=zCLP0pxYSxoelO1I - Planet + River generation
+- https://youtu.be/ah9x_x5CrSg?si=SyxGA5hcS6DPLKDB
 
 # Programming Languages + Esoteric Programming Languages: 
 - https://www.dwitter.net/d/15003 - Draw a squiggle and watch it move
