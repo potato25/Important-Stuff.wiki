@@ -1105,6 +1105,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/9JbYDDjhnx4?si=o6h1VdrIkItBEKVI - Wormhole projected on 2d plane
 - https://youtu.be/S5FTe5KP2Cw?si=pxr5t-GfF_IKiB9L - Base Fibonacci
 - https://youtu.be/NfohkSuBF8Q?si=rHs3V7E81E5bvzes - Infinity and infinitesimals
+- https://www.cut-the-knot.org/triangle/LorianSaceanuInequalityForAllTriangle.shtml - WEBSITE *****
+- https://www.cut-the-knot.org/do_you_know/GoldenRatioInRegularPentagon.shtml - WEBSITE *****
 - https://youtu.be/6hONXLalf6Q?si=G33MdejNYUB2O5_6
 - https://youtu.be/HbUVJxZXySU?si=Tj4dvT7a27LsUQ4L
 - https://youtu.be/gAUc7nhqhrU?si=ZKBMiQcNVPeRZJn_
