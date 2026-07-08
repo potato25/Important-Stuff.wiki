@@ -1563,6 +1563,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/zozuar/status/1865850795822104948 - Animation
 - https://x.com/okazz_/status/1885987293091274754 - Animation
 - https://x.com/bokoko33/status/1928752232184557807 - Website design
+- https://youtu.be/1sCM20JLDqc?si=t0nvCgKYNXJ4pvjl - Three.js creations
 - https://youtu.be/Y6QLhjvytXk?si=uBDjTP54496INw8J
 - https://x.com/zozuar/status/1868050458297979195
 - https://youtu.be/PXN7jTNGQIw?si=tIictFylAPfE9Xsv
