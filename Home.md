@@ -92,6 +92,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/P9aYlm3nul8?si=5_1nvJAmsZvPe-sb - Text / Typography
 - https://youtu.be/8fvXn-yKC-o?si=X00yRpMw5veV7azo *****
 - https://youtu.be/YMBXDLDju80?si=NVtFt_ORsdWTT9AV - Meta Animation (This Meta different is from Fb Meta, this is self referential)
+- https://youtu.be/YMMsoWRxCgk?si=NWBIcA1hQGG1LQAX
 - https://youtu.be/z5YVkuC6DaM?si=4uq7oRjtz1srHLvL
 - https://youtu.be/9OvGrjHZLpQ?si=-TFOPWXziQeKRLNv
 - https://youtu.be/e_EgLf9vgWg?si=HG_1Qyt_XnCOyWtc
