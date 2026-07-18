@@ -519,6 +519,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Cellular Automation : 
 - https://twitter.com/slackermanz/status/1478131275915354119
 - https://www.youtube.com/watch?v=idgt3gLnwk8&ab_channel=NeatAI - Interesting Cellular Automata
+- https://youtu.be/sneXM3jzcIg?si=QGapR3_ZwfNBwGyz
 - https://youtu.be/WTh-gNZxTM8 - ???
 - https://youtu.be/NPlAEnGX4Dg
 - https://youtu.be/Gjk8yME4W-A
