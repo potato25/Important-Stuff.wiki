@@ -711,6 +711,9 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Filmography : 
 - https://twitter.com/nofilmschool/status/1673599642695618560?s=20
 
+# Food : 
+- https://youtu.be/0ZClFYqYeRA?si=KNFO0ipEjb8-jigV
+
 # Fractals : 
 - https://www.youtube.com/watch?v=-RdOwhmqP5s&ab_channel=3Blue1Brown
 - https://www.youtube.com/watch?v=YkApFcYsP30&ab_channel=Geometry
