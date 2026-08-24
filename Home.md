@@ -1556,6 +1556,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 
 # Programming Languages + Esoteric Programming Languages: 
 - https://www.dwitter.net/d/15003 - Draw a squiggle and watch it move
+- https://youtu.be/yaG1fBNxjdE?si=HecKXznQNX6tU79M - 3D Graphics Drawing
 - https://youtu.be/_k_IZhIu_BU?si=vluKbTH26XOLYqPv
 - https://twitter.com/maybeshalinii/status/1696174634473795814
 - https://youtu.be/nZy0tZLNNZE?si=A1m1hGqfERkAFdOJ - Different Screensavers animations / art
