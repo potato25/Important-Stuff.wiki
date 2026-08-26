@@ -733,6 +733,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - Crossout
 - UFO 50
 - https://youtu.be/CONozr99agQ?si=BnRmRZhgaovadAlS - Chess Battle Royale
+- https://youtu.be/sHPIGzaD0hY?si=kqQF75F2VyyIgXIs
 - https://youtu.be/gfRxCYQzMTQ?si=_cn1MFdLy3OhSdxr
 - https://youtu.be/GNYqvpXMsJk?si=vDF-4Xkez2H1bOt3
 - https://youtu.be/hr6hEW9Wv2w?si=X42GsLccIUjblGLn
