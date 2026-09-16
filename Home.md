@@ -1126,6 +1126,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://youtu.be/bMc38NefuCo?si=SR0f1P5scmQv43lK - Spherical Geometry 3d space
 - https://youtu.be/V4T3xLlHdxc?si=iujbOeS66jyPFAQa - Bubbles
 - https://youtu.be/DqYYymh7GDs?si=LG3qLUAeShHXBiYG - Alternate Dimensions
+- https://youtu.be/UafhPUOCM1E?si=iJkFNKZW9B9h8XjY - Kind of like Game Theory
 - https://youtu.be/EiqDfJEdplI?si=qFZgQ5v0U4GHeD88
 - https://youtu.be/Bs5QZ0CxX3o?si=Ac34PsZH8wAkDOHN
 - https://youtu.be/6hONXLalf6Q?si=G33MdejNYUB2O5_6
