@@ -1902,6 +1902,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # Turing Machine :
 - https://youtu.be/kMHCl2PGloQ?si=HHsBntFC8x6JocJT - *** Important
 
+### Busy Beaver : 
+- https://bbchallenge.org
+- https://wiki.bbchallenge.org/wiki/Main_Page
+
 # TV Shows : 
 - https://youtu.be/NSMiPd9Eby4?si=tgALCbEoaJUvn2Ap
 
