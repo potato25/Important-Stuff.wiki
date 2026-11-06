@@ -1965,5 +1965,11 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 # wonderful Places : 
 - https://x.com/othingstodo_com/status/1850596322249756842
 
+# Yokai : 
+### Encyclopedia : 
+- https://yokai.com/
+- https://e2japan.com/myth
+- https://yokai.jp/en/yokai/page/2
+
 # Youtube :
 - https://youtu.be/j70AA9arThc
