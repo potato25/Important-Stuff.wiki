@@ -1970,6 +1970,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://yokai.com/
 - https://e2japan.com/myth
 - https://yokai.jp/en/yokai/page/2
+- https://www.nichibun.ac.jp/YoukaiGazouMenu/column.html - Contains images
+- https://www.nichibun.ac.jp/YoukaiGazou/ - Contains images
 
 # Youtube :
 - https://youtu.be/j70AA9arThc
