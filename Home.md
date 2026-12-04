@@ -509,6 +509,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://www.youtube.com/c/MangoTownPlays/videos - Channel playing different Board games , chess variants
 - https://www.youtube.com/watch?v=qM1oOH1Qjlw&ab_channel=VvL - Study of Infinite Board Games
 - https://youtu.be/z59aTeqXg4Q?si=uLxbwZdmVii7BWSx
+- https://jpneto.github.io/world_abstract_games/wag_canon20.html - List of 20th Century Board Games
 
 # Book : 
 - https://deep-fold.itch.io/book-of-monsters - Monster Book with Images and Text , both generated with AI
