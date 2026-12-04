@@ -57,6 +57,10 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/ciguleva/status/1940560475668074786
 - https://x.com/Morph_VGart/status/1943701820242645296
 
+# AI Generated Videos : 
+### Education : 
+- https://www.youtube.com/@bitwonder/shorts
+
 # AI Generated Websites : 
 ### Education : 
 - https://x.com/DilumSanjaya - Twitter count of below website creator
