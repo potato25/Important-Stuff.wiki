@@ -1744,6 +1744,8 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 ### 18) Shaders : 
 - https://shader-competition.saina.jp/ - Shader practice problems
 - - https://glsl-captcha.vercel.app/ - GLSL Captcha
+- https://smoothstep.io/ - Open Source Shader Editor Website
+- https://shader-learning.com/explore - Learn Shaders
 
 # Puzzles : 
 - https://youtu.be/7WWcbBwvG40
