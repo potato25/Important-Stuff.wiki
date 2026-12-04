@@ -57,6 +57,19 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://x.com/ciguleva/status/1940560475668074786
 - https://x.com/Morph_VGart/status/1943701820242645296
 
+# AI Generated Websites : 
+### Education : 
+- https://x.com/DilumSanjaya - Twitter count of below website creator
+- https://well-structured-queries.vercel.app/app-db/1 - Learn SQL
+- https://spark-to-wheels.vercel.app/ - Learn Car Engines
+- https://how-its-wired.vercel.app/ - Learn Electricity - *** Very Important
+- https://electronics-101-six.vercel.app/ - Learn Electronics - *** Very Important
+- https://designed-to-scale.vercel.app/ - Learn System Designs
+- https://roverkit.vercel.app/#parts - Learn building a robot
+- https://backcountry-101.vercel.app/?lesson=fire - Learn survival skills
+- https://learn-esp32.vercel.app/ - Learn ESP32 - *** Very IMPORTANT
+- https://learn-arduino-red.vercel.app/ - Learn arduino - *** Very Important
+
 # AI Robots : 
 - - https://youtu.be/3-hEHTPfUWY - AI Robot
 
