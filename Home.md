@@ -73,6 +73,7 @@ This is Repository containing links to all Important Stuff . It is in Alphabetic
 - https://backcountry-101.vercel.app/?lesson=fire - Learn survival skills
 - https://learn-esp32.vercel.app/ - Learn ESP32 - *** Very IMPORTANT
 - https://learn-arduino-red.vercel.app/ - Learn arduino - *** Very Important
+- https://iamtechartist.com/life-cycle-of-a-star/ - *** Very Very Important
 
 # AI Robots : 
 - - https://youtu.be/3-hEHTPfUWY - AI Robot
